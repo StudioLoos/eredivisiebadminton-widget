@@ -203,7 +203,7 @@
   {
    "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": 6,
+   "hs": 7,
    "as": 0,
    "rows": [
     {
@@ -285,7 +285,9 @@
      "away": [
       "Angus Meldrum",
       "Myke Halkema"
-     ]
+     ],
+     "score": "21-10 25-23",
+     "winner": "home"
     },
     {
      "code": "GD2",
@@ -303,7 +305,7 @@
   {
    "home": "PK Keukens Roosterse",
    "away": "Decorette Amersfoort",
-   "hs": 0,
+   "hs": 1,
    "as": 4,
    "rows": [
     {
@@ -350,7 +352,9 @@
      ],
      "away": [
       "Anouk van Wijk"
-     ]
+     ],
+     "score": "21-18 22-20",
+     "winner": "home"
     },
     {
      "code": "ME2",
@@ -921,7 +925,7 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": 6,
+     "hs": 7,
      "as": 0,
      "rows": [
       {
@@ -1003,7 +1007,9 @@
        "away": [
         "Angus Meldrum",
         "Myke Halkema"
-       ]
+       ],
+       "score": "21-10 25-23",
+       "winner": "home"
       },
       {
        "code": "GD2",
@@ -1021,7 +1027,7 @@
     {
      "home": "PK Keukens Roosterse",
      "away": "Decorette Amersfoort",
-     "hs": 0,
+     "hs": 1,
      "as": 4,
      "rows": [
       {
@@ -1068,7 +1074,9 @@
        ],
        "away": [
         "Anouk van Wijk"
-       ]
+       ],
+       "score": "21-18 22-20",
+       "winner": "home"
       },
       {
        "code": "ME2",
@@ -4328,6 +4336,15 @@
   },
   {
    "pos": 3,
+   "speler": "Alyssa Tirtosentono",
+   "club": "BC Duinwijck",
+   "w": 11,
+   "gp": 12,
+   "games": "22 – 3",
+   "punten": "522 – 366"
+  },
+  {
+   "pos": 4,
    "speler": "Ties van der Lecq",
    "club": "BC Duinwijck",
    "w": 11,
@@ -4336,7 +4353,7 @@
    "punten": "595 – 445"
   },
   {
-   "pos": 4,
+   "pos": 5,
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 11,
@@ -4345,22 +4362,13 @@
    "punten": "726 – 616"
   },
   {
-   "pos": 5,
+   "pos": 6,
    "speler": "Chloë Mayer",
    "club": "BC Duinwijck",
    "w": 10,
    "gp": 10,
    "games": "20 – 1",
    "punten": "437 – 262"
-  },
-  {
-   "pos": 6,
-   "speler": "Alyssa Tirtosentono",
-   "club": "BC Duinwijck",
-   "w": 10,
-   "gp": 11,
-   "games": "20 – 3",
-   "punten": "476 – 333"
   },
   {
    "pos": 7,
@@ -4436,6 +4444,15 @@
   },
   {
    "pos": 15,
+   "speler": "Aram Mahmoud",
+   "club": "BC Duinwijck",
+   "w": 8,
+   "gp": 10,
+   "games": "17 – 5",
+   "punten": "441 – 362"
+  },
+  {
+   "pos": 16,
    "speler": "Mark Caljouw",
    "club": "Dunlop DKC",
    "w": 8,
@@ -4444,7 +4461,7 @@
    "punten": "490 – 489"
   },
   {
-   "pos": 16,
+   "pos": 17,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 8,
@@ -4453,7 +4470,7 @@
    "punten": "574 – 545"
   },
   {
-   "pos": 17,
+   "pos": 18,
    "speler": "Joep Strooper",
    "club": "FIT Almere",
    "w": 8,
@@ -4462,22 +4479,13 @@
    "punten": "757 – 749"
   },
   {
-   "pos": 18,
+   "pos": 19,
    "speler": "Debora Jille",
    "club": "BC Duinwijck",
    "w": 7,
    "gp": 8,
    "games": "14 – 3",
    "punten": "348 – 238"
-  },
-  {
-   "pos": 19,
-   "speler": "Aram Mahmoud",
-   "club": "BC Duinwijck",
-   "w": 7,
-   "gp": 9,
-   "games": "15 – 5",
-   "punten": "395 – 329"
   },
   {
    "pos": 20,
@@ -4742,6 +4750,15 @@
   },
   {
    "pos": 49,
+   "speler": "Florentine Schoffski",
+   "club": "PK Keukens Roosterse",
+   "w": 3,
+   "gp": 4,
+   "games": "7 – 2",
+   "punten": "188 – 153"
+  },
+  {
+   "pos": 50,
    "speler": "Mette Kool",
    "club": "BC Duinwijck",
    "w": 3,
@@ -4750,7 +4767,7 @@
    "punten": "179 – 158"
   },
   {
-   "pos": 50,
+   "pos": 51,
    "speler": "Jonah Quintens",
    "club": "2dA Smashing",
    "w": 3,
@@ -4759,7 +4776,7 @@
    "punten": "232 – 235"
   },
   {
-   "pos": 51,
+   "pos": 52,
    "speler": "Shreya Hochscheid",
    "club": "Decorette Amersfoort",
    "w": 3,
@@ -4768,7 +4785,7 @@
    "punten": "289 – 299"
   },
   {
-   "pos": 52,
+   "pos": 53,
    "speler": "Novi Wieland",
    "club": "BC Duinwijck",
    "w": 3,
@@ -4777,7 +4794,7 @@
    "punten": "273 – 271"
   },
   {
-   "pos": 53,
+   "pos": 54,
    "speler": "Nick Fransman",
    "club": "BC Drop Shot",
    "w": 3,
@@ -4786,7 +4803,7 @@
    "punten": "339 – 390"
   },
   {
-   "pos": 54,
+   "pos": 55,
    "speler": "Brandon Bessem",
    "club": "BC Drop Shot",
    "w": 3,
@@ -4795,22 +4812,13 @@
    "punten": "405 – 483"
   },
   {
-   "pos": 55,
+   "pos": 56,
    "speler": "Thomas Sibbald",
    "club": "Dunlop DKC",
    "w": 3,
    "gp": 14,
    "games": "11 – 22",
    "punten": "555 – 636"
-  },
-  {
-   "pos": 56,
-   "speler": "Florentine Schoffski",
-   "club": "PK Keukens Roosterse",
-   "w": 2,
-   "gp": 3,
-   "games": "5 – 2",
-   "punten": "145 – 115"
   },
   {
    "pos": 57,
@@ -4907,9 +4915,9 @@
    "speler": "Myke Halkema",
    "club": "Velo Badminton",
    "w": 2,
-   "gp": 17,
-   "games": "8 – 32",
-   "punten": "664 – 811"
+   "gp": 18,
+   "games": "8 – 34",
+   "punten": "697 – 857"
   },
   {
    "pos": 68,
@@ -5024,9 +5032,9 @@
    "speler": "Angus Meldrum",
    "club": "Velo Badminton",
    "w": 1,
-   "gp": 10,
-   "games": "4 – 19",
-   "punten": "380 – 467"
+   "gp": 11,
+   "games": "4 – 21",
+   "punten": "413 – 513"
   },
   {
    "pos": 81,
@@ -5222,9 +5230,9 @@
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
-   "gp": 9,
-   "games": "0 – 18",
-   "punten": "223 – 379"
+   "gp": 10,
+   "games": "0 – 20",
+   "punten": "261 – 422"
   },
   {
    "pos": 103,
@@ -5257,6 +5265,15 @@
   },
   {
    "pos": 3,
+   "speler": "Alyssa Tirtosentono",
+   "club": "BC Duinwijck",
+   "w": 11,
+   "gp": 12,
+   "games": "22 – 3",
+   "punten": "522 – 366"
+  },
+  {
+   "pos": 4,
    "speler": "Ties van der Lecq",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5265,7 +5282,7 @@
    "punten": "595 – 445"
   },
   {
-   "pos": 4,
+   "pos": 5,
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 11,
@@ -5274,22 +5291,13 @@
    "punten": "726 – 616"
   },
   {
-   "pos": 5,
+   "pos": 6,
    "speler": "Chloë Mayer",
    "club": "BC Duinwijck",
    "w": 10,
    "gp": 10,
    "games": "20 – 1",
    "punten": "437 – 262"
-  },
-  {
-   "pos": 6,
-   "speler": "Alyssa Tirtosentono",
-   "club": "BC Duinwijck",
-   "w": 10,
-   "gp": 11,
-   "games": "20 – 3",
-   "punten": "476 – 333"
   },
   {
    "pos": 7,
@@ -5331,10 +5339,10 @@
  "ids": {
   "Brian Wassink": 3971,
   "Meerte Loos": 3974,
+  "Alyssa Tirtosentono": 3977,
   "Ties van der Lecq": 3966,
   "Flora Wang": 5754,
   "Chloë Mayer": 3978,
-  "Alyssa Tirtosentono": 3977,
   "Kirsten de Wit": 4888,
   "Alida Chen": 4878,
   "Diede Odijk": 4879,
@@ -5343,11 +5351,11 @@
   "Jaymie Laurens": 5755,
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
+  "Aram Mahmoud": 3952,
   "Mark Caljouw": 5756,
   "Timo Stoffelen": 3970,
   "Joep Strooper": 4885,
   "Debora Jille": 3975,
-  "Aram Mahmoud": 3952,
   "Ruben Jille": 4748,
   "Inger Pothuizen": 5196,
   "Tammi van Wonterghem": 5157,
@@ -5377,6 +5385,7 @@
   "Lieke Maes": 5198,
   "Flore Vandenhoucke": 5340,
   "Xenia Koelmel": 5348,
+  "Florentine Schoffski": 5339,
   "Mette Kool": 3965,
   "Jonah Quintens": 5203,
   "Shreya Hochscheid": 4759,
@@ -5384,7 +5393,6 @@
   "Nick Fransman": 5152,
   "Brandon Bessem": 5155,
   "Thomas Sibbald": 5759,
-  "Florentine Schoffski": 5339,
   "Marcello Kausemann": 5337,
   "Imka Putrama Arlin": 4762,
   "Luca Wiechmann": 5080,
@@ -5538,6 +5546,14 @@
     },
     {
      "pos": 3,
+     "speler": "Alyssa Tirtosentono",
+     "e": "–",
+     "d": "6 – 0",
+     "m": "5 – 1",
+     "tot": "11/12"
+    },
+    {
+     "pos": 4,
      "speler": "Ties van der Lecq",
      "e": "–",
      "d": "6 – 2",
@@ -5545,7 +5561,7 @@
      "tot": "11/14"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "speler": "Chloë Mayer",
      "e": "9 – 0",
      "d": "1 – 0",
@@ -5553,15 +5569,15 @@
      "tot": "10/10"
     },
     {
-     "pos": 5,
-     "speler": "Alyssa Tirtosentono",
-     "e": "–",
-     "d": "6 – 0",
-     "m": "4 – 1",
-     "tot": "10/11"
+     "pos": 6,
+     "speler": "Aram Mahmoud",
+     "e": "5 – 2",
+     "d": "–",
+     "m": "3 – 0",
+     "tot": "8/10"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "speler": "Timo Stoffelen",
      "e": "4 – 3",
      "d": "3 – 2",
@@ -5569,20 +5585,12 @@
      "tot": "8/14"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "speler": "Debora Jille",
      "e": "–",
      "d": "3 – 1",
      "m": "4 – 0",
      "tot": "7/8"
-    },
-    {
-     "pos": 8,
-     "speler": "Aram Mahmoud",
-     "e": "5 – 2",
-     "d": "–",
-     "m": "2 – 0",
-     "tot": "7/9"
     },
     {
      "pos": 9,
@@ -5757,10 +5765,10 @@
     {
      "pos": 7,
      "speler": "Florentine Schoffski",
-     "e": "2 – 0",
+     "e": "3 – 0",
      "d": "0 – 1",
      "m": "–",
-     "tot": "2/3"
+     "tot": "3/4"
     },
     {
      "pos": 8,
@@ -6219,8 +6227,8 @@
      "speler": "Myke Halkema",
      "e": "–",
      "d": "1 – 8",
-     "m": "1 – 7",
-     "tot": "2/17"
+     "m": "1 – 8",
+     "tot": "2/18"
     },
     {
      "pos": 6,
@@ -6235,8 +6243,8 @@
      "speler": "Angus Meldrum",
      "e": "0 – 7",
      "d": "–",
-     "m": "1 – 2",
-     "tot": "1/10"
+     "m": "1 – 3",
+     "tot": "1/11"
     },
     {
      "pos": 8,
@@ -6374,10 +6382,10 @@
     {
      "pos": 13,
      "speler": "Anouk van Wijk",
-     "e": "0 – 6",
+     "e": "0 – 7",
      "d": "0 – 1",
      "m": "0 – 2",
-     "tot": "0/9"
+     "tot": "0/10"
     }
    ]
   }
@@ -6908,6 +6916,39 @@
     },
     {
      "names": [
+      "Alyssa Tirtosentono"
+     ],
+     "club": "BC Duinwijck",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "88-61",
+     "saldo": 27,
+     "res": [
+      {
+       "code": "VD",
+       "tegen": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-13 21-15"
+      },
+      {
+       "code": "GD1",
+       "tegen": [
+        "Angus Meldrum",
+        "Myke Halkema"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-10 25-23"
+      }
+     ]
+    },
+    {
+     "names": [
       "Lieke Maes"
      ],
      "club": "2dA Smashing",
@@ -6935,28 +6976,6 @@
        "tclub": "Dunlop DKC",
        "w": 1,
        "score": "21-10 21-18"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Novi Wieland"
-     ],
-     "club": "BC Duinwijck",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-17",
-     "saldo": 25,
-     "res": [
-      {
-       "code": "VE1",
-       "tegen": [
-        "Veda Diemel"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-8 21-9"
       }
      ]
     }
@@ -7265,7 +7284,56 @@
     {
      "code": "GD",
      "label": "Gemengd dubbel",
-     "top": []
+     "top": [
+      {
+       "names": [
+        "Aram Mahmoud",
+        "Alyssa Tirtosentono"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "46-33",
+       "saldo": 13,
+       "res": [
+        {
+         "code": "GD1",
+         "tegen": [
+          "Angus Meldrum",
+          "Myke Halkema"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-10 25-23"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Angus Meldrum",
+        "Myke Halkema"
+       ],
+       "club": "Velo Badminton",
+       "w": 0,
+       "p": 1,
+       "games": "0-2",
+       "punten": "33-46",
+       "saldo": -13,
+       "res": [
+        {
+         "code": "GD1",
+         "tegen": [
+          "Aram Mahmoud",
+          "Alyssa Tirtosentono"
+         ],
+         "tclub": "BC Duinwijck",
+         "w": 0,
+         "score": "10-21 23-25"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -12470,5 +12538,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 21:20"
+ "updated": "28-11-2026 21:25"
 }
