@@ -6,7 +6,7 @@
    "home": "BC Drop Shot",
    "away": "FIT Almere",
    "hs": 1,
-   "as": 2,
+   "as": 3,
    "rows": [
     {
      "code": "MD",
@@ -41,7 +41,9 @@
      ],
      "away": [
       "Dennis Koppen"
-     ]
+     ],
+     "score": "16-21 21-14 17-21",
+     "winner": "away"
     },
     {
      "code": "VE1",
@@ -702,7 +704,7 @@
      "home": "BC Drop Shot",
      "away": "FIT Almere",
      "hs": 1,
-     "as": 2,
+     "as": 3,
      "rows": [
       {
        "code": "MD",
@@ -737,7 +739,9 @@
        ],
        "away": [
         "Dennis Koppen"
-       ]
+       ],
+       "score": "16-21 21-14 17-21",
+       "winner": "away"
       },
       {
        "code": "VE1",
@@ -4347,6 +4351,15 @@
   },
   {
    "pos": 10,
+   "speler": "Dennis Koppen",
+   "club": "FIT Almere",
+   "w": 9,
+   "gp": 11,
+   "games": "19 – 7",
+   "punten": "500 – 421"
+  },
+  {
+   "pos": 11,
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 9,
@@ -4355,7 +4368,7 @@
    "punten": "665 – 623"
   },
   {
-   "pos": 11,
+   "pos": 12,
    "speler": "Jaymie Laurens",
    "club": "Dunlop DKC",
    "w": 9,
@@ -4364,7 +4377,7 @@
    "punten": "638 – 681"
   },
   {
-   "pos": 12,
+   "pos": 13,
    "speler": "Ade Resky Dwicahyo",
    "club": "PK Keukens Roosterse",
    "w": 8,
@@ -4373,22 +4386,13 @@
    "punten": "390 – 293"
   },
   {
-   "pos": 13,
+   "pos": 14,
    "speler": "Robin Tabeling",
    "club": "2dA Smashing",
    "w": 8,
    "gp": 9,
    "games": "16 – 6",
    "punten": "440 – 317"
-  },
-  {
-   "pos": 14,
-   "speler": "Dennis Koppen",
-   "club": "FIT Almere",
-   "w": 8,
-   "gp": 10,
-   "games": "17 – 6",
-   "punten": "444 – 367"
   },
   {
    "pos": 15,
@@ -4710,9 +4714,9 @@
    "speler": "Nick Fransman",
    "club": "BC Drop Shot",
    "w": 3,
-   "gp": 7,
-   "games": "6 – 11",
-   "punten": "285 – 334"
+   "gp": 8,
+   "games": "7 – 13",
+   "punten": "339 – 390"
   },
   {
    "pos": 51,
@@ -5267,12 +5271,12 @@
   },
   {
    "pos": 10,
-   "speler": "Dyon van Wijlick",
+   "speler": "Dennis Koppen",
    "club": "FIT Almere",
    "w": 9,
-   "gp": 15,
-   "games": "21 – 14",
-   "punten": "665 – 623"
+   "gp": 11,
+   "games": "19 – 7",
+   "punten": "500 – 421"
   }
  ],
  "ids": {
@@ -5285,11 +5289,11 @@
   "Kirsten de Wit": 4888,
   "Alida Chen": 4878,
   "Diede Odijk": 4879,
+  "Dennis Koppen": 4883,
   "Dyon van Wijlick": 4886,
   "Jaymie Laurens": 5755,
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
-  "Dennis Koppen": 4883,
   "Mark Caljouw": 5756,
   "Joep Strooper": 4885,
   "Debora Jille": 3975,
@@ -5585,19 +5589,19 @@
     },
     {
      "pos": 4,
+     "speler": "Dennis Koppen",
+     "e": "8 – 1",
+     "d": "0 – 1",
+     "m": "1 – 0",
+     "tot": "9/11"
+    },
+    {
+     "pos": 5,
      "speler": "Dyon van Wijlick",
      "e": "1 – 0",
      "d": "4 – 4",
      "m": "4 – 2",
      "tot": "9/15"
-    },
-    {
-     "pos": 5,
-     "speler": "Dennis Koppen",
-     "e": "7 – 1",
-     "d": "0 – 1",
-     "m": "1 – 0",
-     "tot": "8/10"
     },
     {
      "pos": 6,
@@ -5969,10 +5973,10 @@
     {
      "pos": 8,
      "speler": "Nick Fransman",
-     "e": "2 – 4",
+     "e": "2 – 5",
      "d": "1 – 0",
      "m": "–",
-     "tot": "3/7"
+     "tot": "3/8"
     },
     {
      "pos": 9,
@@ -6884,7 +6888,52 @@
     {
      "code": "HE",
      "label": "Herenenkel",
-     "top": []
+     "top": [
+      {
+       "names": [
+        "Dennis Koppen"
+       ],
+       "club": "FIT Almere",
+       "w": 1,
+       "p": 1,
+       "games": "2-1",
+       "punten": "56-54",
+       "saldo": 2,
+       "res": [
+        {
+         "code": "ME1",
+         "tegen": [
+          "Nick Fransman"
+         ],
+         "tclub": "BC Drop Shot",
+         "w": 1,
+         "score": "21-16 14-21 21-17"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Nick Fransman"
+       ],
+       "club": "BC Drop Shot",
+       "w": 0,
+       "p": 1,
+       "games": "1-2",
+       "punten": "54-56",
+       "saldo": -2,
+       "res": [
+        {
+         "code": "ME1",
+         "tegen": [
+          "Dennis Koppen"
+         ],
+         "tclub": "FIT Almere",
+         "w": 0,
+         "score": "16-21 21-14 17-21"
+        }
+       ]
+      }
+     ]
     },
     {
      "code": "DE",
@@ -12300,5 +12349,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 20:30"
+ "updated": "28-11-2026 20:35"
 }
