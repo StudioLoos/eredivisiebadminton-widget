@@ -6,7 +6,7 @@
    "home": "BC Drop Shot",
    "away": "FIT Almere",
    "hs": 1,
-   "as": 1,
+   "as": 2,
    "rows": [
     {
      "code": "MD",
@@ -50,7 +50,9 @@
      ],
      "away": [
       "Diede Odijk"
-     ]
+     ],
+     "score": "18-21 21-16 13-21",
+     "winner": "away"
     },
     {
      "code": "ME2",
@@ -700,7 +702,7 @@
      "home": "BC Drop Shot",
      "away": "FIT Almere",
      "hs": 1,
-     "as": 1,
+     "as": 2,
      "rows": [
       {
        "code": "MD",
@@ -744,7 +746,9 @@
        ],
        "away": [
         "Diede Odijk"
-       ]
+       ],
+       "score": "18-21 21-16 13-21",
+       "winner": "away"
       },
       {
        "code": "ME2",
@@ -5573,19 +5577,19 @@
     },
     {
      "pos": 3,
+     "speler": "Diede Odijk",
+     "e": "3 – 6",
+     "d": "7 – 1",
+     "m": "–",
+     "tot": "10/17"
+    },
+    {
+     "pos": 4,
      "speler": "Dyon van Wijlick",
      "e": "1 – 0",
      "d": "4 – 4",
      "m": "4 – 2",
      "tot": "9/15"
-    },
-    {
-     "pos": 4,
-     "speler": "Diede Odijk",
-     "e": "2 – 6",
-     "d": "7 – 1",
-     "m": "–",
-     "tot": "9/16"
     },
     {
      "pos": 5,
@@ -6005,10 +6009,10 @@
     {
      "pos": 13,
      "speler": "Mandy Duijndam",
-     "e": "1 – 4",
+     "e": "1 – 5",
      "d": "0 – 1",
      "m": "0 – 1",
-     "tot": "1/7"
+     "tot": "1/8"
     },
     {
      "pos": 14,
@@ -6932,23 +6936,23 @@
       },
       {
        "names": [
-        "Chloë Li"
+        "Diede Odijk"
        ],
-       "club": "Velo Badminton",
-       "w": 0,
+       "club": "FIT Almere",
+       "w": 1,
        "p": 1,
-       "games": "0-2",
-       "punten": "23-42",
-       "saldo": -19,
+       "games": "2-1",
+       "punten": "58-52",
+       "saldo": 6,
        "res": [
         {
-         "code": "VE2",
+         "code": "VE1",
          "tegen": [
-          "Chloë Mayer"
+          "Mandy Duijndam"
          ],
-         "tclub": "BC Duinwijck",
-         "w": 0,
-         "score": "15-21 8-21"
+         "tclub": "BC Drop Shot",
+         "w": 1,
+         "score": "21-18 16-21 21-13"
         }
        ]
       }
@@ -12294,7 +12298,10 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Diede Odijk",
+   "Mandy Duijndam"
+  ]
  },
- "updated": "28-11-2026 20:20"
+ "updated": "28-11-2026 20:25"
 }
