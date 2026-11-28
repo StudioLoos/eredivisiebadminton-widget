@@ -104,7 +104,7 @@
    "home": "Dunlop DKC",
    "away": "2dA Smashing",
    "hs": 0,
-   "as": 4,
+   "as": 5,
    "rows": [
     {
      "code": "MD",
@@ -161,7 +161,9 @@
      ],
      "away": [
       "Jonah Quintens"
-     ]
+     ],
+     "score": "15-21 16-21",
+     "winner": "away"
     },
     {
      "code": "VE2",
@@ -816,7 +818,7 @@
      "home": "Dunlop DKC",
      "away": "2dA Smashing",
      "hs": 0,
-     "as": 4,
+     "as": 5,
      "rows": [
       {
        "code": "MD",
@@ -873,7 +875,9 @@
        ],
        "away": [
         "Jonah Quintens"
-       ]
+       ],
+       "score": "15-21 16-21",
+       "winner": "away"
       },
       {
        "code": "VE2",
@@ -5892,10 +5896,10 @@
     {
      "pos": 7,
      "speler": "Thomas Sibbald",
-     "e": "3 – 3",
+     "e": "3 – 4",
      "d": "0 – 5",
      "m": "0 – 2",
-     "tot": "3/13"
+     "tot": "3/14"
     },
     {
      "pos": 8,
@@ -6101,19 +6105,19 @@
     },
     {
      "pos": 6,
+     "speler": "Jonah Quintens",
+     "e": "3 – 2",
+     "d": "–",
+     "m": "0 – 1",
+     "tot": "3/6"
+    },
+    {
+     "pos": 7,
      "speler": "Lieke Maes",
      "e": "–",
      "d": "2 – 2",
      "m": "1 – 1",
      "tot": "3/6"
-    },
-    {
-     "pos": 7,
-     "speler": "Jonah Quintens",
-     "e": "2 – 2",
-     "d": "–",
-     "m": "0 – 1",
-     "tot": "2/5"
     },
     {
      "pos": 8,
@@ -6972,23 +6976,23 @@
       },
       {
        "names": [
-        "Marijn Put"
+        "Jonah Quintens"
        ],
        "club": "2dA Smashing",
        "w": 1,
        "p": 1,
-       "games": "2-1",
-       "punten": "61-52",
-       "saldo": 9,
+       "games": "2-0",
+       "punten": "42-31",
+       "saldo": 11,
        "res": [
         {
-         "code": "ME1",
+         "code": "ME2",
          "tegen": [
-          "Mark Caljouw"
+          "Thomas Sibbald"
          ],
          "tclub": "Dunlop DKC",
          "w": 1,
-         "score": "21-13 19-21 21-18"
+         "score": "21-15 21-16"
         }
        ]
       }
@@ -12406,7 +12410,10 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Thomas Sibbald",
+   "Jonah Quintens"
+  ]
  },
- "updated": "28-11-2026 20:55"
+ "updated": "28-11-2026 21:00"
 }
