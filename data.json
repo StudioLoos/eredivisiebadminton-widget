@@ -6,7 +6,7 @@
    "home": "BC Drop Shot",
    "away": "FIT Almere",
    "hs": 1,
-   "as": 0,
+   "as": 1,
    "rows": [
     {
      "code": "MD",
@@ -30,7 +30,9 @@
      "away": [
       "Alida Chen",
       "Ilse Stoffelen"
-     ]
+     ],
+     "score": "17-21 21-8 15-21",
+     "winner": "away"
     },
     {
      "code": "ME1",
@@ -183,8 +185,8 @@
   {
    "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": "",
-   "as": "",
+   "hs": 1,
+   "as": 0,
    "rows": [
     {
      "code": "MD",
@@ -195,7 +197,9 @@
      "away": [
       "Mees Janssen",
       "Rens Lagrouw"
-     ]
+     ],
+     "score": "21-12 21-17",
+     "winner": "home"
     },
     {
      "code": "VD",
@@ -684,7 +688,7 @@
      "home": "BC Drop Shot",
      "away": "FIT Almere",
      "hs": 1,
-     "as": 0,
+     "as": 1,
      "rows": [
       {
        "code": "MD",
@@ -708,7 +712,9 @@
        "away": [
         "Alida Chen",
         "Ilse Stoffelen"
-       ]
+       ],
+       "score": "17-21 21-8 15-21",
+       "winner": "away"
       },
       {
        "code": "ME1",
@@ -861,8 +867,8 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": "",
-     "as": "",
+     "hs": 1,
+     "as": 0,
      "rows": [
       {
        "code": "MD",
@@ -873,7 +879,9 @@
        "away": [
         "Mees Janssen",
         "Rens Lagrouw"
-       ]
+       ],
+       "score": "21-12 21-17",
+       "winner": "home"
       },
       {
        "code": "VD",
@@ -5420,9 +5428,9 @@
      "pos": 3,
      "speler": "Ties van der Lecq",
      "e": "–",
-     "d": "5 – 2",
+     "d": "6 – 2",
      "m": "5 – 1",
-     "tot": "10/13"
+     "tot": "11/14"
     },
     {
      "pos": 4,
@@ -5450,19 +5458,19 @@
     },
     {
      "pos": 7,
+     "speler": "Timo Stoffelen",
+     "e": "3 – 3",
+     "d": "3 – 2",
+     "m": "1 – 1",
+     "tot": "7/13"
+    },
+    {
+     "pos": 8,
      "speler": "Aram Mahmoud",
      "e": "4 – 2",
      "d": "–",
      "m": "2 – 0",
      "tot": "6/8"
-    },
-    {
-     "pos": 8,
-     "speler": "Timo Stoffelen",
-     "e": "3 – 3",
-     "d": "2 – 2",
-     "m": "1 – 1",
-     "tot": "6/12"
     },
     {
      "pos": 9,
@@ -5505,9 +5513,9 @@
      "pos": 2,
      "speler": "Alida Chen",
      "e": "3 – 2",
-     "d": "1 – 0",
+     "d": "2 – 0",
      "m": "5 – 2",
-     "tot": "9/13"
+     "tot": "10/14"
     },
     {
      "pos": 3,
@@ -5559,6 +5567,14 @@
     },
     {
      "pos": 9,
+     "speler": "Ilse Stoffelen",
+     "e": "–",
+     "d": "1 – 0",
+     "m": "–",
+     "tot": "1/1"
+    },
+    {
+     "pos": 10,
      "speler": "Djayden Annema",
      "e": "0 – 1",
      "d": "–",
@@ -5566,7 +5582,7 @@
      "tot": "0/1"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Quinn Jens",
      "e": "0 – 1",
      "d": "–",
@@ -5832,9 +5848,9 @@
      "pos": 1,
      "speler": "Tammi van Wonterghem",
      "e": "3 – 2",
-     "d": "2 – 3",
+     "d": "2 – 4",
      "m": "2 – 2",
-     "tot": "7/14"
+     "tot": "7/15"
     },
     {
      "pos": 2,
@@ -5864,9 +5880,9 @@
      "pos": 5,
      "speler": "Imke van der Aar",
      "e": "–",
-     "d": "3 – 2",
+     "d": "3 – 3",
      "m": "2 – 3",
-     "tot": "5/10"
+     "tot": "5/11"
     },
     {
      "pos": 6,
@@ -6066,9 +6082,9 @@
      "pos": 4,
      "speler": "Rens Lagrouw",
      "e": "–",
-     "d": "1 – 7",
+     "d": "1 – 8",
      "m": "1 – 4",
-     "tot": "2/13"
+     "tot": "2/14"
     },
     {
      "pos": 5,
@@ -6114,9 +6130,9 @@
      "pos": 10,
      "speler": "Mees Janssen",
      "e": "0 – 3",
-     "d": "0 – 4",
+     "d": "0 – 5",
      "m": "0 – 2",
-     "tot": "0/9"
+     "tot": "0/10"
     }
    ]
   },
@@ -6724,6 +6740,52 @@
    "speler": [
     {
      "names": [
+      "Ties van der Lecq"
+     ],
+     "club": "BC Duinwijck",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-29",
+     "saldo": 13,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Mees Janssen",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-12 21-17"
+      }
+     ]
+    },
+    {
+     "names": [
+      "Timo Stoffelen"
+     ],
+     "club": "BC Duinwijck",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-29",
+     "saldo": 13,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Mees Janssen",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-12 21-17"
+      }
+     ]
+    },
+    {
+     "names": [
       "Andy Buijk"
      ],
      "club": "BC Drop Shot",
@@ -6744,52 +6806,6 @@
        "score": "11-21 21-14 21-15"
       }
      ]
-    },
-    {
-     "names": [
-      "Wessel van der Aar"
-     ],
-     "club": "BC Drop Shot",
-     "w": 1,
-     "p": 1,
-     "games": "2-1",
-     "punten": "53-50",
-     "saldo": 3,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Joep Strooper",
-        "Dyon van Wijlick"
-       ],
-       "tclub": "FIT Almere",
-       "w": 1,
-       "score": "11-21 21-14 21-15"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Dyon van Wijlick"
-     ],
-     "club": "FIT Almere",
-     "w": 0,
-     "p": 1,
-     "games": "1-2",
-     "punten": "50-53",
-     "saldo": -3,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Wessel van der Aar",
-        "Andy Buijk"
-       ],
-       "tclub": "BC Drop Shot",
-       "w": 0,
-       "score": "21-11 14-21 15-21"
-      }
-     ]
     }
    ],
    "cats": [
@@ -6807,6 +6823,30 @@
      "code": "HD",
      "label": "Herendubbel",
      "top": [
+      {
+       "names": [
+        "Ties van der Lecq",
+        "Timo Stoffelen"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-29",
+       "saldo": 13,
+       "res": [
+        {
+         "code": "MD",
+         "tegen": [
+          "Mees Janssen",
+          "Rens Lagrouw"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-12 21-17"
+        }
+       ]
+      },
       {
        "names": [
         "Wessel van der Aar",
@@ -6860,7 +6900,56 @@
     {
      "code": "DD",
      "label": "Damesdubbel",
-     "top": []
+     "top": [
+      {
+       "names": [
+        "Alida Chen",
+        "Ilse Stoffelen"
+       ],
+       "club": "FIT Almere",
+       "w": 1,
+       "p": 1,
+       "games": "2-1",
+       "punten": "50-53",
+       "saldo": -3,
+       "res": [
+        {
+         "code": "VD",
+         "tegen": [
+          "Imke van der Aar",
+          "Tammi van Wonterghem"
+         ],
+         "tclub": "BC Drop Shot",
+         "w": 1,
+         "score": "21-17 8-21 21-15"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Imke van der Aar",
+        "Tammi van Wonterghem"
+       ],
+       "club": "BC Drop Shot",
+       "w": 0,
+       "p": 1,
+       "games": "1-2",
+       "punten": "53-50",
+       "saldo": 3,
+       "res": [
+        {
+         "code": "VD",
+         "tegen": [
+          "Alida Chen",
+          "Ilse Stoffelen"
+         ],
+         "tclub": "FIT Almere",
+         "w": 0,
+         "score": "17-21 21-8 15-21"
+        }
+       ]
+      }
+     ]
     },
     {
      "code": "GD",
@@ -11980,7 +12069,15 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Ties van der Lecq",
+   "Alida Chen",
+   "Tammi van Wonterghem",
+   "Timo Stoffelen",
+   "Imke van der Aar",
+   "Rens Lagrouw",
+   "Mees Janssen"
+  ]
  },
- "updated": "28-11-2026 19:30"
+ "updated": "28-11-2026 19:34"
 }
