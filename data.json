@@ -98,7 +98,7 @@
    "home": "Dunlop DKC",
    "away": "2dA Smashing",
    "hs": 0,
-   "as": 2,
+   "as": 3,
    "rows": [
     {
      "code": "MD",
@@ -142,7 +142,9 @@
      ],
      "away": [
       "Inger Pothuizen"
-     ]
+     ],
+     "score": "11-21 11-21",
+     "winner": "away"
     },
     {
      "code": "ME2",
@@ -790,7 +792,7 @@
      "home": "Dunlop DKC",
      "away": "2dA Smashing",
      "hs": 0,
-     "as": 2,
+     "as": 3,
      "rows": [
       {
        "code": "MD",
@@ -834,7 +836,9 @@
        ],
        "away": [
         "Inger Pothuizen"
-       ]
+       ],
+       "score": "11-21 11-21",
+       "winner": "away"
       },
       {
        "code": "ME2",
@@ -4420,6 +4424,15 @@
   },
   {
    "pos": 19,
+   "speler": "Inger Pothuizen",
+   "club": "2dA Smashing",
+   "w": 7,
+   "gp": 11,
+   "games": "16 – 12",
+   "punten": "533 – 492"
+  },
+  {
+   "pos": 20,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 7,
@@ -4428,7 +4441,7 @@
    "punten": "532 – 517"
   },
   {
-   "pos": 20,
+   "pos": 21,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 7,
@@ -4437,7 +4450,7 @@
    "punten": "634 – 638"
   },
   {
-   "pos": 21,
+   "pos": 22,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 7,
@@ -4446,7 +4459,7 @@
    "punten": "705 – 723"
   },
   {
-   "pos": 22,
+   "pos": 23,
    "speler": "Joran Kweekel",
    "club": "Dunlop DKC",
    "w": 6,
@@ -4455,7 +4468,7 @@
    "punten": "275 – 198"
   },
   {
-   "pos": 23,
+   "pos": 24,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 6,
@@ -4464,7 +4477,7 @@
    "punten": "275 – 205"
   },
   {
-   "pos": 24,
+   "pos": 25,
    "speler": "Noah Haase",
    "club": "FIT Almere",
    "w": 6,
@@ -4473,7 +4486,7 @@
    "punten": "280 – 192"
   },
   {
-   "pos": 25,
+   "pos": 26,
    "speler": "Jasper Koppen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -4482,7 +4495,7 @@
    "punten": "338 – 276"
   },
   {
-   "pos": 26,
+   "pos": 27,
    "speler": "Freek Golinski",
    "club": "2dA Smashing",
    "w": 6,
@@ -4491,7 +4504,7 @@
    "punten": "332 – 268"
   },
   {
-   "pos": 27,
+   "pos": 28,
    "speler": "Aram Mahmoud",
    "club": "BC Duinwijck",
    "w": 6,
@@ -4500,22 +4513,13 @@
    "punten": "334 – 270"
   },
   {
-   "pos": 28,
+   "pos": 29,
    "speler": "Andy Buijk",
    "club": "BC Drop Shot",
    "w": 6,
    "gp": 8,
    "games": "12 – 6",
    "punten": "345 – 295"
-  },
-  {
-   "pos": 29,
-   "speler": "Inger Pothuizen",
-   "club": "2dA Smashing",
-   "w": 6,
-   "gp": 10,
-   "games": "14 – 12",
-   "punten": "491 – 470"
   },
   {
    "pos": 30,
@@ -5059,6 +5063,15 @@
   },
   {
    "pos": 90,
+   "speler": "Tess Schwartz",
+   "club": "Dunlop DKC",
+   "w": 0,
+   "gp": 1,
+   "games": "0 – 2",
+   "punten": "22 – 42"
+  },
+  {
+   "pos": 91,
    "speler": "Liselotte van Balen",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5067,7 +5080,7 @@
    "punten": "89 – 111"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5076,7 +5089,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5085,7 +5098,7 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 93,
+   "pos": 94,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5094,7 +5107,7 @@
    "punten": "51 – 84"
   },
   {
-   "pos": 94,
+   "pos": 95,
    "speler": "Lennart Bijkerk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5103,7 +5116,7 @@
    "punten": "44 – 84"
   },
   {
-   "pos": 95,
+   "pos": 96,
    "speler": "Jop de Keijzer",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5112,7 +5125,7 @@
    "punten": "104 – 143"
   },
   {
-   "pos": 96,
+   "pos": 97,
    "speler": "Lien Lammertyn",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5121,7 +5134,7 @@
    "punten": "85 – 126"
   },
   {
-   "pos": 97,
+   "pos": 98,
    "speler": "Nagasharan Podala Vengatesh",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5130,7 +5143,7 @@
    "punten": "84 – 126"
   },
   {
-   "pos": 98,
+   "pos": 99,
    "speler": "Chloe Tsai",
    "club": "BC Drop Shot",
    "w": 0,
@@ -5139,7 +5152,7 @@
    "punten": "146 – 201"
   },
   {
-   "pos": 99,
+   "pos": 100,
    "speler": "Maureen Zewald",
    "club": "2dA Smashing",
    "w": 0,
@@ -5148,7 +5161,7 @@
    "punten": "114 – 210"
   },
   {
-   "pos": 100,
+   "pos": 101,
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5157,7 +5170,7 @@
    "punten": "223 – 379"
   },
   {
-   "pos": 101,
+   "pos": 102,
    "speler": "Mees Janssen",
    "club": "Velo Badminton",
    "w": 0,
@@ -5277,6 +5290,7 @@
   "Joep Strooper": 4885,
   "Debora Jille": 3975,
   "Ruben Jille": 4748,
+  "Inger Pothuizen": 5196,
   "Timo Stoffelen": 3970,
   "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
@@ -5287,7 +5301,6 @@
   "Freek Golinski": 5201,
   "Aram Mahmoud": 3952,
   "Andy Buijk": 5154,
-  "Inger Pothuizen": 5196,
   "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
@@ -5348,6 +5361,7 @@
   "Chloë Li": 5067,
   "Senna van den Beukel": 5072,
   "Djayden Annema": 4857,
+  "Tess Schwartz": 5780,
   "Liselotte van Balen": 5761,
   "Nienke van der Werf": 5784,
   "Ruben Hoksbergen": 4761,
@@ -5849,6 +5863,14 @@
     },
     {
      "pos": 8,
+     "speler": "Tess Schwartz",
+     "e": "0 – 1",
+     "d": "–",
+     "m": "–",
+     "tot": "0/1"
+    },
+    {
+     "pos": 9,
      "speler": "Liselotte van Balen",
      "e": "0 – 1",
      "d": "–",
@@ -5856,7 +5878,7 @@
      "tot": "0/2"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "speler": "Nienke van der Werf",
      "e": "0 – 1",
      "d": "–",
@@ -5864,7 +5886,7 @@
      "tot": "0/2"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Jop de Keijzer",
      "e": "0 – 1",
      "d": "0 – 1",
@@ -5872,7 +5894,7 @@
      "tot": "0/3"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "speler": "Nagasharan Podala Vengatesh",
      "e": "0 – 2",
      "d": "0 – 1",
@@ -6011,19 +6033,19 @@
     },
     {
      "pos": 2,
+     "speler": "Inger Pothuizen",
+     "e": "3 – 0",
+     "d": "1 – 2",
+     "m": "3 – 2",
+     "tot": "7/11"
+    },
+    {
+     "pos": 3,
      "speler": "Freek Golinski",
      "e": "–",
      "d": "4 – 0",
      "m": "2 – 1",
      "tot": "6/7"
-    },
-    {
-     "pos": 3,
-     "speler": "Inger Pothuizen",
-     "e": "2 – 0",
-     "d": "1 – 2",
-     "m": "3 – 2",
-     "tot": "6/10"
     },
     {
      "pos": 4,
@@ -6788,6 +6810,28 @@
    "speler": [
     {
      "names": [
+      "Inger Pothuizen"
+     ],
+     "club": "2dA Smashing",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-22",
+     "saldo": 20,
+     "res": [
+      {
+       "code": "VE1",
+       "tegen": [
+        "Tess Schwartz"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-11 21-11"
+      }
+     ]
+    },
+    {
+     "names": [
       "Chloë Mayer"
      ],
      "club": "BC Duinwijck",
@@ -6830,29 +6874,6 @@
        "score": "21-13 21-15"
       }
      ]
-    },
-    {
-     "names": [
-      "Mette Kool"
-     ],
-     "club": "BC Duinwijck",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-28",
-     "saldo": 14,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Myke Halkema",
-        "Veda Diemel"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-13 21-15"
-      }
-     ]
     }
    ],
    "cats": [
@@ -6865,6 +6886,28 @@
      "code": "DE",
      "label": "Damesenkel",
      "top": [
+      {
+       "names": [
+        "Inger Pothuizen"
+       ],
+       "club": "2dA Smashing",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-22",
+       "saldo": 20,
+       "res": [
+        {
+         "code": "VE1",
+         "tegen": [
+          "Tess Schwartz"
+         ],
+         "tclub": "Dunlop DKC",
+         "w": 1,
+         "score": "21-11 21-11"
+        }
+       ]
+      },
       {
        "names": [
         "Chloë Mayer"
@@ -10886,6 +10929,13 @@
       "pid": 8109597
      },
      {
+      "r": 67,
+      "n": "Tess Schwartz",
+      "pt": 4034,
+      "w": 26,
+      "pid": 3258733
+     },
+     {
       "r": 79,
       "n": "Flore Vandenhoucke",
       "pt": 3680,
@@ -11507,6 +11557,13 @@
       "pid": 1302338
      },
      {
+      "r": 90,
+      "n": "Tess Schwartz",
+      "pt": 4421,
+      "w": 27,
+      "pid": 3258733
+     },
+     {
       "r": 93,
       "n": "Nienke van der Werf",
       "pt": 4346,
@@ -11884,6 +11941,13 @@
       "pid": 1302244
      },
      {
+      "r": 82,
+      "n": "Tess Schwartz",
+      "pt": 5757,
+      "w": 30,
+      "pid": 3258733
+     },
+     {
       "r": 84,
       "n": "Daphne van den Berg",
       "pt": 5659,
@@ -12214,6 +12278,7 @@
    "Stefanie Nijsse",
    "Sterre Bang",
    "Tammi van Wonterghem",
+   "Tess Schwartz",
    "Thijs van den Berg",
    "Thomas Sibbald",
    "Ties van der Lecq",
@@ -12231,5 +12296,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 20:10"
+ "updated": "28-11-2026 20:20"
 }
