@@ -4338,21 +4338,21 @@
   },
   {
    "pos": 9,
+   "speler": "Diede Odijk",
+   "club": "FIT Almere",
+   "w": 10,
+   "gp": 17,
+   "games": "22 – 20",
+   "punten": "792 – 775"
+  },
+  {
+   "pos": 10,
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 9,
    "gp": 15,
    "games": "21 – 14",
    "punten": "665 – 623"
-  },
-  {
-   "pos": 10,
-   "speler": "Diede Odijk",
-   "club": "FIT Almere",
-   "w": 9,
-   "gp": 16,
-   "games": "20 – 19",
-   "punten": "734 – 723"
   },
   {
    "pos": 11,
@@ -4962,9 +4962,9 @@
    "speler": "Mandy Duijndam",
    "club": "BC Drop Shot",
    "w": 1,
-   "gp": 7,
-   "games": "6 – 12",
-   "punten": "274 – 356"
+   "gp": 8,
+   "games": "7 – 14",
+   "punten": "326 – 414"
   },
   {
    "pos": 79,
@@ -5258,21 +5258,21 @@
   },
   {
    "pos": 9,
+   "speler": "Diede Odijk",
+   "club": "FIT Almere",
+   "w": 10,
+   "gp": 17,
+   "games": "22 – 20",
+   "punten": "792 – 775"
+  },
+  {
+   "pos": 10,
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 9,
    "gp": 15,
    "games": "21 – 14",
    "punten": "665 – 623"
-  },
-  {
-   "pos": 10,
-   "speler": "Diede Odijk",
-   "club": "FIT Almere",
-   "w": 9,
-   "gp": 16,
-   "games": "20 – 19",
-   "punten": "734 – 723"
   }
  ],
  "ids": {
@@ -5284,8 +5284,8 @@
   "Alyssa Tirtosentono": 3977,
   "Kirsten de Wit": 4888,
   "Alida Chen": 4878,
-  "Dyon van Wijlick": 4886,
   "Diede Odijk": 4879,
+  "Dyon van Wijlick": 4886,
   "Jaymie Laurens": 5755,
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
@@ -12298,10 +12298,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Diede Odijk",
-   "Mandy Duijndam"
-  ]
+  "afwijkingen": []
  },
- "updated": "28-11-2026 20:25"
+ "updated": "28-11-2026 20:30"
 }
