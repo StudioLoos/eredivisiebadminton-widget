@@ -207,108 +207,6 @@
    ]
   },
   {
-   "home": "BC Duinwijck",
-   "away": "Velo Badminton",
-   "hs": 7,
-   "as": 0,
-   "rows": [
-    {
-     "code": "MD",
-     "home": [
-      "Ties van der Lecq",
-      "Timo Stoffelen"
-     ],
-     "away": [
-      "Mees Janssen",
-      "Rens Lagrouw"
-     ],
-     "score": "21-12 21-17",
-     "winner": "home"
-    },
-    {
-     "code": "VD",
-     "home": [
-      "Alyssa Tirtosentono",
-      "Mette Kool"
-     ],
-     "away": [
-      "Myke Halkema",
-      "Veda Diemel"
-     ],
-     "score": "21-13 21-15",
-     "winner": "home"
-    },
-    {
-     "code": "ME1",
-     "home": [
-      "Aram Mahmoud"
-     ],
-     "away": [
-      "Angus Meldrum"
-     ],
-     "score": "21-16 16-21 24-22",
-     "winner": "home"
-    },
-    {
-     "code": "VE1",
-     "home": [
-      "Novi Wieland"
-     ],
-     "away": [
-      "Veda Diemel"
-     ],
-     "score": "21-8 21-9",
-     "winner": "home"
-    },
-    {
-     "code": "ME2",
-     "home": [
-      "Timo Stoffelen"
-     ],
-     "away": [
-      "Mees Janssen"
-     ],
-     "score": "21-14 21-14",
-     "winner": "home"
-    },
-    {
-     "code": "VE2",
-     "home": [
-      "Chloë Mayer"
-     ],
-     "away": [
-      "Chloë Li"
-     ],
-     "score": "21-15 21-8",
-     "winner": "home"
-    },
-    {
-     "code": "GD1",
-     "home": [
-      "Aram Mahmoud",
-      "Alyssa Tirtosentono"
-     ],
-     "away": [
-      "Angus Meldrum",
-      "Myke Halkema"
-     ],
-     "score": "21-10 25-23",
-     "winner": "home"
-    },
-    {
-     "code": "GD2",
-     "home": [
-      "Ties van der Lecq",
-      "Mette Kool"
-     ],
-     "away": [
-      "Rens Lagrouw",
-      "Chloë Li"
-     ]
-    }
-   ]
-  },
-  {
    "home": "PK Keukens Roosterse",
    "away": "Decorette Amersfoort",
    "hs": 1,
@@ -403,6 +301,110 @@
       "Dion Hoegen",
       "Shreya Hochscheid"
      ]
+    }
+   ]
+  },
+  {
+   "home": "BC Duinwijck",
+   "away": "Velo Badminton",
+   "hs": 8,
+   "as": 0,
+   "rows": [
+    {
+     "code": "MD",
+     "home": [
+      "Ties van der Lecq",
+      "Timo Stoffelen"
+     ],
+     "away": [
+      "Mees Janssen",
+      "Rens Lagrouw"
+     ],
+     "score": "21-12 21-17",
+     "winner": "home"
+    },
+    {
+     "code": "VD",
+     "home": [
+      "Alyssa Tirtosentono",
+      "Mette Kool"
+     ],
+     "away": [
+      "Myke Halkema",
+      "Veda Diemel"
+     ],
+     "score": "21-13 21-15",
+     "winner": "home"
+    },
+    {
+     "code": "ME1",
+     "home": [
+      "Aram Mahmoud"
+     ],
+     "away": [
+      "Angus Meldrum"
+     ],
+     "score": "21-16 16-21 24-22",
+     "winner": "home"
+    },
+    {
+     "code": "VE1",
+     "home": [
+      "Novi Wieland"
+     ],
+     "away": [
+      "Veda Diemel"
+     ],
+     "score": "21-8 21-9",
+     "winner": "home"
+    },
+    {
+     "code": "ME2",
+     "home": [
+      "Timo Stoffelen"
+     ],
+     "away": [
+      "Mees Janssen"
+     ],
+     "score": "21-14 21-14",
+     "winner": "home"
+    },
+    {
+     "code": "VE2",
+     "home": [
+      "Chloë Mayer"
+     ],
+     "away": [
+      "Chloë Li"
+     ],
+     "score": "21-15 21-8",
+     "winner": "home"
+    },
+    {
+     "code": "GD1",
+     "home": [
+      "Aram Mahmoud",
+      "Alyssa Tirtosentono"
+     ],
+     "away": [
+      "Angus Meldrum",
+      "Myke Halkema"
+     ],
+     "score": "21-10 25-23",
+     "winner": "home"
+    },
+    {
+     "code": "GD2",
+     "home": [
+      "Ties van der Lecq",
+      "Mette Kool"
+     ],
+     "away": [
+      "Rens Lagrouw",
+      "Chloë Li"
+     ],
+     "score": "21-10 21-15",
+     "winner": "home"
     }
    ]
   }
@@ -937,7 +939,7 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": 7,
+     "hs": 8,
      "as": 0,
      "rows": [
       {
@@ -1032,7 +1034,9 @@
        "away": [
         "Rens Lagrouw",
         "Chloë Li"
-       ]
+       ],
+       "score": "21-10 21-15",
+       "winner": "home"
       }
      ]
     },
@@ -3993,22 +3997,6 @@
    "date": "12 december 2026",
    "matches": [
     {
-     "home": "Velo Badminton",
-     "away": "BC Drop Shot",
-     "when": "za 12 dec · 19:00",
-     "start": "2026-12-12T19:00:00",
-     "loc": "VELO hal",
-     "rows": []
-    },
-    {
-     "home": "Decorette Amersfoort",
-     "away": "Dunlop DKC",
-     "when": "za 12 dec · 19:00",
-     "start": "2026-12-12T19:00:00",
-     "loc": "Sporthal Juliana van Stolberghal",
-     "rows": []
-    },
-    {
      "home": "BC Duinwijck",
      "away": "PK Keukens Roosterse",
      "when": "za 12 dec · 19:00",
@@ -4022,6 +4010,22 @@
      "when": "za 12 dec · 19:00",
      "start": "2026-12-12T19:00:00",
      "loc": "Achterlo",
+     "rows": []
+    },
+    {
+     "home": "Decorette Amersfoort",
+     "away": "Dunlop DKC",
+     "when": "za 12 dec · 19:00",
+     "start": "2026-12-12T19:00:00",
+     "loc": "Sporthal Juliana van Stolberghal",
+     "rows": []
+    },
+    {
+     "home": "Velo Badminton",
+     "away": "BC Drop Shot",
+     "when": "za 12 dec · 19:00",
+     "start": "2026-12-12T19:00:00",
+     "loc": "VELO hal",
      "rows": []
     }
    ]
@@ -4039,19 +4043,19 @@
      "rows": []
     },
     {
-     "home": "Dunlop DKC",
-     "away": "BC Duinwijck",
-     "when": "za 19 dec · 19:00",
-     "start": "2026-12-19T19:00:00",
-     "loc": "Sporthal Hogeveld",
-     "rows": []
-    },
-    {
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
      "when": "za 19 dec · 19:00",
      "start": "2026-12-19T19:00:00",
      "loc": "Albertzaal",
+     "rows": []
+    },
+    {
+     "home": "Dunlop DKC",
+     "away": "BC Duinwijck",
+     "when": "za 19 dec · 19:00",
+     "start": "2026-12-19T19:00:00",
+     "loc": "Sporthal Hogeveld",
      "rows": []
     },
     {
@@ -4212,18 +4216,6 @@
   "date": "12 december 2026",
   "matches": [
    {
-    "home": "Velo Badminton",
-    "away": "BC Drop Shot",
-    "when": "za 12 dec · 19:00",
-    "rows": []
-   },
-   {
-    "home": "Decorette Amersfoort",
-    "away": "Dunlop DKC",
-    "when": "za 12 dec · 19:00",
-    "rows": []
-   },
-   {
     "home": "BC Duinwijck",
     "away": "PK Keukens Roosterse",
     "when": "za 12 dec · 19:00",
@@ -4234,6 +4226,18 @@
     "away": "FIT Almere",
     "when": "za 12 dec · 19:00",
     "rows": []
+   },
+   {
+    "home": "Decorette Amersfoort",
+    "away": "Dunlop DKC",
+    "when": "za 12 dec · 19:00",
+    "rows": []
+   },
+   {
+    "home": "Velo Badminton",
+    "away": "BC Drop Shot",
+    "when": "za 12 dec · 19:00",
+    "rows": []
    }
   ]
  },
@@ -4241,13 +4245,13 @@
   {
    "pos": 1,
    "team": "BC Duinwijck",
-   "pts": 50,
-   "gp": 8,
-   "w": 7,
+   "pts": 58,
+   "gp": 9,
+   "w": 8,
    "g": 0,
    "v": 1,
-   "wed": "50 – 14",
-   "games": "104 – 34"
+   "wed": "58 – 14",
+   "games": "120 – 35"
   },
   {
    "pos": 2,
@@ -4308,12 +4312,12 @@
    "pos": 7,
    "team": "Velo Badminton",
    "pts": 16,
-   "gp": 8,
+   "gp": 9,
    "w": 1,
    "g": 0,
-   "v": 7,
-   "wed": "16 – 48",
-   "games": "44 – 105"
+   "v": 8,
+   "wed": "16 – 56",
+   "games": "45 – 121"
   },
   {
    "pos": 8,
@@ -5542,6 +5546,14 @@
    "rows": [
     {
      "pos": 1,
+     "speler": "Ties van der Lecq",
+     "e": "–",
+     "d": "6 – 2",
+     "m": "6 – 1",
+     "tot": "12/15"
+    },
+    {
+     "pos": 2,
      "speler": "Brian Wassink",
      "e": "–",
      "d": "5 – 0",
@@ -5549,7 +5561,7 @@
      "tot": "11/11"
     },
     {
-     "pos": 2,
+     "pos": 3,
      "speler": "Meerte Loos",
      "e": "–",
      "d": "5 – 1",
@@ -5557,20 +5569,12 @@
      "tot": "11/12"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "speler": "Alyssa Tirtosentono",
      "e": "–",
      "d": "6 – 0",
      "m": "5 – 1",
      "tot": "11/12"
-    },
-    {
-     "pos": 4,
-     "speler": "Ties van der Lecq",
-     "e": "–",
-     "d": "6 – 2",
-     "m": "5 – 1",
-     "tot": "11/14"
     },
     {
      "pos": 5,
@@ -5617,8 +5621,8 @@
      "speler": "Mette Kool",
      "e": "2 – 1",
      "d": "1 – 0",
-     "m": "–",
-     "tot": "3/4"
+     "m": "1 – 0",
+     "tot": "4/5"
     },
     {
      "pos": 11,
@@ -6231,8 +6235,8 @@
      "speler": "Rens Lagrouw",
      "e": "–",
      "d": "1 – 8",
-     "m": "1 – 4",
-     "tot": "2/14"
+     "m": "1 – 5",
+     "tot": "2/15"
     },
     {
      "pos": 5,
@@ -6260,14 +6264,6 @@
     },
     {
      "pos": 8,
-     "speler": "Chloë Li",
-     "e": "0 – 1",
-     "d": "–",
-     "m": "–",
-     "tot": "0/1"
-    },
-    {
-     "pos": 9,
      "speler": "Senna van den Beukel",
      "e": "–",
      "d": "0 – 1",
@@ -6275,12 +6271,20 @@
      "tot": "0/1"
     },
     {
-     "pos": 10,
+     "pos": 9,
      "speler": "Dennis Eversdijk",
      "e": "0 – 1",
      "d": "–",
      "m": "–",
      "tot": "0/1"
+    },
+    {
+     "pos": 10,
+     "speler": "Chloë Li",
+     "e": "0 – 1",
+     "d": "–",
+     "m": "0 – 1",
+     "tot": "0/2"
     },
     {
      "pos": 11,
@@ -6896,6 +6900,72 @@
    "speler": [
     {
      "names": [
+      "Mette Kool"
+     ],
+     "club": "BC Duinwijck",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-53",
+     "saldo": 31,
+     "res": [
+      {
+       "code": "VD",
+       "tegen": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-13 21-15"
+      },
+      {
+       "code": "GD2",
+       "tegen": [
+        "Rens Lagrouw",
+        "Chloë Li"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-10 21-15"
+      }
+     ]
+    },
+    {
+     "names": [
+      "Ties van der Lecq"
+     ],
+     "club": "BC Duinwijck",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-54",
+     "saldo": 30,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Mees Janssen",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-12 21-17"
+      },
+      {
+       "code": "GD2",
+       "tegen": [
+        "Rens Lagrouw",
+        "Chloë Li"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-10 21-15"
+      }
+     ]
+    },
+    {
+     "names": [
       "Timo Stoffelen"
      ],
      "club": "BC Duinwijck",
@@ -6923,71 +6993,6 @@
        "tclub": "Velo Badminton",
        "w": 1,
        "score": "21-14 21-14"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Alyssa Tirtosentono"
-     ],
-     "club": "BC Duinwijck",
-     "w": 2,
-     "p": 2,
-     "games": "4-0",
-     "punten": "88-61",
-     "saldo": 27,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Myke Halkema",
-        "Veda Diemel"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-13 21-15"
-      },
-      {
-       "code": "GD1",
-       "tegen": [
-        "Angus Meldrum",
-        "Myke Halkema"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-10 25-23"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Lieke Maes"
-     ],
-     "club": "2dA Smashing",
-     "w": 2,
-     "p": 2,
-     "games": "4-1",
-     "punten": "103-79",
-     "saldo": 24,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Jaymie Laurens",
-        "Lieke van Parys"
-       ],
-       "tclub": "Dunlop DKC",
-       "w": 1,
-       "score": "21-16 19-21 21-14"
-      },
-      {
-       "code": "VE2",
-       "tegen": [
-        "Aditi Prabhudesai"
-       ],
-       "tclub": "Dunlop DKC",
-       "w": 1,
-       "score": "21-10 21-18"
       }
      ]
     }
@@ -7299,6 +7304,30 @@
      "top": [
       {
        "names": [
+        "Ties van der Lecq",
+        "Mette Kool"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-25",
+       "saldo": 17,
+       "res": [
+        {
+         "code": "GD2",
+         "tegen": [
+          "Rens Lagrouw",
+          "Chloë Li"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-10 21-15"
+        }
+       ]
+      },
+      {
+       "names": [
         "Aram Mahmoud",
         "Alyssa Tirtosentono"
        ],
@@ -7342,30 +7371,6 @@
          "tclub": "2dA Smashing",
          "w": 1,
          "score": "21-19 21-16"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Joep Strooper",
-        "Alida Chen"
-       ],
-       "club": "FIT Almere",
-       "w": 1,
-       "p": 1,
-       "games": "0-0",
-       "punten": "0-0",
-       "saldo": 0,
-       "res": [
-        {
-         "code": "GD1",
-         "tegen": [
-          "Wessel van der Aar",
-          "Imke van der Aar"
-         ],
-         "tclub": "BC Drop Shot",
-         "w": 1,
-         "score": " (opgave)"
         }
        ]
       }
@@ -12572,7 +12577,12 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Ties van der Lecq",
+   "Mette Kool",
+   "Rens Lagrouw",
+   "Chloë Li"
+  ]
  },
- "updated": "28-11-2026 21:30"
+ "updated": "28-11-2026 21:35"
 }

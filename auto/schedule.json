@@ -127,16 +127,16 @@
 },
 {
 "start": "2026-10-31T19:00:00",
-"home": "PK Keukens Roosterse",
-"away": "FIT Almere",
+"home": "BC Duinwijck",
+"away": "2dA Smashing",
 "lineup": true,
 "done_at": "2026-10-31T22:08:02"
 },
 {
 "start": "2026-10-31T19:00:00",
-"home": "BC Duinwijck",
-"away": "2dA Smashing",
-"lineup": true,
+"home": "PK Keukens Roosterse",
+"away": "FIT Almere",
+"lineup": false,
 "done_at": "2026-10-31T22:08:02"
 },
 {
@@ -225,31 +225,17 @@
 },
 {
 "start": "2026-11-28T19:00:00",
-"home": "BC Duinwijck",
-"away": "Velo Badminton",
-"lineup": true,
-"done_at": null
-},
-{
-"start": "2026-11-28T19:00:00",
 "home": "PK Keukens Roosterse",
 "away": "Decorette Amersfoort",
 "lineup": true,
 "done_at": null
 },
 {
-"start": "2026-12-12T19:00:00",
-"home": "Velo Badminton",
-"away": "BC Drop Shot",
-"lineup": false,
-"done_at": null
-},
-{
-"start": "2026-12-12T19:00:00",
-"home": "Decorette Amersfoort",
-"away": "Dunlop DKC",
-"lineup": false,
-"done_at": null
+"start": "2026-11-28T19:00:00",
+"home": "BC Duinwijck",
+"away": "Velo Badminton",
+"lineup": true,
+"done_at": "2026-11-28T20:35:25"
 },
 {
 "start": "2026-12-12T19:00:00",
@@ -266,6 +252,20 @@
 "done_at": null
 },
 {
+"start": "2026-12-12T19:00:00",
+"home": "Decorette Amersfoort",
+"away": "Dunlop DKC",
+"lineup": false,
+"done_at": null
+},
+{
+"start": "2026-12-12T19:00:00",
+"home": "Velo Badminton",
+"away": "BC Drop Shot",
+"lineup": false,
+"done_at": null
+},
+{
 "start": "2026-12-19T18:30:00",
 "home": "BC Drop Shot",
 "away": "2dA Smashing",
@@ -274,15 +274,15 @@
 },
 {
 "start": "2026-12-19T19:00:00",
-"home": "Dunlop DKC",
-"away": "BC Duinwijck",
+"home": "PK Keukens Roosterse",
+"away": "Velo Badminton",
 "lineup": false,
 "done_at": null
 },
 {
 "start": "2026-12-19T19:00:00",
-"home": "PK Keukens Roosterse",
-"away": "Velo Badminton",
+"home": "Dunlop DKC",
+"away": "BC Duinwijck",
 "lineup": false,
 "done_at": null
 },
