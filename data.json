@@ -1,24 +1,24 @@
 {
- "round": "Speelronde 7",
- "date": "14 & 15 november 2026",
+ "round": "Speelronde 8",
+ "date": "28 november 2026",
  "matches": [
   {
    "home": "BC Drop Shot",
-   "away": "Dunlop DKC",
-   "hs": 7,
-   "as": 1,
+   "away": "FIT Almere",
+   "hs": 1,
+   "as": 0,
    "rows": [
     {
      "code": "MD",
      "home": [
-      "Andy Buijk",
-      "Wessel van der Aar"
+      "Wessel van der Aar",
+      "Andy Buijk"
      ],
      "away": [
-      "Thomas Sibbald",
-      "Jop de Keijzer"
+      "Joep Strooper",
+      "Dyon van Wijlick"
      ],
-     "score": "21-13 21-11",
+     "score": "11-21 21-14 21-15",
      "winner": "home"
     },
     {
@@ -28,55 +28,45 @@
       "Tammi van Wonterghem"
      ],
      "away": [
-      "Jaymie Laurens",
-      "Flora Wang"
-     ],
-     "score": "18-21 21-13 21-12",
-     "winner": "home"
+      "Alida Chen",
+      "Ilse Stoffelen"
+     ]
     },
     {
      "code": "ME1",
      "home": [
-      "Lars Kros"
+      "Nick Fransman"
      ],
      "away": [
-      "Mark Caljouw"
-     ],
-     "score": "15-21 13-21",
-     "winner": "away"
+      "Dennis Koppen"
+     ]
     },
     {
      "code": "VE1",
      "home": [
-      "Clara Lassaux"
+      "Mandy Duijndam"
      ],
      "away": [
-      "Flora Wang"
-     ],
-     "score": "21-15 24-22",
-     "winner": "home"
+      "Diede Odijk"
+     ]
     },
     {
      "code": "ME2",
      "home": [
-      "Sean Fanseda"
+      "Lars Kros"
      ],
      "away": [
-      "Thomas Sibbald"
-     ],
-     "score": "21-13 19-21 21-19",
-     "winner": "home"
+      "Djayden Annema"
+     ]
     },
     {
      "code": "VE2",
      "home": [
-      "Mandy Duijndam"
+      "Tammi van Wonterghem"
      ],
      "away": [
-      "Nienke van der Werf"
-     ],
-     "score": "21-14 21-18",
-     "winner": "home"
+      "Ilse Stoffelen"
+     ]
     },
     {
      "code": "GD1",
@@ -85,336 +75,284 @@
       "Imke van der Aar"
      ],
      "away": [
-      "Mark Caljouw",
-      "Jaymie Laurens"
-     ],
-     "score": "21-17 13-21 21-12",
-     "winner": "home"
+      "Joep Strooper",
+      "Alida Chen"
+     ]
     },
     {
      "code": "GD2",
      "home": [
       "Andy Buijk",
-      "Tammi van Wonterghem"
+      "Yuanyuan Jiang"
      ],
      "away": [
-      "Jop de Keijzer",
-      "Nienke van der Werf"
-     ],
-     "score": "21-12 21-10",
-     "winner": "home"
+      "Dyon van Wijlick",
+      "Diede Odijk"
+     ]
     }
    ]
   },
   {
-   "home": "2dA Smashing",
-   "away": "PK Keukens Roosterse",
-   "hs": 7,
-   "as": 1,
+   "home": "Dunlop DKC",
+   "away": "2dA Smashing",
+   "hs": "",
+   "as": "",
    "rows": [
     {
      "code": "MD",
      "home": [
-      "Robin Tabeling",
-      "Freek Golinski"
+      "Gijs Duijs",
+      "Thomas Sibbald"
      ],
      "away": [
-      "Noah Jongen",
-      "Thijs van den Berg"
-     ],
-     "score": "21-14 21-10",
-     "winner": "home"
+      "Casper Spaans",
+      "Robin Tabeling"
+     ]
     },
     {
      "code": "VD",
      "home": [
-      "Lieke Maes",
-      "Sterre Bang"
+      "Jaymie Laurens",
+      "Lieke van Parys"
      ],
      "away": [
-      "Iris van Leijsen",
-      "Flore Vandenhoucke"
-     ],
-     "score": "14-21 21-16 14-21",
-     "winner": "away"
+      "Lieke Maes",
+      "Sterre Bang"
+     ]
     },
     {
      "code": "ME1",
      "home": [
-      "Marijn Put"
+      "Mark Caljouw"
      ],
      "away": [
-      "Vihaan Shah"
-     ],
-     "score": "21-19 21-15",
-     "winner": "home"
+      "Marijn Put"
+     ]
     },
     {
      "code": "VE1",
      "home": [
-      "Inger Pothuizen"
+      "Tess Schwartz"
      ],
      "away": [
-      "Flore Vandenhoucke"
-     ],
-     "score": "21-12 19-21 21-19",
-     "winner": "home"
+      "Inger Pothuizen"
+     ]
     },
     {
      "code": "ME2",
      "home": [
-      "Jonah Quintens"
+      "Thomas Sibbald"
      ],
      "away": [
-      "Thijs van den Berg"
-     ],
-     "score": "21-11 21-17",
-     "winner": "home"
+      "Jonah Quintens"
+     ]
     },
     {
      "code": "VE2",
      "home": [
-      "Leonie Rovers"
+      "Aditi Prabhudesai"
      ],
      "away": [
-      "Iris van Leijsen"
-     ],
-     "score": "21-13 16-21 25-23",
-     "winner": "home"
+      "Lieke Maes"
+     ]
     },
     {
      "code": "GD1",
      "home": [
-      "Robin Tabeling",
-      "Sterre Bang"
+      "Mark Caljouw",
+      "Jaymie Laurens"
      ],
      "away": [
-      "Noah Jongen",
-      "Stefanie Nijsse"
-     ],
-     "score": "21-13 21-16",
-     "winner": "home"
+      "Robin Tabeling",
+      "Sterre Bang"
+     ]
     },
     {
      "code": "GD2",
      "home": [
-      "Freek Golinski",
-      "Inger Pothuizen"
+      "Gijs Duijs",
+      "Lieke van Parys"
      ],
      "away": [
-      "Rik Hermans",
-      "Lien Lammertyn"
-     ],
-     "score": "21-17 21-15",
-     "winner": "home"
+      "Marijn Put",
+      "Inger Pothuizen"
+     ]
     }
    ]
   },
   {
-   "home": "Decorette Amersfoort",
+   "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": 7,
-   "as": 1,
+   "hs": "",
+   "as": "",
    "rows": [
     {
      "code": "MD",
      "home": [
-      "Ruben Jille",
-      "Ruben Wijnands"
+      "Ties van der Lecq",
+      "Timo Stoffelen"
      ],
      "away": [
-      "Rens Lagrouw",
-      "Senna van den Beukel"
-     ],
-     "score": "21-12 21-11",
-     "winner": "home"
+      "Mees Janssen",
+      "Rens Lagrouw"
+     ]
     },
     {
      "code": "VD",
      "home": [
-      "Kelly van Buiten",
-      "Shreya Hochscheid"
+      "Alyssa Tirtosentono",
+      "Mette Kool"
      ],
      "away": [
       "Myke Halkema",
       "Veda Diemel"
-     ],
-     "score": "21-19 21-18",
-     "winner": "home"
+     ]
     },
     {
      "code": "ME1",
      "home": [
-      "Imka Putrama Arlin"
+      "Aram Mahmoud"
      ],
      "away": [
       "Angus Meldrum"
-     ],
-     "score": "21-18 21-19",
-     "winner": "home"
+     ]
     },
     {
      "code": "VE1",
      "home": [
-      "Anouk van Wijk"
+      "Novi Wieland"
      ],
      "away": [
-      "Amy Tan"
-     ],
-     "score": "13-21 15-21",
-     "winner": "away"
+      "Veda Diemel"
+     ]
     },
     {
      "code": "ME2",
      "home": [
-      "Dion Hoegen"
+      "Timo Stoffelen"
      ],
      "away": [
-      "Dennis Eversdijk"
-     ],
-     "score": "21-7 26-24",
-     "winner": "home"
+      "Mees Janssen"
+     ]
     },
     {
      "code": "VE2",
      "home": [
-      "Esmeralda van Drunen"
+      "Chloë Mayer"
      ],
      "away": [
-      "Veda Diemel"
-     ],
-     "score": "21-17 21-19",
-     "winner": "home"
+      "Chloë Li"
+     ]
     },
     {
      "code": "GD1",
      "home": [
-      "Ruben Jille",
-      "Kelly van Buiten"
+      "Aram Mahmoud",
+      "Alyssa Tirtosentono"
      ],
      "away": [
       "Angus Meldrum",
       "Myke Halkema"
-     ],
-     "score": "21-12 21-13",
-     "winner": "home"
+     ]
     },
     {
      "code": "GD2",
      "home": [
-      "Imka Putrama Arlin",
-      "Shreya Hochscheid"
+      "Ties van der Lecq",
+      "Mette Kool"
      ],
      "away": [
       "Rens Lagrouw",
-      "Amy Tan"
-     ],
-     "score": "18-21 21-17 21-13",
-     "winner": "home"
+      "Chloë Li"
+     ]
     }
    ]
   },
   {
-   "home": "FIT Almere",
-   "away": "BC Duinwijck",
-   "hs": 5,
-   "as": 3,
+   "home": "PK Keukens Roosterse",
+   "away": "Decorette Amersfoort",
+   "hs": "",
+   "as": "",
    "rows": [
     {
      "code": "MD",
      "home": [
-      "Dyon van Wijlick",
-      "Joep Strooper"
+      "Noah Jongen",
+      "Rik Hermans"
      ],
      "away": [
-      "Ties van der Lecq",
-      "Timo Stoffelen"
-     ],
-     "score": "21-13 21-13",
-     "winner": "home"
+      "Ruben Jille",
+      "Ruben Wijnands"
+     ]
     },
     {
      "code": "VD",
      "home": [
-      "Kirsten de Wit",
-      "Diede Odijk"
+      "Iris van Leijsen",
+      "Florentine Schoffski"
      ],
      "away": [
-      "Meerte Loos",
-      "Debora Jille"
-     ],
-     "score": "21-14 23-21",
-     "winner": "home"
+      "Kelly van Buiten",
+      "Shreya Hochscheid"
+     ]
     },
     {
      "code": "ME1",
      "home": [
-      "Noah Haase"
+      "Vihaan Shah"
      ],
      "away": [
-      "Aram Mahmoud"
-     ],
-     "score": "21-15 21-15",
-     "winner": "home"
+      "Dion Hoegen"
+     ]
     },
     {
      "code": "VE1",
      "home": [
-      "Hristomira Popovska"
+      "Florentine Schoffski"
      ],
      "away": [
-      "Novi Wieland"
-     ],
-     "score": "21-8 21-15",
-     "winner": "home"
+      "Anouk van Wijk"
+     ]
     },
     {
      "code": "ME2",
      "home": [
-      "Dennis Koppen"
+      "Sander Prenen"
      ],
      "away": [
-      "Timo Stoffelen"
-     ],
-     "score": "19-21 21-13 21-16",
-     "winner": "home"
+      "Berend van Brenk"
+     ]
     },
     {
      "code": "VE2",
      "home": [
-      "Diede Odijk"
+      "Xenia Koelmel"
      ],
      "away": [
-      "Chloë Mayer"
-     ],
-     "score": "10-21 14-21",
-     "winner": "away"
+      "Esmeralda van Drunen"
+     ]
     },
     {
      "code": "GD1",
      "home": [
-      "Dyon van Wijlick",
-      "Kirsten de Wit"
+      "Noah Jongen",
+      "Iris van Leijsen"
      ],
      "away": [
-      "Ties van der Lecq",
-      "Debora Jille"
-     ],
-     "score": "8-21 21-16 22-24",
-     "winner": "away"
+      "Ruben Jille",
+      "Kelly van Buiten"
+     ]
     },
     {
      "code": "GD2",
      "home": [
-      "Joep Strooper",
-      "Alida Chen"
+      "Rik Hermans",
+      "Xenia Koelmel"
      ],
      "away": [
-      "Aram Mahmoud",
-      "Meerte Loos"
-     ],
-     "score": "13-21 10-21",
-     "winner": "away"
+      "Dion Hoegen",
+      "Shreya Hochscheid"
+     ]
     }
    ]
   }
@@ -733,6 +671,366 @@
        ],
        "score": "21-13 21-14",
        "winner": "home"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": "Speelronde 8",
+   "date": "28 november",
+   "matches": [
+    {
+     "home": "BC Drop Shot",
+     "away": "FIT Almere",
+     "hs": 1,
+     "as": 0,
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Wessel van der Aar",
+        "Andy Buijk"
+       ],
+       "away": [
+        "Joep Strooper",
+        "Dyon van Wijlick"
+       ],
+       "score": "11-21 21-14 21-15",
+       "winner": "home"
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Imke van der Aar",
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Alida Chen",
+        "Ilse Stoffelen"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Nick Fransman"
+       ],
+       "away": [
+        "Dennis Koppen"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Mandy Duijndam"
+       ],
+       "away": [
+        "Diede Odijk"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Lars Kros"
+       ],
+       "away": [
+        "Djayden Annema"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Ilse Stoffelen"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Wessel van der Aar",
+        "Imke van der Aar"
+       ],
+       "away": [
+        "Joep Strooper",
+        "Alida Chen"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Andy Buijk",
+        "Yuanyuan Jiang"
+       ],
+       "away": [
+        "Dyon van Wijlick",
+        "Diede Odijk"
+       ]
+      }
+     ]
+    },
+    {
+     "home": "Dunlop DKC",
+     "away": "2dA Smashing",
+     "hs": "",
+     "as": "",
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Gijs Duijs",
+        "Thomas Sibbald"
+       ],
+       "away": [
+        "Casper Spaans",
+        "Robin Tabeling"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Jaymie Laurens",
+        "Lieke van Parys"
+       ],
+       "away": [
+        "Lieke Maes",
+        "Sterre Bang"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Mark Caljouw"
+       ],
+       "away": [
+        "Marijn Put"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Tess Schwartz"
+       ],
+       "away": [
+        "Inger Pothuizen"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Thomas Sibbald"
+       ],
+       "away": [
+        "Jonah Quintens"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Aditi Prabhudesai"
+       ],
+       "away": [
+        "Lieke Maes"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Mark Caljouw",
+        "Jaymie Laurens"
+       ],
+       "away": [
+        "Robin Tabeling",
+        "Sterre Bang"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Gijs Duijs",
+        "Lieke van Parys"
+       ],
+       "away": [
+        "Marijn Put",
+        "Inger Pothuizen"
+       ]
+      }
+     ]
+    },
+    {
+     "home": "BC Duinwijck",
+     "away": "Velo Badminton",
+     "hs": "",
+     "as": "",
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Ties van der Lecq",
+        "Timo Stoffelen"
+       ],
+       "away": [
+        "Mees Janssen",
+        "Rens Lagrouw"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Alyssa Tirtosentono",
+        "Mette Kool"
+       ],
+       "away": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Aram Mahmoud"
+       ],
+       "away": [
+        "Angus Meldrum"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Novi Wieland"
+       ],
+       "away": [
+        "Veda Diemel"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Timo Stoffelen"
+       ],
+       "away": [
+        "Mees Janssen"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Chloë Mayer"
+       ],
+       "away": [
+        "Chloë Li"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Aram Mahmoud",
+        "Alyssa Tirtosentono"
+       ],
+       "away": [
+        "Angus Meldrum",
+        "Myke Halkema"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Ties van der Lecq",
+        "Mette Kool"
+       ],
+       "away": [
+        "Rens Lagrouw",
+        "Chloë Li"
+       ]
+      }
+     ]
+    },
+    {
+     "home": "PK Keukens Roosterse",
+     "away": "Decorette Amersfoort",
+     "hs": "",
+     "as": "",
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Noah Jongen",
+        "Rik Hermans"
+       ],
+       "away": [
+        "Ruben Jille",
+        "Ruben Wijnands"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Iris van Leijsen",
+        "Florentine Schoffski"
+       ],
+       "away": [
+        "Kelly van Buiten",
+        "Shreya Hochscheid"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Vihaan Shah"
+       ],
+       "away": [
+        "Dion Hoegen"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Florentine Schoffski"
+       ],
+       "away": [
+        "Anouk van Wijk"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Sander Prenen"
+       ],
+       "away": [
+        "Berend van Brenk"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Xenia Koelmel"
+       ],
+       "away": [
+        "Esmeralda van Drunen"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Noah Jongen",
+        "Iris van Leijsen"
+       ],
+       "away": [
+        "Ruben Jille",
+        "Kelly van Buiten"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Rik Hermans",
+        "Xenia Koelmel"
+       ],
+       "away": [
+        "Dion Hoegen",
+        "Shreya Hochscheid"
+       ]
       }
      ]
     }
@@ -3591,368 +3889,6 @@
  ],
  "schema": [
   {
-   "round": "Speelronde 8",
-   "date": "28 november 2026",
-   "matches": [
-    {
-     "home": "BC Drop Shot",
-     "away": "FIT Almere",
-     "when": "za 28 nov · 18:30",
-     "start": "2026-11-28T18:30:00",
-     "loc": "Sportcentrum Mariahoeve",
-     "rows": [
-      {
-       "code": "MD",
-       "home": [
-        "Wessel van der Aar",
-        "Andy Buijk"
-       ],
-       "away": [
-        "Joep Strooper",
-        "Dyon van Wijlick"
-       ]
-      },
-      {
-       "code": "VD",
-       "home": [
-        "Imke van der Aar",
-        "Tammi van Wonterghem"
-       ],
-       "away": [
-        "Alida Chen",
-        "Ilse Stoffelen"
-       ]
-      },
-      {
-       "code": "ME1",
-       "home": [
-        "Nick Fransman"
-       ],
-       "away": [
-        "Dennis Koppen"
-       ]
-      },
-      {
-       "code": "VE1",
-       "home": [
-        "Mandy Duijndam"
-       ],
-       "away": [
-        "Diede Odijk"
-       ]
-      },
-      {
-       "code": "ME2",
-       "home": [
-        "Lars Kros"
-       ],
-       "away": [
-        "Djayden Annema"
-       ]
-      },
-      {
-       "code": "VE2",
-       "home": [
-        "Tammi van Wonterghem"
-       ],
-       "away": [
-        "Ilse Stoffelen"
-       ]
-      },
-      {
-       "code": "GD1",
-       "home": [
-        "Wessel van der Aar",
-        "Imke van der Aar"
-       ],
-       "away": [
-        "Joep Strooper",
-        "Alida Chen"
-       ]
-      },
-      {
-       "code": "GD2",
-       "home": [
-        "Andy Buijk",
-        "Yuanyuan Jiang"
-       ],
-       "away": [
-        "Dyon van Wijlick",
-        "Diede Odijk"
-       ]
-      }
-     ]
-    },
-    {
-     "home": "Dunlop DKC",
-     "away": "2dA Smashing",
-     "when": "za 28 nov · 19:00",
-     "start": "2026-11-28T19:00:00",
-     "loc": "Sporthal Hogeveld",
-     "rows": [
-      {
-       "code": "MD",
-       "home": [
-        "Gijs Duijs",
-        "Thomas Sibbald"
-       ],
-       "away": [
-        "Casper Spaans",
-        "Robin Tabeling"
-       ]
-      },
-      {
-       "code": "VD",
-       "home": [
-        "Jaymie Laurens",
-        "Lieke van Parys"
-       ],
-       "away": [
-        "Lieke Maes",
-        "Sterre Bang"
-       ]
-      },
-      {
-       "code": "ME1",
-       "home": [
-        "Mark Caljouw"
-       ],
-       "away": [
-        "Marijn Put"
-       ]
-      },
-      {
-       "code": "VE1",
-       "home": [
-        "Tess Schwartz"
-       ],
-       "away": [
-        "Inger Pothuizen"
-       ]
-      },
-      {
-       "code": "ME2",
-       "home": [
-        "Thomas Sibbald"
-       ],
-       "away": [
-        "Jonah Quintens"
-       ]
-      },
-      {
-       "code": "VE2",
-       "home": [
-        "Aditi Prabhudesai"
-       ],
-       "away": [
-        "Lieke Maes"
-       ]
-      },
-      {
-       "code": "GD1",
-       "home": [
-        "Mark Caljouw",
-        "Jaymie Laurens"
-       ],
-       "away": [
-        "Robin Tabeling",
-        "Sterre Bang"
-       ]
-      },
-      {
-       "code": "GD2",
-       "home": [
-        "Gijs Duijs",
-        "Lieke van Parys"
-       ],
-       "away": [
-        "Marijn Put",
-        "Inger Pothuizen"
-       ]
-      }
-     ]
-    },
-    {
-     "home": "BC Duinwijck",
-     "away": "Velo Badminton",
-     "when": "za 28 nov · 19:00",
-     "start": "2026-11-28T19:00:00",
-     "loc": "DEGIRO-hal",
-     "rows": [
-      {
-       "code": "MD",
-       "home": [
-        "Ties van der Lecq",
-        "Timo Stoffelen"
-       ],
-       "away": [
-        "Mees Janssen",
-        "Rens Lagrouw"
-       ]
-      },
-      {
-       "code": "VD",
-       "home": [
-        "Alyssa Tirtosentono",
-        "Mette Kool"
-       ],
-       "away": [
-        "Myke Halkema",
-        "Veda Diemel"
-       ]
-      },
-      {
-       "code": "ME1",
-       "home": [
-        "Aram Mahmoud"
-       ],
-       "away": [
-        "Angus Meldrum"
-       ]
-      },
-      {
-       "code": "VE1",
-       "home": [
-        "Novi Wieland"
-       ],
-       "away": [
-        "Veda Diemel"
-       ]
-      },
-      {
-       "code": "ME2",
-       "home": [
-        "Timo Stoffelen"
-       ],
-       "away": [
-        "Mees Janssen"
-       ]
-      },
-      {
-       "code": "VE2",
-       "home": [
-        "Chloë Mayer"
-       ],
-       "away": [
-        "Chloë Li"
-       ]
-      },
-      {
-       "code": "GD1",
-       "home": [
-        "Aram Mahmoud",
-        "Alyssa Tirtosentono"
-       ],
-       "away": [
-        "Angus Meldrum",
-        "Myke Halkema"
-       ]
-      },
-      {
-       "code": "GD2",
-       "home": [
-        "Ties van der Lecq",
-        "Mette Kool"
-       ],
-       "away": [
-        "Rens Lagrouw",
-        "Chloë Li"
-       ]
-      }
-     ]
-    },
-    {
-     "home": "PK Keukens Roosterse",
-     "away": "Decorette Amersfoort",
-     "when": "za 28 nov · 19:00",
-     "start": "2026-11-28T19:00:00",
-     "loc": "Albertzaal",
-     "rows": [
-      {
-       "code": "MD",
-       "home": [
-        "Noah Jongen",
-        "Rik Hermans"
-       ],
-       "away": [
-        "Ruben Jille",
-        "Ruben Wijnands"
-       ]
-      },
-      {
-       "code": "VD",
-       "home": [
-        "Iris van Leijsen",
-        "Florentine Schoffski"
-       ],
-       "away": [
-        "Kelly van Buiten",
-        "Shreya Hochscheid"
-       ]
-      },
-      {
-       "code": "ME1",
-       "home": [
-        "Vihaan Shah"
-       ],
-       "away": [
-        "Dion Hoegen"
-       ]
-      },
-      {
-       "code": "VE1",
-       "home": [
-        "Florentine Schoffski"
-       ],
-       "away": [
-        "Anouk van Wijk"
-       ]
-      },
-      {
-       "code": "ME2",
-       "home": [
-        "Sander Prenen"
-       ],
-       "away": [
-        "Berend van Brenk"
-       ]
-      },
-      {
-       "code": "VE2",
-       "home": [
-        "Xenia Koelmel"
-       ],
-       "away": [
-        "Esmeralda van Drunen"
-       ]
-      },
-      {
-       "code": "GD1",
-       "home": [
-        "Noah Jongen",
-        "Iris van Leijsen"
-       ],
-       "away": [
-        "Ruben Jille",
-        "Kelly van Buiten"
-       ]
-      },
-      {
-       "code": "GD2",
-       "home": [
-        "Rik Hermans",
-        "Xenia Koelmel"
-       ],
-       "away": [
-        "Dion Hoegen",
-        "Shreya Hochscheid"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "round": "Speelronde 9",
    "date": "12 december 2026",
    "matches": [
@@ -4172,356 +4108,32 @@
   }
  ],
  "programma": {
-  "round": "Speelronde 8",
-  "date": "28 november 2026",
+  "round": "Speelronde 9",
+  "date": "12 december 2026",
   "matches": [
    {
-    "home": "BC Drop Shot",
-    "away": "FIT Almere",
-    "when": "za 28 nov · 18:30",
-    "rows": [
-     {
-      "code": "MD",
-      "home": [
-       "Wessel van der Aar",
-       "Andy Buijk"
-      ],
-      "away": [
-       "Joep Strooper",
-       "Dyon van Wijlick"
-      ]
-     },
-     {
-      "code": "VD",
-      "home": [
-       "Imke van der Aar",
-       "Tammi van Wonterghem"
-      ],
-      "away": [
-       "Alida Chen",
-       "Ilse Stoffelen"
-      ]
-     },
-     {
-      "code": "ME1",
-      "home": [
-       "Nick Fransman"
-      ],
-      "away": [
-       "Dennis Koppen"
-      ]
-     },
-     {
-      "code": "VE1",
-      "home": [
-       "Mandy Duijndam"
-      ],
-      "away": [
-       "Diede Odijk"
-      ]
-     },
-     {
-      "code": "ME2",
-      "home": [
-       "Lars Kros"
-      ],
-      "away": [
-       "Djayden Annema"
-      ]
-     },
-     {
-      "code": "VE2",
-      "home": [
-       "Tammi van Wonterghem"
-      ],
-      "away": [
-       "Ilse Stoffelen"
-      ]
-     },
-     {
-      "code": "GD1",
-      "home": [
-       "Wessel van der Aar",
-       "Imke van der Aar"
-      ],
-      "away": [
-       "Joep Strooper",
-       "Alida Chen"
-      ]
-     },
-     {
-      "code": "GD2",
-      "home": [
-       "Andy Buijk",
-       "Yuanyuan Jiang"
-      ],
-      "away": [
-       "Dyon van Wijlick",
-       "Diede Odijk"
-      ]
-     }
-    ]
+    "home": "Velo Badminton",
+    "away": "BC Drop Shot",
+    "when": "za 12 dec · 19:00",
+    "rows": []
    },
    {
-    "home": "Dunlop DKC",
-    "away": "2dA Smashing",
-    "when": "za 28 nov · 19:00",
-    "rows": [
-     {
-      "code": "MD",
-      "home": [
-       "Gijs Duijs",
-       "Thomas Sibbald"
-      ],
-      "away": [
-       "Casper Spaans",
-       "Robin Tabeling"
-      ]
-     },
-     {
-      "code": "VD",
-      "home": [
-       "Jaymie Laurens",
-       "Lieke van Parys"
-      ],
-      "away": [
-       "Lieke Maes",
-       "Sterre Bang"
-      ]
-     },
-     {
-      "code": "ME1",
-      "home": [
-       "Mark Caljouw"
-      ],
-      "away": [
-       "Marijn Put"
-      ]
-     },
-     {
-      "code": "VE1",
-      "home": [
-       "Tess Schwartz"
-      ],
-      "away": [
-       "Inger Pothuizen"
-      ]
-     },
-     {
-      "code": "ME2",
-      "home": [
-       "Thomas Sibbald"
-      ],
-      "away": [
-       "Jonah Quintens"
-      ]
-     },
-     {
-      "code": "VE2",
-      "home": [
-       "Aditi Prabhudesai"
-      ],
-      "away": [
-       "Lieke Maes"
-      ]
-     },
-     {
-      "code": "GD1",
-      "home": [
-       "Mark Caljouw",
-       "Jaymie Laurens"
-      ],
-      "away": [
-       "Robin Tabeling",
-       "Sterre Bang"
-      ]
-     },
-     {
-      "code": "GD2",
-      "home": [
-       "Gijs Duijs",
-       "Lieke van Parys"
-      ],
-      "away": [
-       "Marijn Put",
-       "Inger Pothuizen"
-      ]
-     }
-    ]
+    "home": "Decorette Amersfoort",
+    "away": "Dunlop DKC",
+    "when": "za 12 dec · 19:00",
+    "rows": []
    },
    {
     "home": "BC Duinwijck",
-    "away": "Velo Badminton",
-    "when": "za 28 nov · 19:00",
-    "rows": [
-     {
-      "code": "MD",
-      "home": [
-       "Ties van der Lecq",
-       "Timo Stoffelen"
-      ],
-      "away": [
-       "Mees Janssen",
-       "Rens Lagrouw"
-      ]
-     },
-     {
-      "code": "VD",
-      "home": [
-       "Alyssa Tirtosentono",
-       "Mette Kool"
-      ],
-      "away": [
-       "Myke Halkema",
-       "Veda Diemel"
-      ]
-     },
-     {
-      "code": "ME1",
-      "home": [
-       "Aram Mahmoud"
-      ],
-      "away": [
-       "Angus Meldrum"
-      ]
-     },
-     {
-      "code": "VE1",
-      "home": [
-       "Novi Wieland"
-      ],
-      "away": [
-       "Veda Diemel"
-      ]
-     },
-     {
-      "code": "ME2",
-      "home": [
-       "Timo Stoffelen"
-      ],
-      "away": [
-       "Mees Janssen"
-      ]
-     },
-     {
-      "code": "VE2",
-      "home": [
-       "Chloë Mayer"
-      ],
-      "away": [
-       "Chloë Li"
-      ]
-     },
-     {
-      "code": "GD1",
-      "home": [
-       "Aram Mahmoud",
-       "Alyssa Tirtosentono"
-      ],
-      "away": [
-       "Angus Meldrum",
-       "Myke Halkema"
-      ]
-     },
-     {
-      "code": "GD2",
-      "home": [
-       "Ties van der Lecq",
-       "Mette Kool"
-      ],
-      "away": [
-       "Rens Lagrouw",
-       "Chloë Li"
-      ]
-     }
-    ]
+    "away": "PK Keukens Roosterse",
+    "when": "za 12 dec · 19:00",
+    "rows": []
    },
    {
-    "home": "PK Keukens Roosterse",
-    "away": "Decorette Amersfoort",
-    "when": "za 28 nov · 19:00",
-    "rows": [
-     {
-      "code": "MD",
-      "home": [
-       "Noah Jongen",
-       "Rik Hermans"
-      ],
-      "away": [
-       "Ruben Jille",
-       "Ruben Wijnands"
-      ]
-     },
-     {
-      "code": "VD",
-      "home": [
-       "Iris van Leijsen",
-       "Florentine Schoffski"
-      ],
-      "away": [
-       "Kelly van Buiten",
-       "Shreya Hochscheid"
-      ]
-     },
-     {
-      "code": "ME1",
-      "home": [
-       "Vihaan Shah"
-      ],
-      "away": [
-       "Dion Hoegen"
-      ]
-     },
-     {
-      "code": "VE1",
-      "home": [
-       "Florentine Schoffski"
-      ],
-      "away": [
-       "Anouk van Wijk"
-      ]
-     },
-     {
-      "code": "ME2",
-      "home": [
-       "Sander Prenen"
-      ],
-      "away": [
-       "Berend van Brenk"
-      ]
-     },
-     {
-      "code": "VE2",
-      "home": [
-       "Xenia Koelmel"
-      ],
-      "away": [
-       "Esmeralda van Drunen"
-      ]
-     },
-     {
-      "code": "GD1",
-      "home": [
-       "Noah Jongen",
-       "Iris van Leijsen"
-      ],
-      "away": [
-       "Ruben Jille",
-       "Kelly van Buiten"
-      ]
-     },
-     {
-      "code": "GD2",
-      "home": [
-       "Rik Hermans",
-       "Xenia Koelmel"
-      ],
-      "away": [
-       "Dion Hoegen",
-       "Shreya Hochscheid"
-      ]
-     }
-    ]
+    "home": "2dA Smashing",
+    "away": "FIT Almere",
+    "when": "za 12 dec · 19:00",
+    "rows": []
    }
   ]
  },
@@ -4693,9 +4305,9 @@
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 9,
-   "gp": 14,
-   "games": "20 – 12",
-   "punten": "615 – 570"
+   "gp": 15,
+   "games": "21 – 14",
+   "punten": "665 – 623"
   },
   {
    "pos": 10,
@@ -4747,9 +4359,9 @@
    "speler": "Joep Strooper",
    "club": "FIT Almere",
    "w": 8,
-   "gp": 16,
-   "games": "20 – 18",
-   "punten": "707 – 696"
+   "gp": 17,
+   "games": "21 – 20",
+   "punten": "757 – 749"
   },
   {
    "pos": 16,
@@ -4843,6 +4455,15 @@
   },
   {
    "pos": 26,
+   "speler": "Andy Buijk",
+   "club": "BC Drop Shot",
+   "w": 6,
+   "gp": 8,
+   "games": "12 – 6",
+   "punten": "345 – 295"
+  },
+  {
+   "pos": 27,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 6,
@@ -4851,7 +4472,7 @@
    "punten": "448 – 418"
   },
   {
-   "pos": 27,
+   "pos": 28,
    "speler": "Inger Pothuizen",
    "club": "2dA Smashing",
    "w": 6,
@@ -4860,7 +4481,7 @@
    "punten": "491 – 470"
   },
   {
-   "pos": 28,
+   "pos": 29,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 6,
@@ -4869,7 +4490,7 @@
    "punten": "490 – 488"
   },
   {
-   "pos": 29,
+   "pos": 30,
    "speler": "Noah Jongen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -4878,7 +4499,7 @@
    "punten": "513 – 543"
   },
   {
-   "pos": 30,
+   "pos": 31,
    "speler": "Amy Tan",
    "club": "Velo Badminton",
    "w": 6,
@@ -4887,7 +4508,7 @@
    "punten": "655 – 685"
   },
   {
-   "pos": 31,
+   "pos": 32,
    "speler": "Veda Diemel",
    "club": "Velo Badminton",
    "w": 6,
@@ -4896,16 +4517,16 @@
    "punten": "681 – 729"
   },
   {
-   "pos": 32,
-   "speler": "Andy Buijk",
+   "pos": 33,
+   "speler": "Wessel van der Aar",
    "club": "BC Drop Shot",
    "w": 5,
    "gp": 7,
-   "games": "10 – 5",
-   "punten": "292 – 245"
+   "games": "10 – 6",
+   "punten": "296 – 281"
   },
   {
-   "pos": 33,
+   "pos": 34,
    "speler": "Marijn Put",
    "club": "2dA Smashing",
    "w": 5,
@@ -4914,7 +4535,7 @@
    "punten": "404 – 391"
   },
   {
-   "pos": 34,
+   "pos": 35,
    "speler": "Imke van der Aar",
    "club": "BC Drop Shot",
    "w": 5,
@@ -4923,7 +4544,7 @@
    "punten": "388 – 398"
   },
   {
-   "pos": 35,
+   "pos": 36,
    "speler": "Lieke van Parys",
    "club": "Dunlop DKC",
    "w": 5,
@@ -4932,7 +4553,7 @@
    "punten": "535 – 540"
   },
   {
-   "pos": 36,
+   "pos": 37,
    "speler": "Gijs Duijs",
    "club": "Dunlop DKC",
    "w": 5,
@@ -4941,7 +4562,7 @@
    "punten": "463 – 479"
   },
   {
-   "pos": 37,
+   "pos": 38,
    "speler": "Adith Karthikeyan Priya",
    "club": "BC Duinwijck",
    "w": 4,
@@ -4950,7 +4571,7 @@
    "punten": "168 – 101"
   },
   {
-   "pos": 38,
+   "pos": 39,
    "speler": "Hristomira Popovska",
    "club": "FIT Almere",
    "w": 4,
@@ -4959,22 +4580,13 @@
    "punten": "220 – 172"
   },
   {
-   "pos": 39,
+   "pos": 40,
    "speler": "Clara Lassaux",
    "club": "BC Drop Shot",
    "w": 4,
    "gp": 6,
    "games": "9 – 5",
    "punten": "266 – 227"
-  },
-  {
-   "pos": 40,
-   "speler": "Wessel van der Aar",
-   "club": "BC Drop Shot",
-   "w": 4,
-   "gp": 6,
-   "games": "8 – 5",
-   "punten": "243 – 231"
   },
   {
    "pos": 41,
@@ -5586,9 +5198,9 @@
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 9,
-   "gp": 14,
-   "games": "20 – 12",
-   "punten": "615 – 570"
+   "gp": 15,
+   "games": "21 – 14",
+   "punten": "665 – 623"
   },
   {
    "pos": 10,
@@ -5626,13 +5238,14 @@
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
   "Aram Mahmoud": 3952,
+  "Andy Buijk": 5154,
   "Ruben Jille": 4748,
   "Inger Pothuizen": 5196,
   "Timo Stoffelen": 3970,
   "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
-  "Andy Buijk": 5154,
+  "Wessel van der Aar": 5153,
   "Marijn Put": 5204,
   "Imke van der Aar": 5159,
   "Lieke van Parys": 5753,
@@ -5640,7 +5253,6 @@
   "Adith Karthikeyan Priya": 3972,
   "Hristomira Popovska": 4866,
   "Clara Lassaux": 5158,
-  "Wessel van der Aar": 5153,
   "Ruben Wijnands": 4749,
   "Xenia Koelmel": 5348,
   "Sterre Bang": 5197,
@@ -5901,9 +5513,9 @@
      "pos": 3,
      "speler": "Dyon van Wijlick",
      "e": "1 – 0",
-     "d": "4 – 3",
+     "d": "4 – 4",
      "m": "4 – 2",
-     "tot": "9/14"
+     "tot": "9/15"
     },
     {
      "pos": 4,
@@ -5925,9 +5537,9 @@
      "pos": 6,
      "speler": "Joep Strooper",
      "e": "–",
-     "d": "4 – 4",
+     "d": "4 – 5",
      "m": "4 – 4",
-     "tot": "8/16"
+     "tot": "8/17"
     },
     {
      "pos": 7,
@@ -6236,12 +5848,20 @@
      "pos": 3,
      "speler": "Andy Buijk",
      "e": "–",
-     "d": "2 – 1",
+     "d": "3 – 1",
      "m": "3 – 1",
-     "tot": "5/7"
+     "tot": "6/8"
     },
     {
      "pos": 4,
+     "speler": "Wessel van der Aar",
+     "e": "–",
+     "d": "2 – 0",
+     "m": "3 – 2",
+     "tot": "5/7"
+    },
+    {
+     "pos": 5,
      "speler": "Imke van der Aar",
      "e": "–",
      "d": "3 – 2",
@@ -6249,19 +5869,11 @@
      "tot": "5/10"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "speler": "Clara Lassaux",
      "e": "4 – 0",
      "d": "0 – 2",
      "m": "–",
-     "tot": "4/6"
-    },
-    {
-     "pos": 6,
-     "speler": "Wessel van der Aar",
-     "e": "–",
-     "d": "1 – 0",
-     "m": "3 – 2",
      "tot": "4/6"
     },
     {
@@ -7102,6 +6714,158 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "round": "Speelronde 8",
+   "date": "28 november",
+   "voorlopig": true,
+   "speler": [
+    {
+     "names": [
+      "Andy Buijk"
+     ],
+     "club": "BC Drop Shot",
+     "w": 1,
+     "p": 1,
+     "games": "2-1",
+     "punten": "53-50",
+     "saldo": 3,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Joep Strooper",
+        "Dyon van Wijlick"
+       ],
+       "tclub": "FIT Almere",
+       "w": 1,
+       "score": "11-21 21-14 21-15"
+      }
+     ]
+    },
+    {
+     "names": [
+      "Wessel van der Aar"
+     ],
+     "club": "BC Drop Shot",
+     "w": 1,
+     "p": 1,
+     "games": "2-1",
+     "punten": "53-50",
+     "saldo": 3,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Joep Strooper",
+        "Dyon van Wijlick"
+       ],
+       "tclub": "FIT Almere",
+       "w": 1,
+       "score": "11-21 21-14 21-15"
+      }
+     ]
+    },
+    {
+     "names": [
+      "Dyon van Wijlick"
+     ],
+     "club": "FIT Almere",
+     "w": 0,
+     "p": 1,
+     "games": "1-2",
+     "punten": "50-53",
+     "saldo": -3,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Wessel van der Aar",
+        "Andy Buijk"
+       ],
+       "tclub": "BC Drop Shot",
+       "w": 0,
+       "score": "21-11 14-21 15-21"
+      }
+     ]
+    }
+   ],
+   "cats": [
+    {
+     "code": "HE",
+     "label": "Herenenkel",
+     "top": []
+    },
+    {
+     "code": "DE",
+     "label": "Damesenkel",
+     "top": []
+    },
+    {
+     "code": "HD",
+     "label": "Herendubbel",
+     "top": [
+      {
+       "names": [
+        "Wessel van der Aar",
+        "Andy Buijk"
+       ],
+       "club": "BC Drop Shot",
+       "w": 1,
+       "p": 1,
+       "games": "2-1",
+       "punten": "53-50",
+       "saldo": 3,
+       "res": [
+        {
+         "code": "MD",
+         "tegen": [
+          "Joep Strooper",
+          "Dyon van Wijlick"
+         ],
+         "tclub": "FIT Almere",
+         "w": 1,
+         "score": "11-21 21-14 21-15"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Joep Strooper",
+        "Dyon van Wijlick"
+       ],
+       "club": "FIT Almere",
+       "w": 0,
+       "p": 1,
+       "games": "1-2",
+       "punten": "50-53",
+       "saldo": -3,
+       "res": [
+        {
+         "code": "MD",
+         "tegen": [
+          "Wessel van der Aar",
+          "Andy Buijk"
+         ],
+         "tclub": "BC Drop Shot",
+         "w": 0,
+         "score": "21-11 14-21 15-21"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "DD",
+     "label": "Damesdubbel",
+     "top": []
+    },
+    {
+     "code": "GD",
+     "label": "Gemengd dubbel",
+     "top": []
     }
    ]
   },
@@ -12218,5 +11982,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 18:50"
+ "updated": "28-11-2026 19:30"
 }
