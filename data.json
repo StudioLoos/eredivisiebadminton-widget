@@ -5,8 +5,8 @@
   {
    "home": "BC Drop Shot",
    "away": "FIT Almere",
-   "hs": 2,
-   "as": 3,
+   "hs": 3,
+   "as": 4,
    "rows": [
     {
      "code": "MD",
@@ -74,7 +74,9 @@
      ],
      "away": [
       "Ilse Stoffelen"
-     ]
+     ],
+     "score": "20-22 21-8 22-20",
+     "winner": "home"
     },
     {
      "code": "GD1",
@@ -85,7 +87,9 @@
      "away": [
       "Joep Strooper",
       "Alida Chen"
-     ]
+     ],
+     "winner": "away",
+     "score": "16-21 11-17 (opgave)"
     },
     {
      "code": "GD2",
@@ -103,7 +107,7 @@
   {
    "home": "Dunlop DKC",
    "away": "2dA Smashing",
-   "hs": 0,
+   "hs": 1,
    "as": 6,
    "rows": [
     {
@@ -185,7 +189,9 @@
      "away": [
       "Robin Tabeling",
       "Sterre Bang"
-     ]
+     ],
+     "score": "21-19 21-16",
+     "winner": "home"
     },
     {
      "code": "GD2",
@@ -727,8 +733,8 @@
     {
      "home": "BC Drop Shot",
      "away": "FIT Almere",
-     "hs": 2,
-     "as": 3,
+     "hs": 3,
+     "as": 4,
      "rows": [
       {
        "code": "MD",
@@ -796,7 +802,9 @@
        ],
        "away": [
         "Ilse Stoffelen"
-       ]
+       ],
+       "score": "20-22 21-8 22-20",
+       "winner": "home"
       },
       {
        "code": "GD1",
@@ -807,7 +815,9 @@
        "away": [
         "Joep Strooper",
         "Alida Chen"
-       ]
+       ],
+       "winner": "away",
+       "score": "16-21 11-17 (opgave)"
       },
       {
        "code": "GD2",
@@ -825,7 +835,7 @@
     {
      "home": "Dunlop DKC",
      "away": "2dA Smashing",
-     "hs": 0,
+     "hs": 1,
      "as": 6,
      "rows": [
       {
@@ -907,7 +917,9 @@
        "away": [
         "Robin Tabeling",
         "Sterre Bang"
-       ]
+       ],
+       "score": "21-19 21-16",
+       "winner": "home"
       },
       {
        "code": "GD2",
@@ -4354,6 +4366,15 @@
   },
   {
    "pos": 5,
+   "speler": "Alida Chen",
+   "club": "FIT Almere",
+   "w": 11,
+   "gp": 15,
+   "games": "23 – 14",
+   "punten": "702 – 654"
+  },
+  {
+   "pos": 6,
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 11,
@@ -4362,7 +4383,7 @@
    "punten": "726 – 616"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "speler": "Chloë Mayer",
    "club": "BC Duinwijck",
    "w": 10,
@@ -4371,22 +4392,13 @@
    "punten": "437 – 262"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 10,
    "gp": 14,
    "games": "22 – 13",
    "punten": "712 – 637"
-  },
-  {
-   "pos": 8,
-   "speler": "Alida Chen",
-   "club": "FIT Almere",
-   "w": 10,
-   "gp": 14,
-   "games": "21 – 14",
-   "punten": "664 – 627"
   },
   {
    "pos": 9,
@@ -4399,6 +4411,15 @@
   },
   {
    "pos": 10,
+   "speler": "Jaymie Laurens",
+   "club": "Dunlop DKC",
+   "w": 10,
+   "gp": 18,
+   "games": "24 – 16",
+   "punten": "680 – 716"
+  },
+  {
+   "pos": 11,
    "speler": "Dennis Koppen",
    "club": "FIT Almere",
    "w": 9,
@@ -4407,7 +4428,16 @@
    "punten": "500 – 421"
   },
   {
-   "pos": 11,
+   "pos": 12,
+   "speler": "Mark Caljouw",
+   "club": "Dunlop DKC",
+   "w": 9,
+   "gp": 14,
+   "games": "20 – 11",
+   "punten": "532 – 524"
+  },
+  {
+   "pos": 13,
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 9,
@@ -4416,16 +4446,16 @@
    "punten": "665 – 623"
   },
   {
-   "pos": 12,
-   "speler": "Jaymie Laurens",
-   "club": "Dunlop DKC",
+   "pos": 14,
+   "speler": "Joep Strooper",
+   "club": "FIT Almere",
    "w": 9,
-   "gp": 17,
-   "games": "22 – 16",
-   "punten": "638 – 681"
+   "gp": 18,
+   "games": "23 – 20",
+   "punten": "795 – 776"
   },
   {
-   "pos": 13,
+   "pos": 15,
    "speler": "Ade Resky Dwicahyo",
    "club": "PK Keukens Roosterse",
    "w": 8,
@@ -4434,16 +4464,7 @@
    "punten": "390 – 293"
   },
   {
-   "pos": 14,
-   "speler": "Robin Tabeling",
-   "club": "2dA Smashing",
-   "w": 8,
-   "gp": 9,
-   "games": "16 – 6",
-   "punten": "440 – 317"
-  },
-  {
-   "pos": 15,
+   "pos": 16,
    "speler": "Aram Mahmoud",
    "club": "BC Duinwijck",
    "w": 8,
@@ -4452,16 +4473,16 @@
    "punten": "441 – 362"
   },
   {
-   "pos": 16,
-   "speler": "Mark Caljouw",
-   "club": "Dunlop DKC",
+   "pos": 17,
+   "speler": "Robin Tabeling",
+   "club": "2dA Smashing",
    "w": 8,
-   "gp": 13,
-   "games": "18 – 11",
-   "punten": "490 – 489"
+   "gp": 10,
+   "games": "16 – 8",
+   "punten": "475 – 359"
   },
   {
-   "pos": 17,
+   "pos": 18,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 8,
@@ -4470,16 +4491,16 @@
    "punten": "574 – 545"
   },
   {
-   "pos": 18,
-   "speler": "Joep Strooper",
-   "club": "FIT Almere",
+   "pos": 19,
+   "speler": "Tammi van Wonterghem",
+   "club": "BC Drop Shot",
    "w": 8,
-   "gp": 17,
-   "games": "21 – 20",
-   "punten": "757 – 749"
+   "gp": 16,
+   "games": "20 – 18",
+   "punten": "697 – 688"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "speler": "Debora Jille",
    "club": "BC Duinwijck",
    "w": 7,
@@ -4488,7 +4509,7 @@
    "punten": "348 – 238"
   },
   {
-   "pos": 20,
+   "pos": 21,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 7,
@@ -4497,22 +4518,13 @@
    "punten": "496 – 457"
   },
   {
-   "pos": 21,
+   "pos": 22,
    "speler": "Inger Pothuizen",
    "club": "2dA Smashing",
    "w": 7,
    "gp": 11,
    "games": "16 – 12",
    "punten": "533 – 492"
-  },
-  {
-   "pos": 22,
-   "speler": "Tammi van Wonterghem",
-   "club": "BC Drop Shot",
-   "w": 7,
-   "gp": 15,
-   "games": "18 – 17",
-   "punten": "634 – 638"
   },
   {
    "pos": 23,
@@ -4615,15 +4627,6 @@
   },
   {
    "pos": 34,
-   "speler": "Wessel van der Aar",
-   "club": "BC Drop Shot",
-   "w": 5,
-   "gp": 7,
-   "games": "10 – 6",
-   "punten": "296 – 281"
-  },
-  {
-   "pos": 35,
    "speler": "Ruben Wijnands",
    "club": "Decorette Amersfoort",
    "w": 5,
@@ -4632,22 +4635,31 @@
    "punten": "321 – 308"
   },
   {
+   "pos": 35,
+   "speler": "Wessel van der Aar",
+   "club": "BC Drop Shot",
+   "w": 5,
+   "gp": 8,
+   "games": "10 – 8",
+   "punten": "323 – 319"
+  },
+  {
    "pos": 36,
    "speler": "Sterre Bang",
    "club": "2dA Smashing",
    "w": 5,
-   "gp": 9,
-   "games": "12 – 10",
-   "punten": "406 – 363"
+   "gp": 10,
+   "games": "12 – 12",
+   "punten": "441 – 405"
   },
   {
    "pos": 37,
    "speler": "Imke van der Aar",
    "club": "BC Drop Shot",
    "w": 5,
-   "gp": 11,
-   "games": "11 – 14",
-   "punten": "441 – 448"
+   "gp": 12,
+   "games": "11 – 16",
+   "punten": "468 – 486"
   },
   {
    "pos": 38,
@@ -4930,15 +4942,6 @@
   },
   {
    "pos": 69,
-   "speler": "Ilse Stoffelen",
-   "club": "FIT Almere",
-   "w": 1,
-   "gp": 1,
-   "games": "2 – 1",
-   "punten": "50 – 53"
-  },
-  {
-   "pos": 70,
    "speler": "William Villeger",
    "club": "BC Drop Shot",
    "w": 1,
@@ -4947,13 +4950,22 @@
    "punten": "104 – 85"
   },
   {
-   "pos": 71,
+   "pos": 70,
    "speler": "Nikki Pobezin",
    "club": "PK Keukens Roosterse",
    "w": 1,
    "gp": 2,
    "games": "2 – 2",
    "punten": "78 – 67"
+  },
+  {
+   "pos": 71,
+   "speler": "Ilse Stoffelen",
+   "club": "FIT Almere",
+   "w": 1,
+   "gp": 2,
+   "games": "3 – 3",
+   "punten": "100 – 116"
   },
   {
    "pos": 72,
@@ -5283,6 +5295,15 @@
   },
   {
    "pos": 5,
+   "speler": "Alida Chen",
+   "club": "FIT Almere",
+   "w": 11,
+   "gp": 15,
+   "games": "23 – 14",
+   "punten": "702 – 654"
+  },
+  {
+   "pos": 6,
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 11,
@@ -5291,7 +5312,7 @@
    "punten": "726 – 616"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "speler": "Chloë Mayer",
    "club": "BC Duinwijck",
    "w": 10,
@@ -5300,22 +5321,13 @@
    "punten": "437 – 262"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 10,
    "gp": 14,
    "games": "22 – 13",
    "punten": "712 – 637"
-  },
-  {
-   "pos": 8,
-   "speler": "Alida Chen",
-   "club": "FIT Almere",
-   "w": 10,
-   "gp": 14,
-   "games": "21 – 14",
-   "punten": "664 – 627"
   },
   {
    "pos": 9,
@@ -5328,12 +5340,12 @@
   },
   {
    "pos": 10,
-   "speler": "Dennis Koppen",
-   "club": "FIT Almere",
-   "w": 9,
-   "gp": 11,
-   "games": "19 – 7",
-   "punten": "500 – 421"
+   "speler": "Jaymie Laurens",
+   "club": "Dunlop DKC",
+   "w": 10,
+   "gp": 18,
+   "games": "24 – 16",
+   "punten": "680 – 716"
   }
  ],
  "ids": {
@@ -5341,24 +5353,24 @@
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
   "Ties van der Lecq": 3966,
+  "Alida Chen": 4878,
   "Flora Wang": 5754,
   "Chloë Mayer": 3978,
   "Kirsten de Wit": 4888,
-  "Alida Chen": 4878,
   "Diede Odijk": 4879,
-  "Dennis Koppen": 4883,
-  "Dyon van Wijlick": 4886,
   "Jaymie Laurens": 5755,
-  "Ade Resky Dwicahyo": 5335,
-  "Robin Tabeling": 5202,
-  "Aram Mahmoud": 3952,
+  "Dennis Koppen": 4883,
   "Mark Caljouw": 5756,
-  "Timo Stoffelen": 3970,
+  "Dyon van Wijlick": 4886,
   "Joep Strooper": 4885,
+  "Ade Resky Dwicahyo": 5335,
+  "Aram Mahmoud": 3952,
+  "Robin Tabeling": 5202,
+  "Timo Stoffelen": 3970,
+  "Tammi van Wonterghem": 5157,
   "Debora Jille": 3975,
   "Ruben Jille": 4748,
   "Inger Pothuizen": 5196,
-  "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
   "Joran Kweekel": 5757,
   "Iben Bergstein": 5163,
@@ -5370,8 +5382,8 @@
   "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
-  "Wessel van der Aar": 5153,
   "Ruben Wijnands": 4749,
+  "Wessel van der Aar": 5153,
   "Sterre Bang": 5197,
   "Imke van der Aar": 5159,
   "Lieke van Parys": 5753,
@@ -5405,9 +5417,9 @@
   "Rens Lagrouw": 5078,
   "Myke Halkema": 5074,
   "Yuanyuan Jiang": 5084,
-  "Ilse Stoffelen": 4880,
   "William Villeger": 5162,
   "Nikki Pobezin": 5353,
+  "Ilse Stoffelen": 4880,
   "Daphne van den Berg": 5352,
   "Sean Fanseda": 5114,
   "Renske Kwakkenbos": 4777,
@@ -5623,18 +5635,18 @@
    "rows": [
     {
      "pos": 1,
+     "speler": "Alida Chen",
+     "e": "3 – 2",
+     "d": "2 – 0",
+     "m": "6 – 2",
+     "tot": "11/15"
+    },
+    {
+     "pos": 2,
      "speler": "Kirsten de Wit",
      "e": "–",
      "d": "6 – 1",
      "m": "4 – 3",
-     "tot": "10/14"
-    },
-    {
-     "pos": 2,
-     "speler": "Alida Chen",
-     "e": "3 – 2",
-     "d": "2 – 0",
-     "m": "5 – 2",
      "tot": "10/14"
     },
     {
@@ -5666,8 +5678,8 @@
      "speler": "Joep Strooper",
      "e": "–",
      "d": "4 – 5",
-     "m": "4 – 4",
-     "tot": "8/17"
+     "m": "5 – 4",
+     "tot": "9/18"
     },
     {
      "pos": 7,
@@ -5688,10 +5700,10 @@
     {
      "pos": 9,
      "speler": "Ilse Stoffelen",
-     "e": "–",
+     "e": "0 – 1",
      "d": "1 – 0",
      "m": "–",
-     "tot": "1/1"
+     "tot": "1/2"
     },
     {
      "pos": 10,
@@ -5884,16 +5896,16 @@
      "speler": "Jaymie Laurens",
      "e": "–",
      "d": "5 – 4",
-     "m": "4 – 4",
-     "tot": "9/17"
+     "m": "5 – 4",
+     "tot": "10/18"
     },
     {
      "pos": 3,
      "speler": "Mark Caljouw",
      "e": "4 – 2",
      "d": "1 – 0",
-     "m": "3 – 3",
-     "tot": "8/13"
+     "m": "4 – 3",
+     "tot": "9/14"
     },
     {
      "pos": 4,
@@ -5983,10 +5995,10 @@
     {
      "pos": 1,
      "speler": "Tammi van Wonterghem",
-     "e": "3 – 2",
+     "e": "4 – 2",
      "d": "2 – 4",
      "m": "2 – 2",
-     "tot": "7/15"
+     "tot": "8/16"
     },
     {
      "pos": 2,
@@ -6009,16 +6021,16 @@
      "speler": "Wessel van der Aar",
      "e": "–",
      "d": "2 – 0",
-     "m": "3 – 2",
-     "tot": "5/7"
+     "m": "3 – 3",
+     "tot": "5/8"
     },
     {
      "pos": 5,
      "speler": "Imke van der Aar",
      "e": "–",
      "d": "3 – 3",
-     "m": "2 – 3",
-     "tot": "5/11"
+     "m": "2 – 4",
+     "tot": "5/12"
     },
     {
      "pos": 6,
@@ -6102,8 +6114,8 @@
      "speler": "Robin Tabeling",
      "e": "–",
      "d": "4 – 1",
-     "m": "4 – 0",
-     "tot": "8/9"
+     "m": "4 – 1",
+     "tot": "8/10"
     },
     {
      "pos": 2,
@@ -6134,8 +6146,8 @@
      "speler": "Sterre Bang",
      "e": "–",
      "d": "1 – 4",
-     "m": "4 – 0",
-     "tot": "5/9"
+     "m": "4 – 1",
+     "tot": "5/10"
     },
     {
      "pos": 6,
@@ -7311,25 +7323,49 @@
       },
       {
        "names": [
-        "Angus Meldrum",
-        "Myke Halkema"
+        "Mark Caljouw",
+        "Jaymie Laurens"
        ],
-       "club": "Velo Badminton",
-       "w": 0,
+       "club": "Dunlop DKC",
+       "w": 1,
        "p": 1,
-       "games": "0-2",
-       "punten": "33-46",
-       "saldo": -13,
+       "games": "2-0",
+       "punten": "42-35",
+       "saldo": 7,
        "res": [
         {
          "code": "GD1",
          "tegen": [
-          "Aram Mahmoud",
-          "Alyssa Tirtosentono"
+          "Robin Tabeling",
+          "Sterre Bang"
          ],
-         "tclub": "BC Duinwijck",
-         "w": 0,
-         "score": "10-21 23-25"
+         "tclub": "2dA Smashing",
+         "w": 1,
+         "score": "21-19 21-16"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Joep Strooper",
+        "Alida Chen"
+       ],
+       "club": "FIT Almere",
+       "w": 1,
+       "p": 1,
+       "games": "0-0",
+       "punten": "0-0",
+       "saldo": 0,
+       "res": [
+        {
+         "code": "GD1",
+         "tegen": [
+          "Wessel van der Aar",
+          "Imke van der Aar"
+         ],
+         "tclub": "BC Drop Shot",
+         "w": 1,
+         "score": " (opgave)"
         }
        ]
       }
@@ -12538,5 +12574,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 21:25"
+ "updated": "28-11-2026 21:30"
 }
