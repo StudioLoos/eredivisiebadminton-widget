@@ -127,15 +127,15 @@
 },
 {
 "start": "2026-10-31T19:00:00",
-"home": "BC Duinwijck",
-"away": "2dA Smashing",
-"lineup": true,
+"home": "PK Keukens Roosterse",
+"away": "FIT Almere",
+"lineup": false,
 "done_at": "2026-10-31T22:08:02"
 },
 {
 "start": "2026-10-31T19:00:00",
-"home": "PK Keukens Roosterse",
-"away": "FIT Almere",
+"home": "BC Duinwijck",
+"away": "2dA Smashing",
 "lineup": false,
 "done_at": "2026-10-31T22:08:02"
 },
@@ -155,13 +155,6 @@
 },
 {
 "start": "2026-11-07T19:00:00",
-"home": "Dunlop DKC",
-"away": "FIT Almere",
-"lineup": true,
-"done_at": "2026-11-07T20:50:30"
-},
-{
-"start": "2026-11-07T19:00:00",
 "home": "BC Duinwijck",
 "away": "Decorette Amersfoort",
 "lineup": true,
@@ -173,6 +166,13 @@
 "away": "BC Drop Shot",
 "lineup": true,
 "done_at": "2026-11-07T21:00:47"
+},
+{
+"start": "2026-11-07T19:00:00",
+"home": "Dunlop DKC",
+"away": "FIT Almere",
+"lineup": true,
+"done_at": "2026-11-07T20:50:30"
 },
 {
 "start": "2026-11-07T19:00:00",
@@ -221,14 +221,7 @@
 "home": "Dunlop DKC",
 "away": "2dA Smashing",
 "lineup": true,
-"done_at": null
-},
-{
-"start": "2026-11-28T19:00:00",
-"home": "PK Keukens Roosterse",
-"away": "Decorette Amersfoort",
-"lineup": true,
-"done_at": null
+"done_at": "2026-11-28T20:50:33"
 },
 {
 "start": "2026-11-28T19:00:00",
@@ -238,17 +231,10 @@
 "done_at": "2026-11-28T20:35:25"
 },
 {
-"start": "2026-12-12T19:00:00",
-"home": "BC Duinwijck",
-"away": "PK Keukens Roosterse",
-"lineup": false,
-"done_at": null
-},
-{
-"start": "2026-12-12T19:00:00",
-"home": "2dA Smashing",
-"away": "FIT Almere",
-"lineup": false,
+"start": "2026-11-28T19:00:00",
+"home": "PK Keukens Roosterse",
+"away": "Decorette Amersfoort",
+"lineup": true,
 "done_at": null
 },
 {
@@ -260,8 +246,22 @@
 },
 {
 "start": "2026-12-12T19:00:00",
+"home": "BC Duinwijck",
+"away": "PK Keukens Roosterse",
+"lineup": false,
+"done_at": null
+},
+{
+"start": "2026-12-12T19:00:00",
 "home": "Velo Badminton",
 "away": "BC Drop Shot",
+"lineup": false,
+"done_at": null
+},
+{
+"start": "2026-12-12T19:00:00",
+"home": "2dA Smashing",
+"away": "FIT Almere",
 "lineup": false,
 "done_at": null
 },

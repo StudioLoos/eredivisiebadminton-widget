@@ -108,7 +108,7 @@
    "home": "Dunlop DKC",
    "away": "2dA Smashing",
    "hs": 1,
-   "as": 6,
+   "as": 7,
    "rows": [
     {
      "code": "MD",
@@ -202,107 +202,9 @@
      "away": [
       "Marijn Put",
       "Inger Pothuizen"
-     ]
-    }
-   ]
-  },
-  {
-   "home": "PK Keukens Roosterse",
-   "away": "Decorette Amersfoort",
-   "hs": 2,
-   "as": 4,
-   "rows": [
-    {
-     "code": "MD",
-     "home": [
-      "Noah Jongen",
-      "Rik Hermans"
      ],
-     "away": [
-      "Ruben Jille",
-      "Ruben Wijnands"
-     ],
-     "score": "25-27 14-21",
+     "score": "19-21 11-21",
      "winner": "away"
-    },
-    {
-     "code": "VD",
-     "home": [
-      "Iris van Leijsen",
-      "Florentine Schoffski"
-     ],
-     "away": [
-      "Kelly van Buiten",
-      "Shreya Hochscheid"
-     ],
-     "score": "18-21 24-22 18-21",
-     "winner": "away"
-    },
-    {
-     "code": "ME1",
-     "home": [
-      "Vihaan Shah"
-     ],
-     "away": [
-      "Dion Hoegen"
-     ],
-     "score": "22-20 15-21 20-22",
-     "winner": "away"
-    },
-    {
-     "code": "VE1",
-     "home": [
-      "Florentine Schoffski"
-     ],
-     "away": [
-      "Anouk van Wijk"
-     ],
-     "score": "21-18 22-20",
-     "winner": "home"
-    },
-    {
-     "code": "ME2",
-     "home": [
-      "Sander Prenen"
-     ],
-     "away": [
-      "Berend van Brenk"
-     ],
-     "score": "18-21 21-12 21-19",
-     "winner": "home"
-    },
-    {
-     "code": "VE2",
-     "home": [
-      "Xenia Koelmel"
-     ],
-     "away": [
-      "Esmeralda van Drunen"
-     ],
-     "score": "18-21 18-21",
-     "winner": "away"
-    },
-    {
-     "code": "GD1",
-     "home": [
-      "Noah Jongen",
-      "Iris van Leijsen"
-     ],
-     "away": [
-      "Ruben Jille",
-      "Kelly van Buiten"
-     ]
-    },
-    {
-     "code": "GD2",
-     "home": [
-      "Rik Hermans",
-      "Xenia Koelmel"
-     ],
-     "away": [
-      "Dion Hoegen",
-      "Shreya Hochscheid"
-     ]
     }
    ]
   },
@@ -407,6 +309,106 @@
      ],
      "score": "21-10 21-15",
      "winner": "home"
+    }
+   ]
+  },
+  {
+   "home": "PK Keukens Roosterse",
+   "away": "Decorette Amersfoort",
+   "hs": 2,
+   "as": 4,
+   "rows": [
+    {
+     "code": "MD",
+     "home": [
+      "Noah Jongen",
+      "Rik Hermans"
+     ],
+     "away": [
+      "Ruben Jille",
+      "Ruben Wijnands"
+     ],
+     "score": "25-27 14-21",
+     "winner": "away"
+    },
+    {
+     "code": "VD",
+     "home": [
+      "Iris van Leijsen",
+      "Florentine Schoffski"
+     ],
+     "away": [
+      "Kelly van Buiten",
+      "Shreya Hochscheid"
+     ],
+     "score": "18-21 24-22 18-21",
+     "winner": "away"
+    },
+    {
+     "code": "ME1",
+     "home": [
+      "Vihaan Shah"
+     ],
+     "away": [
+      "Dion Hoegen"
+     ],
+     "score": "22-20 15-21 20-22",
+     "winner": "away"
+    },
+    {
+     "code": "VE1",
+     "home": [
+      "Florentine Schoffski"
+     ],
+     "away": [
+      "Anouk van Wijk"
+     ],
+     "score": "21-18 22-20",
+     "winner": "home"
+    },
+    {
+     "code": "ME2",
+     "home": [
+      "Sander Prenen"
+     ],
+     "away": [
+      "Berend van Brenk"
+     ],
+     "score": "18-21 21-12 21-19",
+     "winner": "home"
+    },
+    {
+     "code": "VE2",
+     "home": [
+      "Xenia Koelmel"
+     ],
+     "away": [
+      "Esmeralda van Drunen"
+     ],
+     "score": "18-21 18-21",
+     "winner": "away"
+    },
+    {
+     "code": "GD1",
+     "home": [
+      "Noah Jongen",
+      "Iris van Leijsen"
+     ],
+     "away": [
+      "Ruben Jille",
+      "Kelly van Buiten"
+     ]
+    },
+    {
+     "code": "GD2",
+     "home": [
+      "Rik Hermans",
+      "Xenia Koelmel"
+     ],
+     "away": [
+      "Dion Hoegen",
+      "Shreya Hochscheid"
+     ]
     }
    ]
   }
@@ -840,7 +842,7 @@
      "home": "Dunlop DKC",
      "away": "2dA Smashing",
      "hs": 1,
-     "as": 6,
+     "as": 7,
      "rows": [
       {
        "code": "MD",
@@ -934,7 +936,9 @@
        "away": [
         "Marijn Put",
         "Inger Pothuizen"
-       ]
+       ],
+       "score": "19-21 11-21",
+       "winner": "away"
       }
      ]
     },
@@ -4001,22 +4005,6 @@
    "date": "12 december 2026",
    "matches": [
     {
-     "home": "BC Duinwijck",
-     "away": "PK Keukens Roosterse",
-     "when": "za 12 dec · 19:00",
-     "start": "2026-12-12T19:00:00",
-     "loc": "DEGIRO-hal",
-     "rows": []
-    },
-    {
-     "home": "2dA Smashing",
-     "away": "FIT Almere",
-     "when": "za 12 dec · 19:00",
-     "start": "2026-12-12T19:00:00",
-     "loc": "Achterlo",
-     "rows": []
-    },
-    {
      "home": "Decorette Amersfoort",
      "away": "Dunlop DKC",
      "when": "za 12 dec · 19:00",
@@ -4025,11 +4013,27 @@
      "rows": []
     },
     {
+     "home": "BC Duinwijck",
+     "away": "PK Keukens Roosterse",
+     "when": "za 12 dec · 19:00",
+     "start": "2026-12-12T19:00:00",
+     "loc": "DEGIRO-hal",
+     "rows": []
+    },
+    {
      "home": "Velo Badminton",
      "away": "BC Drop Shot",
      "when": "za 12 dec · 19:00",
      "start": "2026-12-12T19:00:00",
      "loc": "VELO hal",
+     "rows": []
+    },
+    {
+     "home": "2dA Smashing",
+     "away": "FIT Almere",
+     "when": "za 12 dec · 19:00",
+     "start": "2026-12-12T19:00:00",
+     "loc": "Achterlo",
      "rows": []
     }
    ]
@@ -4220,26 +4224,26 @@
   "date": "12 december 2026",
   "matches": [
    {
-    "home": "BC Duinwijck",
-    "away": "PK Keukens Roosterse",
-    "when": "za 12 dec · 19:00",
-    "rows": []
-   },
-   {
-    "home": "2dA Smashing",
-    "away": "FIT Almere",
-    "when": "za 12 dec · 19:00",
-    "rows": []
-   },
-   {
     "home": "Decorette Amersfoort",
     "away": "Dunlop DKC",
     "when": "za 12 dec · 19:00",
     "rows": []
    },
    {
+    "home": "BC Duinwijck",
+    "away": "PK Keukens Roosterse",
+    "when": "za 12 dec · 19:00",
+    "rows": []
+   },
+   {
     "home": "Velo Badminton",
     "away": "BC Drop Shot",
+    "when": "za 12 dec · 19:00",
+    "rows": []
+   },
+   {
+    "home": "2dA Smashing",
+    "away": "FIT Almere",
     "when": "za 12 dec · 19:00",
     "rows": []
    }
@@ -4282,13 +4286,13 @@
   {
    "pos": 4,
    "team": "Dunlop DKC",
-   "pts": 32,
-   "gp": 8,
+   "pts": 33,
+   "gp": 9,
    "w": 4,
    "g": 1,
-   "v": 3,
-   "wed": "32 – 32",
-   "games": "78 – 67"
+   "v": 4,
+   "wed": "33 – 39",
+   "games": "83 – 81"
   },
   {
    "pos": 5,
@@ -4304,13 +4308,13 @@
   {
    "pos": 6,
    "team": "2dA Smashing",
-   "pts": 22,
-   "gp": 6,
-   "w": 2,
+   "pts": 29,
+   "gp": 7,
+   "w": 3,
    "g": 1,
    "v": 3,
-   "wed": "22 – 26",
-   "games": "51 – 62"
+   "wed": "29 – 27",
+   "games": "65 – 67"
   },
   {
    "pos": 7,
@@ -5928,16 +5932,16 @@
      "speler": "Lieke van Parys",
      "e": "1 – 5",
      "d": "4 – 3",
-     "m": "–",
-     "tot": "5/13"
+     "m": "0 – 1",
+     "tot": "5/14"
     },
     {
      "pos": 6,
      "speler": "Gijs Duijs",
      "e": "–",
      "d": "2 – 5",
-     "m": "3 – 3",
-     "tot": "5/13"
+     "m": "3 – 4",
+     "tot": "5/14"
     },
     {
      "pos": 7,
@@ -6130,24 +6134,24 @@
      "speler": "Inger Pothuizen",
      "e": "3 – 0",
      "d": "1 – 2",
-     "m": "3 – 2",
-     "tot": "7/11"
+     "m": "4 – 2",
+     "tot": "8/12"
     },
     {
      "pos": 3,
+     "speler": "Marijn Put",
+     "e": "4 – 3",
+     "d": "1 – 1",
+     "m": "2 – 1",
+     "tot": "7/12"
+    },
+    {
+     "pos": 4,
      "speler": "Freek Golinski",
      "e": "–",
      "d": "4 – 0",
      "m": "2 – 1",
      "tot": "6/7"
-    },
-    {
-     "pos": 4,
-     "speler": "Marijn Put",
-     "e": "4 – 3",
-     "d": "1 – 1",
-     "m": "1 – 1",
-     "tot": "6/11"
     },
     {
      "pos": 5,
@@ -6904,6 +6908,38 @@
    "speler": [
     {
      "names": [
+      "Inger Pothuizen"
+     ],
+     "club": "2dA Smashing",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-52",
+     "saldo": 32,
+     "res": [
+      {
+       "code": "VE1",
+       "tegen": [
+        "Tess Schwartz"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-11 21-11"
+      },
+      {
+       "code": "GD2",
+       "tegen": [
+        "Gijs Duijs",
+        "Lieke van Parys"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-19 21-11"
+      }
+     ]
+    },
+    {
+     "names": [
       "Mette Kool"
      ],
      "club": "BC Duinwijck",
@@ -6965,38 +7001,6 @@
        "tclub": "Velo Badminton",
        "w": 1,
        "score": "21-10 21-15"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Timo Stoffelen"
-     ],
-     "club": "BC Duinwijck",
-     "w": 2,
-     "p": 2,
-     "games": "4-0",
-     "punten": "84-57",
-     "saldo": 27,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Mees Janssen",
-        "Rens Lagrouw"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-12 21-17"
-      },
-      {
-       "code": "ME2",
-       "tegen": [
-        "Mees Janssen"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-14 21-14"
       }
      ]
     }
@@ -7356,25 +7360,25 @@
       },
       {
        "names": [
-        "Mark Caljouw",
-        "Jaymie Laurens"
+        "Marijn Put",
+        "Inger Pothuizen"
        ],
-       "club": "Dunlop DKC",
+       "club": "2dA Smashing",
        "w": 1,
        "p": 1,
        "games": "2-0",
-       "punten": "42-35",
-       "saldo": 7,
+       "punten": "42-30",
+       "saldo": 12,
        "res": [
         {
-         "code": "GD1",
+         "code": "GD2",
          "tegen": [
-          "Robin Tabeling",
-          "Sterre Bang"
+          "Gijs Duijs",
+          "Lieke van Parys"
          ],
-         "tclub": "2dA Smashing",
+         "tclub": "Dunlop DKC",
          "w": 1,
-         "score": "21-19 21-16"
+         "score": "21-19 21-11"
         }
        ]
       }
@@ -12581,7 +12585,12 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Inger Pothuizen",
+   "Marijn Put",
+   "Lieke van Parys",
+   "Gijs Duijs"
+  ]
  },
- "updated": "28-11-2026 21:40"
+ "updated": "28-11-2026 21:50"
 }
