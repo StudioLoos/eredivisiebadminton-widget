@@ -213,7 +213,7 @@
 "start": "2026-11-28T18:30:00",
 "home": "BC Drop Shot",
 "away": "FIT Almere",
-"lineup": false,
+"lineup": true,
 "done_at": null
 },
 {

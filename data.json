@@ -3600,7 +3600,88 @@
      "when": "za 28 nov · 18:30",
      "start": "2026-11-28T18:30:00",
      "loc": "Sportcentrum Mariahoeve",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Wessel van der Aar",
+        "Andy Buijk"
+       ],
+       "away": [
+        "Joep Strooper",
+        "Dyon van Wijlick"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Imke van der Aar",
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Alida Chen",
+        "Ilse Stoffelen"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Nick Fransman"
+       ],
+       "away": [
+        "Dennis Koppen"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Mandy Duijndam"
+       ],
+       "away": [
+        "Diede Odijk"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Lars Kros"
+       ],
+       "away": [
+        "Djayden Annema"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Ilse Stoffelen"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Wessel van der Aar",
+        "Imke van der Aar"
+       ],
+       "away": [
+        "Joep Strooper",
+        "Alida Chen"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Andy Buijk",
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Dyon van Wijlick",
+        "Diede Odijk"
+       ]
+      }
+     ]
     },
     {
      "home": "Dunlop DKC",
@@ -3855,7 +3936,88 @@
     "home": "BC Drop Shot",
     "away": "FIT Almere",
     "when": "za 28 nov · 18:30",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Wessel van der Aar",
+       "Andy Buijk"
+      ],
+      "away": [
+       "Joep Strooper",
+       "Dyon van Wijlick"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Imke van der Aar",
+       "Tammi van Wonterghem"
+      ],
+      "away": [
+       "Alida Chen",
+       "Ilse Stoffelen"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Nick Fransman"
+      ],
+      "away": [
+       "Dennis Koppen"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Mandy Duijndam"
+      ],
+      "away": [
+       "Diede Odijk"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Lars Kros"
+      ],
+      "away": [
+       "Djayden Annema"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Tammi van Wonterghem"
+      ],
+      "away": [
+       "Ilse Stoffelen"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Wessel van der Aar",
+       "Imke van der Aar"
+      ],
+      "away": [
+       "Joep Strooper",
+       "Alida Chen"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Andy Buijk",
+       "Tammi van Wonterghem"
+      ],
+      "away": [
+       "Dyon van Wijlick",
+       "Diede Odijk"
+      ]
+     }
+    ]
    },
    {
     "home": "Dunlop DKC",
@@ -11570,5 +11732,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "16-11-2026 13:28"
+ "updated": "28-11-2026 18:10"
 }
