@@ -3867,7 +3867,88 @@
      "when": "za 28 nov · 19:00",
      "start": "2026-11-28T19:00:00",
      "loc": "Albertzaal",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Noah Jongen",
+        "Rik Hermans"
+       ],
+       "away": [
+        "Ruben Jille",
+        "Ruben Wijnands"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Iris van Leijsen",
+        "Florentine Schoffski"
+       ],
+       "away": [
+        "Kelly van Buiten",
+        "Shreya Hochscheid"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Vihaan Shah"
+       ],
+       "away": [
+        "Dion Hoegen"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Florentine Schoffski"
+       ],
+       "away": [
+        "Anouk van Wijk"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Sander Prenen"
+       ],
+       "away": [
+        "Berend van Brenk"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Xenia Koelmel"
+       ],
+       "away": [
+        "Esmeralda van Drunen"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Noah Jongen",
+        "Iris van Leijsen"
+       ],
+       "away": [
+        "Ruben Jille",
+        "Kelly van Buiten"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Rik Hermans",
+        "Xenia Koelmel"
+       ],
+       "away": [
+        "Dion Hoegen",
+        "Shreya Hochscheid"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4359,7 +4440,88 @@
     "home": "PK Keukens Roosterse",
     "away": "Decorette Amersfoort",
     "when": "za 28 nov · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Noah Jongen",
+       "Rik Hermans"
+      ],
+      "away": [
+       "Ruben Jille",
+       "Ruben Wijnands"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Iris van Leijsen",
+       "Florentine Schoffski"
+      ],
+      "away": [
+       "Kelly van Buiten",
+       "Shreya Hochscheid"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Vihaan Shah"
+      ],
+      "away": [
+       "Dion Hoegen"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Florentine Schoffski"
+      ],
+      "away": [
+       "Anouk van Wijk"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Sander Prenen"
+      ],
+      "away": [
+       "Berend van Brenk"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Xenia Koelmel"
+      ],
+      "away": [
+       "Esmeralda van Drunen"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Noah Jongen",
+       "Iris van Leijsen"
+      ],
+      "away": [
+       "Ruben Jille",
+       "Kelly van Buiten"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Rik Hermans",
+       "Xenia Koelmel"
+      ],
+      "away": [
+       "Dion Hoegen",
+       "Shreya Hochscheid"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -12056,5 +12218,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 18:35"
+ "updated": "28-11-2026 18:50"
 }
