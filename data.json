@@ -3689,7 +3689,88 @@
      "when": "za 28 nov · 19:00",
      "start": "2026-11-28T19:00:00",
      "loc": "Sporthal Hogeveld",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Gijs Duijs",
+        "Thomas Sibbald"
+       ],
+       "away": [
+        "Casper Spaans",
+        "Robin Tabeling"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Jaymie Laurens",
+        "Lieke van Parys"
+       ],
+       "away": [
+        "Lieke Maes",
+        "Sterre Bang"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Mark Caljouw"
+       ],
+       "away": [
+        "Marijn Put"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Tess Schwartz"
+       ],
+       "away": [
+        "Inger Pothuizen"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Thomas Sibbald"
+       ],
+       "away": [
+        "Jonah Quintens"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Aditi Prabhudesai"
+       ],
+       "away": [
+        "Lieke Maes"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Mark Caljouw",
+        "Jaymie Laurens"
+       ],
+       "away": [
+        "Robin Tabeling",
+        "Sterre Bang"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Gijs Duijs",
+        "Lieke van Parys"
+       ],
+       "away": [
+        "Marijn Put",
+        "Inger Pothuizen"
+       ]
+      }
+     ]
     },
     {
      "home": "BC Duinwijck",
@@ -3697,7 +3778,88 @@
      "when": "za 28 nov · 19:00",
      "start": "2026-11-28T19:00:00",
      "loc": "DEGIRO-hal",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Ties van der Lecq",
+        "Timo Stoffelen"
+       ],
+       "away": [
+        "Mees Janssen",
+        "Rens Lagrouw"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Alyssa Tirtosentono",
+        "Mette Kool"
+       ],
+       "away": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Aram Mahmoud"
+       ],
+       "away": [
+        "Angus Meldrum"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Novi Wieland"
+       ],
+       "away": [
+        "Veda Diemel"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Timo Stoffelen"
+       ],
+       "away": [
+        "Mees Janssen"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Chloë Mayer"
+       ],
+       "away": [
+        "Chloë Li"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Aram Mahmoud",
+        "Alyssa Tirtosentono"
+       ],
+       "away": [
+        "Angus Meldrum",
+        "Myke Halkema"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Ties van der Lecq",
+        "Mette Kool"
+       ],
+       "away": [
+        "Rens Lagrouw",
+        "Chloë Li"
+       ]
+      }
+     ]
     },
     {
      "home": "PK Keukens Roosterse",
@@ -4023,13 +4185,175 @@
     "home": "Dunlop DKC",
     "away": "2dA Smashing",
     "when": "za 28 nov · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Gijs Duijs",
+       "Thomas Sibbald"
+      ],
+      "away": [
+       "Casper Spaans",
+       "Robin Tabeling"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Jaymie Laurens",
+       "Lieke van Parys"
+      ],
+      "away": [
+       "Lieke Maes",
+       "Sterre Bang"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Mark Caljouw"
+      ],
+      "away": [
+       "Marijn Put"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Tess Schwartz"
+      ],
+      "away": [
+       "Inger Pothuizen"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Thomas Sibbald"
+      ],
+      "away": [
+       "Jonah Quintens"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Aditi Prabhudesai"
+      ],
+      "away": [
+       "Lieke Maes"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Mark Caljouw",
+       "Jaymie Laurens"
+      ],
+      "away": [
+       "Robin Tabeling",
+       "Sterre Bang"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Gijs Duijs",
+       "Lieke van Parys"
+      ],
+      "away": [
+       "Marijn Put",
+       "Inger Pothuizen"
+      ]
+     }
+    ]
    },
    {
     "home": "BC Duinwijck",
     "away": "Velo Badminton",
     "when": "za 28 nov · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Ties van der Lecq",
+       "Timo Stoffelen"
+      ],
+      "away": [
+       "Mees Janssen",
+       "Rens Lagrouw"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Alyssa Tirtosentono",
+       "Mette Kool"
+      ],
+      "away": [
+       "Myke Halkema",
+       "Veda Diemel"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Aram Mahmoud"
+      ],
+      "away": [
+       "Angus Meldrum"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Novi Wieland"
+      ],
+      "away": [
+       "Veda Diemel"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Timo Stoffelen"
+      ],
+      "away": [
+       "Mees Janssen"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Chloë Mayer"
+      ],
+      "away": [
+       "Chloë Li"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Aram Mahmoud",
+       "Alyssa Tirtosentono"
+      ],
+      "away": [
+       "Angus Meldrum",
+       "Myke Halkema"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Ties van der Lecq",
+       "Mette Kool"
+      ],
+      "away": [
+       "Rens Lagrouw",
+       "Chloë Li"
+      ]
+     }
+    ]
    },
    {
     "home": "PK Keukens Roosterse",
@@ -11732,5 +12056,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 18:15"
+ "updated": "28-11-2026 18:35"
 }
