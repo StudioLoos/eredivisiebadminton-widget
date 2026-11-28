@@ -4715,6 +4715,15 @@
   },
   {
    "pos": 46,
+   "speler": "Lieke Maes",
+   "club": "2dA Smashing",
+   "w": 4,
+   "gp": 7,
+   "games": "9 – 9",
+   "punten": "305 – 320"
+  },
+  {
+   "pos": 47,
    "speler": "Flore Vandenhoucke",
    "club": "PK Keukens Roosterse",
    "w": 4,
@@ -4723,7 +4732,7 @@
    "punten": "380 – 390"
   },
   {
-   "pos": 47,
+   "pos": 48,
    "speler": "Xenia Koelmel",
    "club": "PK Keukens Roosterse",
    "w": 4,
@@ -4732,7 +4741,7 @@
    "punten": "399 – 406"
   },
   {
-   "pos": 48,
+   "pos": 49,
    "speler": "Mette Kool",
    "club": "BC Duinwijck",
    "w": 3,
@@ -4741,7 +4750,7 @@
    "punten": "179 – 158"
   },
   {
-   "pos": 49,
+   "pos": 50,
    "speler": "Jonah Quintens",
    "club": "2dA Smashing",
    "w": 3,
@@ -4750,22 +4759,13 @@
    "punten": "232 – 235"
   },
   {
-   "pos": 50,
+   "pos": 51,
    "speler": "Shreya Hochscheid",
    "club": "Decorette Amersfoort",
    "w": 3,
    "gp": 6,
    "games": "7 – 8",
    "punten": "289 – 299"
-  },
-  {
-   "pos": 51,
-   "speler": "Lieke Maes",
-   "club": "2dA Smashing",
-   "w": 3,
-   "gp": 6,
-   "games": "7 – 9",
-   "punten": "263 – 292"
   },
   {
    "pos": 52,
@@ -5057,6 +5057,15 @@
   },
   {
    "pos": 84,
+   "speler": "Aditi Prabhudesai",
+   "club": "Dunlop DKC",
+   "w": 0,
+   "gp": 1,
+   "games": "0 – 2",
+   "punten": "28 – 42"
+  },
+  {
+   "pos": 85,
    "speler": "Dennis Eversdijk",
    "club": "Velo Badminton",
    "w": 0,
@@ -5065,7 +5074,7 @@
    "punten": "31 – 47"
   },
   {
-   "pos": 85,
+   "pos": 86,
    "speler": "Manon Middendorp",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5074,7 +5083,7 @@
    "punten": "26 – 42"
   },
   {
-   "pos": 86,
+   "pos": 87,
    "speler": "Beau Ritzen",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5083,7 +5092,7 @@
    "punten": "25 – 42"
   },
   {
-   "pos": 87,
+   "pos": 88,
    "speler": "Chloë Li",
    "club": "Velo Badminton",
    "w": 0,
@@ -5092,7 +5101,7 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 88,
+   "pos": 89,
    "speler": "Senna van den Beukel",
    "club": "Velo Badminton",
    "w": 0,
@@ -5101,7 +5110,7 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 89,
+   "pos": 90,
    "speler": "Tess Schwartz",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5110,7 +5119,7 @@
    "punten": "22 – 42"
   },
   {
-   "pos": 90,
+   "pos": 91,
    "speler": "Liselotte van Balen",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5119,7 +5128,7 @@
    "punten": "89 – 111"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5128,7 +5137,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5137,7 +5146,7 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 93,
+   "pos": 94,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5146,7 +5155,7 @@
    "punten": "51 – 84"
   },
   {
-   "pos": 94,
+   "pos": 95,
    "speler": "Djayden Annema",
    "club": "FIT Almere",
    "w": 0,
@@ -5155,7 +5164,7 @@
    "punten": "46 – 84"
   },
   {
-   "pos": 95,
+   "pos": 96,
    "speler": "Lennart Bijkerk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5164,7 +5173,7 @@
    "punten": "44 – 84"
   },
   {
-   "pos": 96,
+   "pos": 97,
    "speler": "Jop de Keijzer",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5173,7 +5182,7 @@
    "punten": "104 – 143"
   },
   {
-   "pos": 97,
+   "pos": 98,
    "speler": "Lien Lammertyn",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5182,7 +5191,7 @@
    "punten": "85 – 126"
   },
   {
-   "pos": 98,
+   "pos": 99,
    "speler": "Nagasharan Podala Vengatesh",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5191,7 +5200,7 @@
    "punten": "84 – 126"
   },
   {
-   "pos": 99,
+   "pos": 100,
    "speler": "Chloe Tsai",
    "club": "BC Drop Shot",
    "w": 0,
@@ -5200,7 +5209,7 @@
    "punten": "146 – 201"
   },
   {
-   "pos": 100,
+   "pos": 101,
    "speler": "Maureen Zewald",
    "club": "2dA Smashing",
    "w": 0,
@@ -5209,7 +5218,7 @@
    "punten": "114 – 210"
   },
   {
-   "pos": 101,
+   "pos": 102,
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5218,7 +5227,7 @@
    "punten": "223 – 379"
   },
   {
-   "pos": 102,
+   "pos": 103,
    "speler": "Mees Janssen",
    "club": "Velo Badminton",
    "w": 0,
@@ -5365,12 +5374,12 @@
   "Hristomira Popovska": 4866,
   "Clara Lassaux": 5158,
   "Esmeralda van Drunen": 4757,
+  "Lieke Maes": 5198,
   "Flore Vandenhoucke": 5340,
   "Xenia Koelmel": 5348,
   "Mette Kool": 3965,
   "Jonah Quintens": 5203,
   "Shreya Hochscheid": 4759,
-  "Lieke Maes": 5198,
   "Novi Wieland": 3976,
   "Nick Fransman": 5152,
   "Brandon Bessem": 5155,
@@ -5403,6 +5412,7 @@
   "Sander Prenen": 5346,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
+  "Aditi Prabhudesai": 5785,
   "Dennis Eversdijk": 5070,
   "Manon Middendorp": 5350,
   "Beau Ritzen": 5351,
@@ -5911,7 +5921,7 @@
     },
     {
      "pos": 8,
-     "speler": "Aditi Prabhudesai",
+     "speler": "Tess Schwartz",
      "e": "0 – 1",
      "d": "–",
      "m": "–",
@@ -5919,7 +5929,7 @@
     },
     {
      "pos": 9,
-     "speler": "Tess Schwartz",
+     "speler": "Aditi Prabhudesai",
      "e": "0 – 1",
      "d": "–",
      "m": "–",
@@ -11113,6 +11123,13 @@
       "pid": 209097
      },
      {
+      "r": 110,
+      "n": "Aditi Prabhudesai",
+      "pt": 3238,
+      "w": 23,
+      "pid": 8102417
+     },
+     {
       "r": 133,
       "n": "Xandra Stelling",
       "pt": 2920,
@@ -11711,6 +11728,13 @@
       "pt": 4346,
       "w": 31,
       "pid": 6159687
+     },
+     {
+      "r": 102,
+      "n": "Aditi Prabhudesai",
+      "pt": 4056,
+      "w": 23,
+      "pid": 8102417
      },
      {
       "r": 105,
@@ -12326,6 +12350,13 @@
       "pt": 1920,
       "w": 2,
       "pid": 3234628
+     },
+     {
+      "r": 799,
+      "n": "Aditi Prabhudesai",
+      "pt": 1704,
+      "w": 15,
+      "pid": 8102417
      }
     ]
    }
@@ -12333,6 +12364,7 @@
   "checked": [
    "Ade Resky Dwicahyo",
    "Adith Karthikeyan Priya",
+   "Aditi Prabhudesai",
    "Alexander Roovers",
    "Alida Chen",
    "Alyssa Tirtosentono",
@@ -12436,9 +12468,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Lieke Maes"
-  ]
+  "afwijkingen": []
  },
- "updated": "28-11-2026 21:15"
+ "updated": "28-11-2026 21:20"
 }
