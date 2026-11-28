@@ -169,17 +169,17 @@
 },
 {
 "start": "2026-11-07T19:00:00",
-"home": "Dunlop DKC",
-"away": "FIT Almere",
-"lineup": true,
-"done_at": "2026-11-07T20:50:30"
-},
-{
-"start": "2026-11-07T19:00:00",
 "home": "Velo Badminton",
 "away": "2dA Smashing",
 "lineup": false,
 "done_at": "2026-11-07T21:15:31"
+},
+{
+"start": "2026-11-07T19:00:00",
+"home": "Dunlop DKC",
+"away": "FIT Almere",
+"lineup": false,
+"done_at": "2026-11-07T20:50:30"
 },
 {
 "start": "2026-11-14T18:30:00",
@@ -235,7 +235,7 @@
 "home": "PK Keukens Roosterse",
 "away": "Decorette Amersfoort",
 "lineup": true,
-"done_at": null
+"done_at": "2026-11-28T21:30:54"
 },
 {
 "start": "2026-12-12T19:00:00",
