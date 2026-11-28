@@ -209,7 +209,7 @@
   {
    "home": "PK Keukens Roosterse",
    "away": "Decorette Amersfoort",
-   "hs": 1,
+   "hs": 2,
    "as": 4,
    "rows": [
     {
@@ -267,7 +267,9 @@
      ],
      "away": [
       "Berend van Brenk"
-     ]
+     ],
+     "score": "18-21 21-12 21-19",
+     "winner": "home"
     },
     {
      "code": "VE2",
@@ -1043,7 +1045,7 @@
     {
      "home": "PK Keukens Roosterse",
      "away": "Decorette Amersfoort",
-     "hs": 1,
+     "hs": 2,
      "as": 4,
      "rows": [
       {
@@ -1101,7 +1103,9 @@
        ],
        "away": [
         "Berend van Brenk"
-       ]
+       ],
+       "score": "18-21 21-12 21-19",
+       "winner": "home"
       },
       {
        "code": "VE2",
@@ -4334,6 +4338,15 @@
  "spelers": [
   {
    "pos": 1,
+   "speler": "Ties van der Lecq",
+   "club": "BC Duinwijck",
+   "w": 12,
+   "gp": 15,
+   "games": "25 – 7",
+   "punten": "637 – 470"
+  },
+  {
+   "pos": 2,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
@@ -4342,7 +4355,7 @@
    "punten": "479 – 309"
   },
   {
-   "pos": 2,
+   "pos": 3,
    "speler": "Meerte Loos",
    "club": "BC Duinwijck",
    "w": 11,
@@ -4351,22 +4364,13 @@
    "punten": "501 – 322"
   },
   {
-   "pos": 3,
+   "pos": 4,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 11,
    "gp": 12,
    "games": "22 – 3",
    "punten": "522 – 366"
-  },
-  {
-   "pos": 4,
-   "speler": "Ties van der Lecq",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 14,
-   "games": "23 – 7",
-   "punten": "595 – 445"
   },
   {
    "pos": 5,
@@ -4721,6 +4725,15 @@
   },
   {
    "pos": 44,
+   "speler": "Mette Kool",
+   "club": "BC Duinwijck",
+   "w": 4,
+   "gp": 5,
+   "games": "8 – 3",
+   "punten": "221 – 183"
+  },
+  {
+   "pos": 45,
    "speler": "Clara Lassaux",
    "club": "BC Drop Shot",
    "w": 4,
@@ -4729,7 +4742,7 @@
    "punten": "266 – 227"
   },
   {
-   "pos": 45,
+   "pos": 46,
    "speler": "Esmeralda van Drunen",
    "club": "Decorette Amersfoort",
    "w": 4,
@@ -4738,7 +4751,7 @@
    "punten": "263 – 263"
   },
   {
-   "pos": 46,
+   "pos": 47,
    "speler": "Lieke Maes",
    "club": "2dA Smashing",
    "w": 4,
@@ -4747,7 +4760,7 @@
    "punten": "305 – 320"
   },
   {
-   "pos": 47,
+   "pos": 48,
    "speler": "Flore Vandenhoucke",
    "club": "PK Keukens Roosterse",
    "w": 4,
@@ -4756,7 +4769,7 @@
    "punten": "380 – 390"
   },
   {
-   "pos": 48,
+   "pos": 49,
    "speler": "Xenia Koelmel",
    "club": "PK Keukens Roosterse",
    "w": 4,
@@ -4765,22 +4778,13 @@
    "punten": "399 – 406"
   },
   {
-   "pos": 49,
+   "pos": 50,
    "speler": "Florentine Schoffski",
    "club": "PK Keukens Roosterse",
    "w": 3,
    "gp": 4,
    "games": "7 – 2",
    "punten": "188 – 153"
-  },
-  {
-   "pos": 50,
-   "speler": "Mette Kool",
-   "club": "BC Duinwijck",
-   "w": 3,
-   "gp": 4,
-   "games": "6 – 3",
-   "punten": "179 – 158"
   },
   {
    "pos": 51,
@@ -4922,9 +4926,9 @@
    "speler": "Rens Lagrouw",
    "club": "Velo Badminton",
    "w": 2,
-   "gp": 14,
-   "games": "7 – 25",
-   "punten": "494 – 645"
+   "gp": 15,
+   "games": "7 – 27",
+   "punten": "519 – 687"
   },
   {
    "pos": 67,
@@ -4973,6 +4977,15 @@
   },
   {
    "pos": 72,
+   "speler": "Sander Prenen",
+   "club": "PK Keukens Roosterse",
+   "w": 1,
+   "gp": 2,
+   "games": "2 – 3",
+   "punten": "96 – 94"
+  },
+  {
+   "pos": 73,
    "speler": "Daphne van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 1,
@@ -4981,7 +4994,7 @@
    "punten": "86 – 84"
   },
   {
-   "pos": 73,
+   "pos": 74,
    "speler": "Sean Fanseda",
    "club": "BC Drop Shot",
    "w": 1,
@@ -4990,7 +5003,7 @@
    "punten": "88 – 95"
   },
   {
-   "pos": 74,
+   "pos": 75,
    "speler": "Renske Kwakkenbos",
    "club": "Decorette Amersfoort",
    "w": 1,
@@ -4999,7 +5012,7 @@
    "punten": "129 – 133"
   },
   {
-   "pos": 75,
+   "pos": 76,
    "speler": "Alexander Roovers",
    "club": "PK Keukens Roosterse",
    "w": 1,
@@ -5008,7 +5021,7 @@
    "punten": "111 – 132"
   },
   {
-   "pos": 76,
+   "pos": 77,
    "speler": "Rik Hermans",
    "club": "PK Keukens Roosterse",
    "w": 1,
@@ -5017,16 +5030,16 @@
    "punten": "138 – 157"
   },
   {
-   "pos": 77,
+   "pos": 78,
    "speler": "Berend van Brenk",
    "club": "Decorette Amersfoort",
    "w": 1,
-   "gp": 6,
-   "games": "2 – 10",
-   "punten": "177 – 244"
+   "gp": 7,
+   "games": "3 – 12",
+   "punten": "229 – 304"
   },
   {
-   "pos": 78,
+   "pos": 79,
    "speler": "Mandy Duijndam",
    "club": "BC Drop Shot",
    "w": 1,
@@ -5035,7 +5048,7 @@
    "punten": "326 – 414"
   },
   {
-   "pos": 79,
+   "pos": 80,
    "speler": "Dion Rovers",
    "club": "Velo Badminton",
    "w": 1,
@@ -5044,22 +5057,13 @@
    "punten": "380 – 493"
   },
   {
-   "pos": 80,
+   "pos": 81,
    "speler": "Angus Meldrum",
    "club": "Velo Badminton",
    "w": 1,
    "gp": 11,
    "games": "4 – 21",
    "punten": "413 – 513"
-  },
-  {
-   "pos": 81,
-   "speler": "Sander Prenen",
-   "club": "PK Keukens Roosterse",
-   "w": 0,
-   "gp": 1,
-   "games": "0 – 2",
-   "punten": "36 – 42"
   },
   {
    "pos": 82,
@@ -5117,15 +5121,6 @@
   },
   {
    "pos": 88,
-   "speler": "Chloë Li",
-   "club": "Velo Badminton",
-   "w": 0,
-   "gp": 1,
-   "games": "0 – 2",
-   "punten": "23 – 42"
-  },
-  {
-   "pos": 89,
    "speler": "Senna van den Beukel",
    "club": "Velo Badminton",
    "w": 0,
@@ -5134,7 +5129,7 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 90,
+   "pos": 89,
    "speler": "Tess Schwartz",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5143,7 +5138,7 @@
    "punten": "22 – 42"
   },
   {
-   "pos": 91,
+   "pos": 90,
    "speler": "Liselotte van Balen",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5152,7 +5147,7 @@
    "punten": "89 – 111"
   },
   {
-   "pos": 92,
+   "pos": 91,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5161,7 +5156,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 93,
+   "pos": 92,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5170,13 +5165,22 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 94,
+   "pos": 93,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
    "gp": 2,
    "games": "0 – 4",
    "punten": "51 – 84"
+  },
+  {
+   "pos": 94,
+   "speler": "Chloë Li",
+   "club": "Velo Badminton",
+   "w": 0,
+   "gp": 2,
+   "games": "0 – 4",
+   "punten": "48 – 84"
   },
   {
    "pos": 95,
@@ -5263,6 +5267,15 @@
  "top10": [
   {
    "pos": 1,
+   "speler": "Ties van der Lecq",
+   "club": "BC Duinwijck",
+   "w": 12,
+   "gp": 15,
+   "games": "25 – 7",
+   "punten": "637 – 470"
+  },
+  {
+   "pos": 2,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5271,7 +5284,7 @@
    "punten": "479 – 309"
   },
   {
-   "pos": 2,
+   "pos": 3,
    "speler": "Meerte Loos",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5280,22 +5293,13 @@
    "punten": "501 – 322"
   },
   {
-   "pos": 3,
+   "pos": 4,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 11,
    "gp": 12,
    "games": "22 – 3",
    "punten": "522 – 366"
-  },
-  {
-   "pos": 4,
-   "speler": "Ties van der Lecq",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 14,
-   "games": "23 – 7",
-   "punten": "595 – 445"
   },
   {
    "pos": 5,
@@ -5353,10 +5357,10 @@
   }
  ],
  "ids": {
+  "Ties van der Lecq": 3966,
   "Brian Wassink": 3971,
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
-  "Ties van der Lecq": 3966,
   "Alida Chen": 4878,
   "Flora Wang": 5754,
   "Chloë Mayer": 3978,
@@ -5396,13 +5400,13 @@
   "Lars Kros": 5151,
   "Adith Karthikeyan Priya": 3972,
   "Hristomira Popovska": 4866,
+  "Mette Kool": 3965,
   "Clara Lassaux": 5158,
   "Esmeralda van Drunen": 4757,
   "Lieke Maes": 5198,
   "Flore Vandenhoucke": 5340,
   "Xenia Koelmel": 5348,
   "Florentine Schoffski": 5339,
-  "Mette Kool": 3965,
   "Jonah Quintens": 5203,
   "Shreya Hochscheid": 4759,
   "Novi Wieland": 3976,
@@ -5424,6 +5428,7 @@
   "William Villeger": 5162,
   "Nikki Pobezin": 5353,
   "Ilse Stoffelen": 4880,
+  "Sander Prenen": 5346,
   "Daphne van den Berg": 5352,
   "Sean Fanseda": 5114,
   "Renske Kwakkenbos": 4777,
@@ -5433,20 +5438,19 @@
   "Mandy Duijndam": 5156,
   "Dion Rovers": 5076,
   "Angus Meldrum": 5079,
-  "Sander Prenen": 5346,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
   "Aditi Prabhudesai": 5785,
   "Dennis Eversdijk": 5070,
   "Manon Middendorp": 5350,
   "Beau Ritzen": 5351,
-  "Chloë Li": 5067,
   "Senna van den Beukel": 5072,
   "Tess Schwartz": 5780,
   "Liselotte van Balen": 5761,
   "Nienke van der Werf": 5784,
   "Ruben Hoksbergen": 4761,
   "Xandra Stelling": 4758,
+  "Chloë Li": 5067,
   "Djayden Annema": 4857,
   "Lennart Bijkerk": 4760,
   "Jop de Keijzer": 5777,
@@ -5828,6 +5832,14 @@
     },
     {
      "pos": 13,
+     "speler": "Sander Prenen",
+     "e": "1 – 0",
+     "d": "–",
+     "m": "0 – 1",
+     "tot": "1/2"
+    },
+    {
+     "pos": 14,
      "speler": "Daphne van den Berg",
      "e": "1 – 0",
      "d": "0 – 1",
@@ -5835,7 +5847,7 @@
      "tot": "1/2"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "speler": "Alexander Roovers",
      "e": "1 – 1",
      "d": "–",
@@ -5843,7 +5855,7 @@
      "tot": "1/3"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "speler": "Rik Hermans",
      "e": "–",
      "d": "0 – 2",
@@ -5851,7 +5863,7 @@
      "tot": "1/4"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "speler": "Manon Middendorp",
      "e": "0 – 1",
      "d": "–",
@@ -5859,19 +5871,11 @@
      "tot": "0/1"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "speler": "Beau Ritzen",
      "e": "0 – 1",
      "d": "–",
      "m": "–",
-     "tot": "0/1"
-    },
-    {
-     "pos": 18,
-     "speler": "Sander Prenen",
-     "e": "–",
-     "d": "–",
-     "m": "0 – 1",
      "tot": "0/1"
     },
     {
@@ -6366,10 +6370,10 @@
     {
      "pos": 9,
      "speler": "Berend van Brenk",
-     "e": "1 – 4",
+     "e": "1 – 5",
      "d": "0 – 1",
      "m": "–",
-     "tot": "1/6"
+     "tot": "1/7"
     },
     {
      "pos": 10,
@@ -12577,12 +12581,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Ties van der Lecq",
-   "Mette Kool",
-   "Rens Lagrouw",
-   "Chloë Li"
-  ]
+  "afwijkingen": []
  },
- "updated": "28-11-2026 21:35"
+ "updated": "28-11-2026 21:40"
 }
