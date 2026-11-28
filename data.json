@@ -195,7 +195,7 @@
   {
    "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": 3,
+   "hs": 4,
    "as": 0,
    "rows": [
     {
@@ -231,7 +231,9 @@
      ],
      "away": [
       "Angus Meldrum"
-     ]
+     ],
+     "score": "21-16 16-21 24-22",
+     "winner": "home"
     },
     {
      "code": "VE1",
@@ -893,7 +895,7 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": 3,
+     "hs": 4,
      "as": 0,
      "rows": [
       {
@@ -929,7 +931,9 @@
        ],
        "away": [
         "Angus Meldrum"
-       ]
+       ],
+       "score": "21-16 16-21 24-22",
+       "winner": "home"
       },
       {
        "code": "VE1",
@@ -5520,19 +5524,19 @@
     },
     {
      "pos": 7,
+     "speler": "Aram Mahmoud",
+     "e": "5 – 2",
+     "d": "–",
+     "m": "2 – 0",
+     "tot": "7/9"
+    },
+    {
+     "pos": 8,
      "speler": "Timo Stoffelen",
      "e": "3 – 3",
      "d": "3 – 2",
      "m": "1 – 1",
      "tot": "7/13"
-    },
-    {
-     "pos": 8,
-     "speler": "Aram Mahmoud",
-     "e": "4 – 2",
-     "d": "–",
-     "m": "2 – 0",
-     "tot": "6/8"
     },
     {
      "pos": 9,
@@ -6167,10 +6171,10 @@
     {
      "pos": 6,
      "speler": "Angus Meldrum",
-     "e": "0 – 6",
+     "e": "0 – 7",
      "d": "–",
      "m": "1 – 2",
-     "tot": "1/9"
+     "tot": "1/10"
     },
     {
      "pos": 7,
@@ -6913,23 +6917,45 @@
       },
       {
        "names": [
-        "Nick Fransman"
+        "Aram Mahmoud"
        ],
-       "club": "BC Drop Shot",
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-1",
+       "punten": "61-59",
+       "saldo": 2,
+       "res": [
+        {
+         "code": "ME1",
+         "tegen": [
+          "Angus Meldrum"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-16 16-21 24-22"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Angus Meldrum"
+       ],
+       "club": "Velo Badminton",
        "w": 0,
        "p": 1,
        "games": "1-2",
-       "punten": "54-56",
+       "punten": "59-61",
        "saldo": -2,
        "res": [
         {
          "code": "ME1",
          "tegen": [
-          "Dennis Koppen"
+          "Aram Mahmoud"
          ],
-         "tclub": "FIT Almere",
+         "tclub": "BC Duinwijck",
          "w": 0,
-         "score": "16-21 21-14 17-21"
+         "score": "16-21 21-16 22-24"
         }
        ]
       }
@@ -12347,7 +12373,10 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Aram Mahmoud",
+   "Angus Meldrum"
+  ]
  },
- "updated": "28-11-2026 20:35"
+ "updated": "28-11-2026 20:40"
 }
