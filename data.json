@@ -102,7 +102,7 @@
    "home": "Dunlop DKC",
    "away": "2dA Smashing",
    "hs": 0,
-   "as": 3,
+   "as": 4,
    "rows": [
     {
      "code": "MD",
@@ -137,7 +137,9 @@
      ],
      "away": [
       "Marijn Put"
-     ]
+     ],
+     "score": "13-21 21-19 18-21",
+     "winner": "away"
     },
     {
      "code": "VE1",
@@ -195,7 +197,7 @@
   {
    "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": 4,
+   "hs": 5,
    "as": 0,
    "rows": [
     {
@@ -251,7 +253,9 @@
      ],
      "away": [
       "Mees Janssen"
-     ]
+     ],
+     "score": "21-14 21-14",
+     "winner": "home"
     },
     {
      "code": "VE2",
@@ -802,7 +806,7 @@
      "home": "Dunlop DKC",
      "away": "2dA Smashing",
      "hs": 0,
-     "as": 3,
+     "as": 4,
      "rows": [
       {
        "code": "MD",
@@ -837,7 +841,9 @@
        ],
        "away": [
         "Marijn Put"
-       ]
+       ],
+       "score": "13-21 21-19 18-21",
+       "winner": "away"
       },
       {
        "code": "VE1",
@@ -895,7 +901,7 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": 4,
+     "hs": 5,
      "as": 0,
      "rows": [
       {
@@ -951,7 +957,9 @@
        ],
        "away": [
         "Mees Janssen"
-       ]
+       ],
+       "score": "21-14 21-14",
+       "winner": "home"
       },
       {
        "code": "VE2",
@@ -4403,12 +4411,21 @@
    "speler": "Mark Caljouw",
    "club": "Dunlop DKC",
    "w": 8,
-   "gp": 12,
-   "games": "17 – 9",
-   "punten": "438 – 428"
+   "gp": 13,
+   "games": "18 – 11",
+   "punten": "490 – 489"
   },
   {
    "pos": 16,
+   "speler": "Timo Stoffelen",
+   "club": "BC Duinwijck",
+   "w": 8,
+   "gp": 14,
+   "games": "17 – 14",
+   "punten": "574 – 545"
+  },
+  {
+   "pos": 17,
    "speler": "Joep Strooper",
    "club": "FIT Almere",
    "w": 8,
@@ -4417,7 +4434,7 @@
    "punten": "757 – 749"
   },
   {
-   "pos": 17,
+   "pos": 18,
    "speler": "Debora Jille",
    "club": "BC Duinwijck",
    "w": 7,
@@ -4426,7 +4443,16 @@
    "punten": "348 – 238"
   },
   {
-   "pos": 18,
+   "pos": 19,
+   "speler": "Aram Mahmoud",
+   "club": "BC Duinwijck",
+   "w": 7,
+   "gp": 9,
+   "games": "15 – 5",
+   "punten": "395 – 329"
+  },
+  {
+   "pos": 20,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 7,
@@ -4435,7 +4461,7 @@
    "punten": "496 – 457"
   },
   {
-   "pos": 19,
+   "pos": 21,
    "speler": "Inger Pothuizen",
    "club": "2dA Smashing",
    "w": 7,
@@ -4444,16 +4470,7 @@
    "punten": "533 – 492"
   },
   {
-   "pos": 20,
-   "speler": "Timo Stoffelen",
-   "club": "BC Duinwijck",
-   "w": 7,
-   "gp": 13,
-   "games": "15 – 14",
-   "punten": "532 – 517"
-  },
-  {
-   "pos": 21,
+   "pos": 22,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 7,
@@ -4462,7 +4479,7 @@
    "punten": "634 – 638"
   },
   {
-   "pos": 22,
+   "pos": 23,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 7,
@@ -4471,7 +4488,7 @@
    "punten": "705 – 723"
   },
   {
-   "pos": 23,
+   "pos": 24,
    "speler": "Joran Kweekel",
    "club": "Dunlop DKC",
    "w": 6,
@@ -4480,7 +4497,7 @@
    "punten": "275 – 198"
   },
   {
-   "pos": 24,
+   "pos": 25,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 6,
@@ -4489,7 +4506,7 @@
    "punten": "275 – 205"
   },
   {
-   "pos": 25,
+   "pos": 26,
    "speler": "Noah Haase",
    "club": "FIT Almere",
    "w": 6,
@@ -4498,7 +4515,7 @@
    "punten": "280 – 192"
   },
   {
-   "pos": 26,
+   "pos": 27,
    "speler": "Jasper Koppen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -4507,22 +4524,13 @@
    "punten": "338 – 276"
   },
   {
-   "pos": 27,
+   "pos": 28,
    "speler": "Freek Golinski",
    "club": "2dA Smashing",
    "w": 6,
    "gp": 7,
    "games": "12 – 5",
    "punten": "332 – 268"
-  },
-  {
-   "pos": 28,
-   "speler": "Aram Mahmoud",
-   "club": "BC Duinwijck",
-   "w": 6,
-   "gp": 8,
-   "games": "13 – 4",
-   "punten": "334 – 270"
   },
   {
    "pos": 29,
@@ -4535,6 +4543,15 @@
   },
   {
    "pos": 30,
+   "speler": "Marijn Put",
+   "club": "2dA Smashing",
+   "w": 6,
+   "gp": 11,
+   "games": "14 – 11",
+   "punten": "465 – 443"
+  },
+  {
+   "pos": 31,
    "speler": "Noah Jongen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -4543,7 +4560,7 @@
    "punten": "552 – 591"
   },
   {
-   "pos": 31,
+   "pos": 32,
    "speler": "Amy Tan",
    "club": "Velo Badminton",
    "w": 6,
@@ -4552,7 +4569,7 @@
    "punten": "655 – 685"
   },
   {
-   "pos": 32,
+   "pos": 33,
    "speler": "Veda Diemel",
    "club": "Velo Badminton",
    "w": 6,
@@ -4561,7 +4578,7 @@
    "punten": "709 – 771"
   },
   {
-   "pos": 33,
+   "pos": 34,
    "speler": "Wessel van der Aar",
    "club": "BC Drop Shot",
    "w": 5,
@@ -4570,7 +4587,7 @@
    "punten": "296 – 281"
   },
   {
-   "pos": 34,
+   "pos": 35,
    "speler": "Ruben Wijnands",
    "club": "Decorette Amersfoort",
    "w": 5,
@@ -4579,22 +4596,13 @@
    "punten": "321 – 308"
   },
   {
-   "pos": 35,
+   "pos": 36,
    "speler": "Sterre Bang",
    "club": "2dA Smashing",
    "w": 5,
    "gp": 9,
    "games": "12 – 10",
    "punten": "406 – 363"
-  },
-  {
-   "pos": 36,
-   "speler": "Marijn Put",
-   "club": "2dA Smashing",
-   "w": 5,
-   "gp": 10,
-   "games": "12 – 10",
-   "punten": "404 – 391"
   },
   {
    "pos": 37,
@@ -4976,21 +4984,21 @@
   },
   {
    "pos": 79,
-   "speler": "Angus Meldrum",
-   "club": "Velo Badminton",
-   "w": 1,
-   "gp": 9,
-   "games": "3 – 17",
-   "punten": "321 – 406"
-  },
-  {
-   "pos": 80,
    "speler": "Dion Rovers",
    "club": "Velo Badminton",
    "w": 1,
    "gp": 10,
    "games": "5 – 19",
    "punten": "380 – 493"
+  },
+  {
+   "pos": 80,
+   "speler": "Angus Meldrum",
+   "club": "Velo Badminton",
+   "w": 1,
+   "gp": 10,
+   "games": "4 – 19",
+   "punten": "380 – 467"
   },
   {
    "pos": 81,
@@ -5186,9 +5194,9 @@
    "speler": "Mees Janssen",
    "club": "Velo Badminton",
    "w": 0,
-   "gp": 10,
-   "games": "3 – 20",
-   "punten": "348 – 466"
+   "gp": 11,
+   "games": "3 – 22",
+   "punten": "376 – 508"
   }
  ],
  "top10": [
@@ -5299,11 +5307,12 @@
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
   "Mark Caljouw": 5756,
+  "Timo Stoffelen": 3970,
   "Joep Strooper": 4885,
   "Debora Jille": 3975,
+  "Aram Mahmoud": 3952,
   "Ruben Jille": 4748,
   "Inger Pothuizen": 5196,
-  "Timo Stoffelen": 3970,
   "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
   "Joran Kweekel": 5757,
@@ -5311,15 +5320,14 @@
   "Noah Haase": 4884,
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
-  "Aram Mahmoud": 3952,
   "Andy Buijk": 5154,
+  "Marijn Put": 5204,
   "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
   "Wessel van der Aar": 5153,
   "Ruben Wijnands": 4749,
   "Sterre Bang": 5197,
-  "Marijn Put": 5204,
   "Imke van der Aar": 5159,
   "Lieke van Parys": 5753,
   "Gijs Duijs": 5758,
@@ -5362,8 +5370,8 @@
   "Dion Hoegen": 4747,
   "Berend van Brenk": 4750,
   "Mandy Duijndam": 5156,
-  "Angus Meldrum": 5079,
   "Dion Rovers": 5076,
+  "Angus Meldrum": 5079,
   "Sander Prenen": 5346,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
@@ -5516,6 +5524,14 @@
     },
     {
      "pos": 6,
+     "speler": "Timo Stoffelen",
+     "e": "4 – 3",
+     "d": "3 – 2",
+     "m": "1 – 1",
+     "tot": "8/14"
+    },
+    {
+     "pos": 7,
      "speler": "Debora Jille",
      "e": "–",
      "d": "3 – 1",
@@ -5523,20 +5539,12 @@
      "tot": "7/8"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "speler": "Aram Mahmoud",
      "e": "5 – 2",
      "d": "–",
      "m": "2 – 0",
      "tot": "7/9"
-    },
-    {
-     "pos": 8,
-     "speler": "Timo Stoffelen",
-     "e": "3 – 3",
-     "d": "3 – 2",
-     "m": "1 – 1",
-     "tot": "7/13"
     },
     {
      "pos": 9,
@@ -5836,10 +5844,10 @@
     {
      "pos": 3,
      "speler": "Mark Caljouw",
-     "e": "4 – 1",
+     "e": "4 – 2",
      "d": "1 – 0",
      "m": "3 – 3",
-     "tot": "8/12"
+     "tot": "8/13"
     },
     {
      "pos": 4,
@@ -6061,19 +6069,19 @@
     },
     {
      "pos": 4,
+     "speler": "Marijn Put",
+     "e": "4 – 3",
+     "d": "1 – 1",
+     "m": "1 – 1",
+     "tot": "6/11"
+    },
+    {
+     "pos": 5,
      "speler": "Sterre Bang",
      "e": "–",
      "d": "1 – 4",
      "m": "4 – 0",
      "tot": "5/9"
-    },
-    {
-     "pos": 5,
-     "speler": "Marijn Put",
-     "e": "3 – 3",
-     "d": "1 – 1",
-     "m": "1 – 1",
-     "tot": "5/10"
     },
     {
      "pos": 6,
@@ -6170,18 +6178,18 @@
     },
     {
      "pos": 6,
-     "speler": "Angus Meldrum",
-     "e": "0 – 7",
-     "d": "–",
-     "m": "1 – 2",
-     "tot": "1/10"
-    },
-    {
-     "pos": 7,
      "speler": "Dion Rovers",
      "e": "1 – 4",
      "d": "–",
      "m": "0 – 5",
+     "tot": "1/10"
+    },
+    {
+     "pos": 7,
+     "speler": "Angus Meldrum",
+     "e": "0 – 7",
+     "d": "–",
+     "m": "1 – 2",
      "tot": "1/10"
     },
     {
@@ -6211,10 +6219,10 @@
     {
      "pos": 11,
      "speler": "Mees Janssen",
-     "e": "0 – 3",
+     "e": "0 – 4",
      "d": "0 – 5",
      "m": "0 – 2",
-     "tot": "0/10"
+     "tot": "0/11"
     }
    ]
   },
@@ -6822,6 +6830,38 @@
    "speler": [
     {
      "names": [
+      "Timo Stoffelen"
+     ],
+     "club": "BC Duinwijck",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-57",
+     "saldo": 27,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Mees Janssen",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-12 21-17"
+      },
+      {
+       "code": "ME2",
+       "tegen": [
+        "Mees Janssen"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-14 21-14"
+      }
+     ]
+    },
+    {
+     "names": [
       "Inger Pothuizen"
      ],
      "club": "2dA Smashing",
@@ -6863,29 +6903,6 @@
        "score": "21-15 21-8"
       }
      ]
-    },
-    {
-     "names": [
-      "Alyssa Tirtosentono"
-     ],
-     "club": "BC Duinwijck",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-28",
-     "saldo": 14,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Myke Halkema",
-        "Veda Diemel"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-13 21-15"
-      }
-     ]
     }
    ],
    "cats": [
@@ -6893,6 +6910,50 @@
      "code": "HE",
      "label": "Herenenkel",
      "top": [
+      {
+       "names": [
+        "Timo Stoffelen"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-28",
+       "saldo": 14,
+       "res": [
+        {
+         "code": "ME2",
+         "tegen": [
+          "Mees Janssen"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-14 21-14"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Marijn Put"
+       ],
+       "club": "2dA Smashing",
+       "w": 1,
+       "p": 1,
+       "games": "2-1",
+       "punten": "61-52",
+       "saldo": 9,
+       "res": [
+        {
+         "code": "ME1",
+         "tegen": [
+          "Mark Caljouw"
+         ],
+         "tclub": "Dunlop DKC",
+         "w": 1,
+         "score": "21-13 19-21 21-18"
+        }
+       ]
+      },
       {
        "names": [
         "Dennis Koppen"
@@ -6912,50 +6973,6 @@
          "tclub": "BC Drop Shot",
          "w": 1,
          "score": "21-16 14-21 21-17"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Aram Mahmoud"
-       ],
-       "club": "BC Duinwijck",
-       "w": 1,
-       "p": 1,
-       "games": "2-1",
-       "punten": "61-59",
-       "saldo": 2,
-       "res": [
-        {
-         "code": "ME1",
-         "tegen": [
-          "Angus Meldrum"
-         ],
-         "tclub": "Velo Badminton",
-         "w": 1,
-         "score": "21-16 16-21 24-22"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Angus Meldrum"
-       ],
-       "club": "Velo Badminton",
-       "w": 0,
-       "p": 1,
-       "games": "1-2",
-       "punten": "59-61",
-       "saldo": -2,
-       "res": [
-        {
-         "code": "ME1",
-         "tegen": [
-          "Aram Mahmoud"
-         ],
-         "tclub": "BC Duinwijck",
-         "w": 0,
-         "score": "16-21 21-16 22-24"
         }
        ]
       }
@@ -12373,10 +12390,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Aram Mahmoud",
-   "Angus Meldrum"
-  ]
+  "afwijkingen": []
  },
- "updated": "28-11-2026 20:40"
+ "updated": "28-11-2026 20:45"
 }
