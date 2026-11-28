@@ -4495,6 +4495,15 @@
   },
   {
    "pos": 18,
+   "speler": "Inger Pothuizen",
+   "club": "2dA Smashing",
+   "w": 8,
+   "gp": 12,
+   "games": "18 – 12",
+   "punten": "575 – 522"
+  },
+  {
+   "pos": 19,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 8,
@@ -4503,7 +4512,7 @@
    "punten": "574 – 545"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 8,
@@ -4512,7 +4521,7 @@
    "punten": "697 – 688"
   },
   {
-   "pos": 20,
+   "pos": 21,
    "speler": "Debora Jille",
    "club": "BC Duinwijck",
    "w": 7,
@@ -4521,7 +4530,7 @@
    "punten": "348 – 238"
   },
   {
-   "pos": 21,
+   "pos": 22,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 7,
@@ -4530,16 +4539,16 @@
    "punten": "496 – 457"
   },
   {
-   "pos": 22,
-   "speler": "Inger Pothuizen",
+   "pos": 23,
+   "speler": "Marijn Put",
    "club": "2dA Smashing",
    "w": 7,
-   "gp": 11,
-   "games": "16 – 12",
-   "punten": "533 – 492"
+   "gp": 12,
+   "games": "16 – 11",
+   "punten": "507 – 473"
   },
   {
-   "pos": 23,
+   "pos": 24,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 7,
@@ -4548,7 +4557,7 @@
    "punten": "765 – 787"
   },
   {
-   "pos": 24,
+   "pos": 25,
    "speler": "Joran Kweekel",
    "club": "Dunlop DKC",
    "w": 6,
@@ -4557,7 +4566,7 @@
    "punten": "275 – 198"
   },
   {
-   "pos": 25,
+   "pos": 26,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 6,
@@ -4566,7 +4575,7 @@
    "punten": "275 – 205"
   },
   {
-   "pos": 26,
+   "pos": 27,
    "speler": "Noah Haase",
    "club": "FIT Almere",
    "w": 6,
@@ -4575,7 +4584,7 @@
    "punten": "280 – 192"
   },
   {
-   "pos": 27,
+   "pos": 28,
    "speler": "Jasper Koppen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -4584,7 +4593,7 @@
    "punten": "338 – 276"
   },
   {
-   "pos": 28,
+   "pos": 29,
    "speler": "Freek Golinski",
    "club": "2dA Smashing",
    "w": 6,
@@ -4593,22 +4602,13 @@
    "punten": "332 – 268"
   },
   {
-   "pos": 29,
+   "pos": 30,
    "speler": "Andy Buijk",
    "club": "BC Drop Shot",
    "w": 6,
    "gp": 8,
    "games": "12 – 6",
    "punten": "345 – 295"
-  },
-  {
-   "pos": 30,
-   "speler": "Marijn Put",
-   "club": "2dA Smashing",
-   "w": 6,
-   "gp": 11,
-   "games": "14 – 11",
-   "punten": "465 – 443"
   },
   {
    "pos": 31,
@@ -4675,30 +4675,30 @@
   },
   {
    "pos": 38,
-   "speler": "Lieke van Parys",
-   "club": "Dunlop DKC",
-   "w": 5,
-   "gp": 13,
-   "games": "16 – 16",
-   "punten": "586 – 601"
-  },
-  {
-   "pos": 39,
-   "speler": "Gijs Duijs",
-   "club": "Dunlop DKC",
-   "w": 5,
-   "gp": 13,
-   "games": "13 – 16",
-   "punten": "510 – 537"
-  },
-  {
-   "pos": 40,
    "speler": "Kelly van Buiten",
    "club": "Decorette Amersfoort",
    "w": 5,
    "gp": 13,
    "games": "12 – 18",
    "punten": "534 – 600"
+  },
+  {
+   "pos": 39,
+   "speler": "Lieke van Parys",
+   "club": "Dunlop DKC",
+   "w": 5,
+   "gp": 14,
+   "games": "16 – 18",
+   "punten": "616 – 643"
+  },
+  {
+   "pos": 40,
+   "speler": "Gijs Duijs",
+   "club": "Dunlop DKC",
+   "w": 5,
+   "gp": 14,
+   "games": "13 – 18",
+   "punten": "540 – 579"
   },
   {
    "pos": 41,
@@ -5378,11 +5378,12 @@
   "Ade Resky Dwicahyo": 5335,
   "Aram Mahmoud": 3952,
   "Robin Tabeling": 5202,
+  "Inger Pothuizen": 5196,
   "Timo Stoffelen": 3970,
   "Tammi van Wonterghem": 5157,
   "Debora Jille": 3975,
   "Ruben Jille": 4748,
-  "Inger Pothuizen": 5196,
+  "Marijn Put": 5204,
   "Iris van Leijsen": 5341,
   "Joran Kweekel": 5757,
   "Iben Bergstein": 5163,
@@ -5390,7 +5391,6 @@
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
   "Andy Buijk": 5154,
-  "Marijn Put": 5204,
   "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
@@ -5398,9 +5398,9 @@
   "Wessel van der Aar": 5153,
   "Sterre Bang": 5197,
   "Imke van der Aar": 5159,
+  "Kelly van Buiten": 4751,
   "Lieke van Parys": 5753,
   "Gijs Duijs": 5758,
-  "Kelly van Buiten": 4751,
   "Lars Kros": 5151,
   "Adith Karthikeyan Priya": 3972,
   "Hristomira Popovska": 4866,
@@ -12585,12 +12585,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Inger Pothuizen",
-   "Marijn Put",
-   "Lieke van Parys",
-   "Gijs Duijs"
-  ]
+  "afwijkingen": []
  },
- "updated": "28-11-2026 21:50"
+ "updated": "28-11-2026 21:55"
 }
