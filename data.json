@@ -104,7 +104,7 @@
    "home": "Dunlop DKC",
    "away": "2dA Smashing",
    "hs": 0,
-   "as": 5,
+   "as": 6,
    "rows": [
     {
      "code": "MD",
@@ -172,7 +172,9 @@
      ],
      "away": [
       "Lieke Maes"
-     ]
+     ],
+     "score": "10-21 18-21",
+     "winner": "away"
     },
     {
      "code": "GD1",
@@ -820,7 +822,7 @@
      "home": "Dunlop DKC",
      "away": "2dA Smashing",
      "hs": 0,
-     "as": 5,
+     "as": 6,
      "rows": [
       {
        "code": "MD",
@@ -888,7 +890,9 @@
        ],
        "away": [
         "Lieke Maes"
-       ]
+       ],
+       "score": "10-21 18-21",
+       "winner": "away"
       },
       {
        "code": "GD1",
@@ -5907,7 +5911,7 @@
     },
     {
      "pos": 8,
-     "speler": "Tess Schwartz",
+     "speler": "Aditi Prabhudesai",
      "e": "0 – 1",
      "d": "–",
      "m": "–",
@@ -5915,6 +5919,14 @@
     },
     {
      "pos": 9,
+     "speler": "Tess Schwartz",
+     "e": "0 – 1",
+     "d": "–",
+     "m": "–",
+     "tot": "0/1"
+    },
+    {
+     "pos": 10,
      "speler": "Liselotte van Balen",
      "e": "0 – 1",
      "d": "–",
@@ -5922,7 +5934,7 @@
      "tot": "0/2"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Nienke van der Werf",
      "e": "0 – 1",
      "d": "–",
@@ -5930,7 +5942,7 @@
      "tot": "0/2"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "speler": "Jop de Keijzer",
      "e": "0 – 1",
      "d": "0 – 1",
@@ -5938,7 +5950,7 @@
      "tot": "0/3"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "speler": "Nagasharan Podala Vengatesh",
      "e": "0 – 2",
      "d": "0 – 1",
@@ -6109,18 +6121,18 @@
     },
     {
      "pos": 6,
+     "speler": "Lieke Maes",
+     "e": "1 – 0",
+     "d": "2 – 2",
+     "m": "1 – 1",
+     "tot": "4/7"
+    },
+    {
+     "pos": 7,
      "speler": "Jonah Quintens",
      "e": "3 – 2",
      "d": "–",
      "m": "0 – 1",
-     "tot": "3/6"
-    },
-    {
-     "pos": 7,
-     "speler": "Lieke Maes",
-     "e": "–",
-     "d": "2 – 2",
-     "m": "1 – 1",
      "tot": "3/6"
     },
     {
@@ -6886,6 +6898,38 @@
     },
     {
      "names": [
+      "Lieke Maes"
+     ],
+     "club": "2dA Smashing",
+     "w": 2,
+     "p": 2,
+     "games": "4-1",
+     "punten": "103-79",
+     "saldo": 24,
+     "res": [
+      {
+       "code": "VD",
+       "tegen": [
+        "Jaymie Laurens",
+        "Lieke van Parys"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-16 19-21 21-14"
+      },
+      {
+       "code": "VE2",
+       "tegen": [
+        "Aditi Prabhudesai"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-10 21-18"
+      }
+     ]
+    },
+    {
+     "names": [
       "Novi Wieland"
      ],
      "club": "BC Duinwijck",
@@ -6903,28 +6947,6 @@
        "tclub": "Velo Badminton",
        "w": 1,
        "score": "21-8 21-9"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Inger Pothuizen"
-     ],
-     "club": "2dA Smashing",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-22",
-     "saldo": 20,
-     "res": [
-      {
-       "code": "VE1",
-       "tegen": [
-        "Tess Schwartz"
-       ],
-       "tclub": "Dunlop DKC",
-       "w": 1,
-       "score": "21-11 21-11"
       }
      ]
     }
@@ -12414,7 +12436,9 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Lieke Maes"
+  ]
  },
- "updated": "28-11-2026 21:05"
+ "updated": "28-11-2026 21:15"
 }
