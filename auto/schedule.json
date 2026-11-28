@@ -178,7 +178,7 @@
 "start": "2026-11-07T19:00:00",
 "home": "Velo Badminton",
 "away": "2dA Smashing",
-"lineup": true,
+"lineup": false,
 "done_at": "2026-11-07T21:15:31"
 },
 {
@@ -214,7 +214,7 @@
 "home": "BC Drop Shot",
 "away": "FIT Almere",
 "lineup": true,
-"done_at": null
+"done_at": "2026-11-28T21:00:53"
 },
 {
 "start": "2026-11-28T19:00:00",
