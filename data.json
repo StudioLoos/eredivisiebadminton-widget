@@ -189,7 +189,7 @@
   {
    "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": 2,
+   "hs": 3,
    "as": 0,
    "rows": [
     {
@@ -252,7 +252,9 @@
      ],
      "away": [
       "Chloë Li"
-     ]
+     ],
+     "score": "21-15 21-8",
+     "winner": "home"
     },
     {
      "code": "GD1",
@@ -879,7 +881,7 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": 2,
+     "hs": 3,
      "as": 0,
      "rows": [
       {
@@ -942,7 +944,9 @@
        ],
        "away": [
         "Chloë Li"
-       ]
+       ],
+       "score": "21-15 21-8",
+       "winner": "home"
       },
       {
        "code": "GD1",
@@ -4290,6 +4294,15 @@
   },
   {
    "pos": 5,
+   "speler": "Chloë Mayer",
+   "club": "BC Duinwijck",
+   "w": 10,
+   "gp": 10,
+   "games": "20 – 1",
+   "punten": "437 – 262"
+  },
+  {
+   "pos": 6,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 10,
@@ -4298,7 +4311,7 @@
    "punten": "476 – 333"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 10,
@@ -4307,22 +4320,13 @@
    "punten": "712 – 637"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "speler": "Alida Chen",
    "club": "FIT Almere",
    "w": 10,
    "gp": 14,
    "games": "21 – 14",
    "punten": "664 – 627"
-  },
-  {
-   "pos": 8,
-   "speler": "Chloë Mayer",
-   "club": "BC Duinwijck",
-   "w": 9,
-   "gp": 9,
-   "games": "18 – 1",
-   "punten": "395 – 239"
   },
   {
    "pos": 9,
@@ -5028,7 +5032,7 @@
   },
   {
    "pos": 87,
-   "speler": "Senna van den Beukel",
+   "speler": "Chloë Li",
    "club": "Velo Badminton",
    "w": 0,
    "gp": 1,
@@ -5037,6 +5041,15 @@
   },
   {
    "pos": 88,
+   "speler": "Senna van den Beukel",
+   "club": "Velo Badminton",
+   "w": 0,
+   "gp": 1,
+   "games": "0 – 2",
+   "punten": "23 – 42"
+  },
+  {
+   "pos": 89,
    "speler": "Djayden Annema",
    "club": "FIT Almere",
    "w": 0,
@@ -5045,7 +5058,7 @@
    "punten": "22 – 42"
   },
   {
-   "pos": 89,
+   "pos": 90,
    "speler": "Liselotte van Balen",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5054,7 +5067,7 @@
    "punten": "89 – 111"
   },
   {
-   "pos": 90,
+   "pos": 91,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5063,7 +5076,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5072,7 +5085,7 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5081,7 +5094,7 @@
    "punten": "51 – 84"
   },
   {
-   "pos": 93,
+   "pos": 94,
    "speler": "Lennart Bijkerk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5090,7 +5103,7 @@
    "punten": "44 – 84"
   },
   {
-   "pos": 94,
+   "pos": 95,
    "speler": "Jop de Keijzer",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5099,7 +5112,7 @@
    "punten": "104 – 143"
   },
   {
-   "pos": 95,
+   "pos": 96,
    "speler": "Lien Lammertyn",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5108,7 +5121,7 @@
    "punten": "85 – 126"
   },
   {
-   "pos": 96,
+   "pos": 97,
    "speler": "Nagasharan Podala Vengatesh",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5117,7 +5130,7 @@
    "punten": "84 – 126"
   },
   {
-   "pos": 97,
+   "pos": 98,
    "speler": "Chloe Tsai",
    "club": "BC Drop Shot",
    "w": 0,
@@ -5126,7 +5139,7 @@
    "punten": "146 – 201"
   },
   {
-   "pos": 98,
+   "pos": 99,
    "speler": "Maureen Zewald",
    "club": "2dA Smashing",
    "w": 0,
@@ -5135,7 +5148,7 @@
    "punten": "114 – 210"
   },
   {
-   "pos": 99,
+   "pos": 100,
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5144,7 +5157,7 @@
    "punten": "223 – 379"
   },
   {
-   "pos": 100,
+   "pos": 101,
    "speler": "Mees Janssen",
    "club": "Velo Badminton",
    "w": 0,
@@ -5192,6 +5205,15 @@
   },
   {
    "pos": 5,
+   "speler": "Chloë Mayer",
+   "club": "BC Duinwijck",
+   "w": 10,
+   "gp": 10,
+   "games": "20 – 1",
+   "punten": "437 – 262"
+  },
+  {
+   "pos": 6,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 10,
@@ -5200,7 +5222,7 @@
    "punten": "476 – 333"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 10,
@@ -5209,22 +5231,13 @@
    "punten": "712 – 637"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "speler": "Alida Chen",
    "club": "FIT Almere",
    "w": 10,
    "gp": 14,
    "games": "21 – 14",
    "punten": "664 – 627"
-  },
-  {
-   "pos": 8,
-   "speler": "Chloë Mayer",
-   "club": "BC Duinwijck",
-   "w": 9,
-   "gp": 9,
-   "games": "18 – 1",
-   "punten": "395 – 239"
   },
   {
    "pos": 9,
@@ -5250,10 +5263,10 @@
   "Meerte Loos": 3974,
   "Ties van der Lecq": 3966,
   "Flora Wang": 5754,
+  "Chloë Mayer": 3978,
   "Alyssa Tirtosentono": 3977,
   "Kirsten de Wit": 4888,
   "Alida Chen": 4878,
-  "Chloë Mayer": 3978,
   "Dyon van Wijlick": 4886,
   "Diede Odijk": 4879,
   "Jaymie Laurens": 5755,
@@ -5332,6 +5345,7 @@
   "Dennis Eversdijk": 5070,
   "Manon Middendorp": 5350,
   "Beau Ritzen": 5351,
+  "Chloë Li": 5067,
   "Senna van den Beukel": 5072,
   "Djayden Annema": 4857,
   "Liselotte van Balen": 5761,
@@ -5460,19 +5474,19 @@
     },
     {
      "pos": 4,
+     "speler": "Chloë Mayer",
+     "e": "9 – 0",
+     "d": "1 – 0",
+     "m": "–",
+     "tot": "10/10"
+    },
+    {
+     "pos": 5,
      "speler": "Alyssa Tirtosentono",
      "e": "–",
      "d": "6 – 0",
      "m": "4 – 1",
      "tot": "10/11"
-    },
-    {
-     "pos": 5,
-     "speler": "Chloë Mayer",
-     "e": "8 – 0",
-     "d": "1 – 0",
-     "m": "–",
-     "tot": "9/9"
     },
     {
      "pos": 6,
@@ -6138,6 +6152,14 @@
     },
     {
      "pos": 8,
+     "speler": "Chloë Li",
+     "e": "0 – 1",
+     "d": "–",
+     "m": "–",
+     "tot": "0/1"
+    },
+    {
+     "pos": 9,
      "speler": "Senna van den Beukel",
      "e": "–",
      "d": "0 – 1",
@@ -6145,7 +6167,7 @@
      "tot": "0/1"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "speler": "Dennis Eversdijk",
      "e": "0 – 1",
      "d": "–",
@@ -6153,7 +6175,7 @@
      "tot": "0/1"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Mees Janssen",
      "e": "0 – 3",
      "d": "0 – 5",
@@ -6766,6 +6788,28 @@
    "speler": [
     {
      "names": [
+      "Chloë Mayer"
+     ],
+     "club": "BC Duinwijck",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-23",
+     "saldo": 19,
+     "res": [
+      {
+       "code": "VE2",
+       "tegen": [
+        "Chloë Li"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-15 21-8"
+      }
+     ]
+    },
+    {
+     "names": [
       "Alyssa Tirtosentono"
      ],
      "club": "BC Duinwijck",
@@ -6809,29 +6853,6 @@
        "score": "21-13 21-15"
       }
      ]
-    },
-    {
-     "names": [
-      "Ties van der Lecq"
-     ],
-     "club": "BC Duinwijck",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-29",
-     "saldo": 13,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Mees Janssen",
-        "Rens Lagrouw"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-12 21-17"
-      }
-     ]
     }
    ],
    "cats": [
@@ -6843,7 +6864,52 @@
     {
      "code": "DE",
      "label": "Damesenkel",
-     "top": []
+     "top": [
+      {
+       "names": [
+        "Chloë Mayer"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-23",
+       "saldo": 19,
+       "res": [
+        {
+         "code": "VE2",
+         "tegen": [
+          "Chloë Li"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-15 21-8"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Chloë Li"
+       ],
+       "club": "Velo Badminton",
+       "w": 0,
+       "p": 1,
+       "games": "0-2",
+       "punten": "23-42",
+       "saldo": -19,
+       "res": [
+        {
+         "code": "VE2",
+         "tegen": [
+          "Chloë Mayer"
+         ],
+         "tclub": "BC Duinwijck",
+         "w": 0,
+         "score": "15-21 8-21"
+        }
+       ]
+      }
+     ]
     },
     {
      "code": "HD",
@@ -10806,6 +10872,13 @@
       "pid": 5074038
      },
      {
+      "r": 53,
+      "n": "Chloë Li",
+      "pt": 4452,
+      "w": 12,
+      "pid": 1706936
+     },
+     {
       "r": 60,
       "n": "Yuanyuan Jiang",
       "pt": 4256,
@@ -11364,6 +11437,13 @@
       "pid": 6004011
      },
      {
+      "r": 47,
+      "n": "Chloë Li",
+      "pt": 5952,
+      "w": 9,
+      "pid": 1706936
+     },
+     {
       "r": 50,
       "n": "Renske Kwakkenbos",
       "pt": 5720,
@@ -11713,6 +11793,13 @@
       "pid": 134778
      },
      {
+      "r": 53,
+      "n": "Chloë Li",
+      "pt": 6712,
+      "w": 14,
+      "pid": 1706936
+     },
+     {
       "r": 54,
       "n": "Ilse Stoffelen",
       "pt": 6697,
@@ -12054,6 +12141,7 @@
    "Brian Wassink",
    "Casper Spaans",
    "Chloe Tsai",
+   "Chloë Li",
    "Chloë Mayer",
    "Clara Lassaux",
    "Daphne van den Berg",
@@ -12143,5 +12231,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 19:50"
+ "updated": "28-11-2026 20:10"
 }
