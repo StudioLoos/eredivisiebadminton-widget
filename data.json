@@ -201,7 +201,7 @@
   {
    "home": "BC Duinwijck",
    "away": "Velo Badminton",
-   "hs": 5,
+   "hs": 6,
    "as": 0,
    "rows": [
     {
@@ -248,7 +248,9 @@
      ],
      "away": [
       "Veda Diemel"
-     ]
+     ],
+     "score": "21-8 21-9",
+     "winner": "home"
     },
     {
      "code": "ME2",
@@ -915,7 +917,7 @@
     {
      "home": "BC Duinwijck",
      "away": "Velo Badminton",
-     "hs": 5,
+     "hs": 6,
      "as": 0,
      "rows": [
       {
@@ -962,7 +964,9 @@
        ],
        "away": [
         "Veda Diemel"
-       ]
+       ],
+       "score": "21-8 21-9",
+       "winner": "home"
       },
       {
        "code": "ME2",
@@ -4593,9 +4597,9 @@
    "speler": "Veda Diemel",
    "club": "Velo Badminton",
    "w": 6,
-   "gp": 17,
-   "games": "14 – 26",
-   "punten": "709 – 771"
+   "gp": 18,
+   "games": "14 – 28",
+   "punten": "726 – 813"
   },
   {
    "pos": 34,
@@ -4734,6 +4738,15 @@
   },
   {
    "pos": 49,
+   "speler": "Jonah Quintens",
+   "club": "2dA Smashing",
+   "w": 3,
+   "gp": 6,
+   "games": "7 – 6",
+   "punten": "232 – 235"
+  },
+  {
+   "pos": 50,
    "speler": "Shreya Hochscheid",
    "club": "Decorette Amersfoort",
    "w": 3,
@@ -4742,7 +4755,7 @@
    "punten": "289 – 299"
   },
   {
-   "pos": 50,
+   "pos": 51,
    "speler": "Lieke Maes",
    "club": "2dA Smashing",
    "w": 3,
@@ -4751,7 +4764,16 @@
    "punten": "263 – 292"
   },
   {
-   "pos": 51,
+   "pos": 52,
+   "speler": "Novi Wieland",
+   "club": "BC Duinwijck",
+   "w": 3,
+   "gp": 7,
+   "games": "8 – 8",
+   "punten": "273 – 271"
+  },
+  {
+   "pos": 53,
    "speler": "Nick Fransman",
    "club": "BC Drop Shot",
    "w": 3,
@@ -4760,7 +4782,7 @@
    "punten": "339 – 390"
   },
   {
-   "pos": 52,
+   "pos": 54,
    "speler": "Brandon Bessem",
    "club": "BC Drop Shot",
    "w": 3,
@@ -4769,16 +4791,16 @@
    "punten": "405 – 483"
   },
   {
-   "pos": 53,
+   "pos": 55,
    "speler": "Thomas Sibbald",
    "club": "Dunlop DKC",
    "w": 3,
-   "gp": 13,
-   "games": "11 – 20",
-   "punten": "524 – 594"
+   "gp": 14,
+   "games": "11 – 22",
+   "punten": "555 – 636"
   },
   {
-   "pos": 54,
+   "pos": 56,
    "speler": "Florentine Schoffski",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -4787,7 +4809,7 @@
    "punten": "145 – 115"
   },
   {
-   "pos": 55,
+   "pos": 57,
    "speler": "Marcello Kausemann",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -4796,7 +4818,7 @@
    "punten": "135 – 113"
   },
   {
-   "pos": 56,
+   "pos": 58,
    "speler": "Imka Putrama Arlin",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -4805,16 +4827,7 @@
    "punten": "196 – 207"
   },
   {
-   "pos": 57,
-   "speler": "Jonah Quintens",
-   "club": "2dA Smashing",
-   "w": 2,
-   "gp": 5,
-   "games": "5 – 6",
-   "punten": "190 – 204"
-  },
-  {
-   "pos": 58,
+   "pos": 59,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
@@ -4823,7 +4836,7 @@
    "punten": "162 – 197"
   },
   {
-   "pos": 59,
+   "pos": 60,
    "speler": "Stefanie Nijsse",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -4832,7 +4845,7 @@
    "punten": "195 – 212"
   },
   {
-   "pos": 60,
+   "pos": 61,
    "speler": "Thijs van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -4841,22 +4854,13 @@
    "punten": "184 – 217"
   },
   {
-   "pos": 61,
+   "pos": 62,
    "speler": "Vihaan Shah",
    "club": "PK Keukens Roosterse",
    "w": 2,
    "gp": 6,
    "games": "7 – 9",
    "punten": "299 – 292"
-  },
-  {
-   "pos": 62,
-   "speler": "Novi Wieland",
-   "club": "BC Duinwijck",
-   "w": 2,
-   "gp": 6,
-   "games": "6 – 8",
-   "punten": "231 – 254"
   },
   {
    "pos": 63,
@@ -5360,20 +5364,20 @@
   "Flore Vandenhoucke": 5340,
   "Xenia Koelmel": 5348,
   "Mette Kool": 3965,
+  "Jonah Quintens": 5203,
   "Shreya Hochscheid": 4759,
   "Lieke Maes": 5198,
+  "Novi Wieland": 3976,
   "Nick Fransman": 5152,
   "Brandon Bessem": 5155,
   "Thomas Sibbald": 5759,
   "Florentine Schoffski": 5339,
   "Marcello Kausemann": 5337,
   "Imka Putrama Arlin": 4762,
-  "Jonah Quintens": 5203,
   "Luca Wiechmann": 5080,
   "Stefanie Nijsse": 5354,
   "Thijs van den Berg": 5343,
   "Vihaan Shah": 5345,
-  "Novi Wieland": 3976,
   "Dion Hoegen": 4747,
   "Casper Spaans": 5205,
   "Leonie Rovers": 5200,
@@ -5585,10 +5589,10 @@
     {
      "pos": 11,
      "speler": "Novi Wieland",
-     "e": "2 – 3",
+     "e": "3 – 3",
      "d": "–",
      "m": "0 – 1",
-     "tot": "2/6"
+     "tot": "3/7"
     }
    ]
   },
@@ -6167,10 +6171,10 @@
     {
      "pos": 2,
      "speler": "Veda Diemel",
-     "e": "5 – 3",
+     "e": "5 – 4",
      "d": "1 – 8",
      "m": "–",
-     "tot": "6/17"
+     "tot": "6/18"
     },
     {
      "pos": 3,
@@ -6882,6 +6886,28 @@
     },
     {
      "names": [
+      "Novi Wieland"
+     ],
+     "club": "BC Duinwijck",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-17",
+     "saldo": 25,
+     "res": [
+      {
+       "code": "VE1",
+       "tegen": [
+        "Veda Diemel"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-8 21-9"
+      }
+     ]
+    },
+    {
+     "names": [
       "Inger Pothuizen"
      ],
      "club": "2dA Smashing",
@@ -6899,28 +6925,6 @@
        "tclub": "Dunlop DKC",
        "w": 1,
        "score": "21-11 21-11"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Chloë Mayer"
-     ],
-     "club": "BC Duinwijck",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-23",
-     "saldo": 19,
-     "res": [
-      {
-       "code": "VE2",
-       "tegen": [
-        "Chloë Li"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-15 21-8"
       }
      ]
     }
@@ -7004,6 +7008,28 @@
      "top": [
       {
        "names": [
+        "Novi Wieland"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-17",
+       "saldo": 25,
+       "res": [
+        {
+         "code": "VE1",
+         "tegen": [
+          "Veda Diemel"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-8 21-9"
+        }
+       ]
+      },
+      {
+       "names": [
         "Inger Pothuizen"
        ],
        "club": "2dA Smashing",
@@ -7043,28 +7069,6 @@
          "tclub": "Velo Badminton",
          "w": 1,
          "score": "21-15 21-8"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Esmeralda van Drunen"
-       ],
-       "club": "Decorette Amersfoort",
-       "w": 1,
-       "p": 1,
-       "games": "2-0",
-       "punten": "42-36",
-       "saldo": 6,
-       "res": [
-        {
-         "code": "VE2",
-         "tegen": [
-          "Xenia Koelmel"
-         ],
-         "tclub": "PK Keukens Roosterse",
-         "w": 1,
-         "score": "21-18 21-18"
         }
        ]
       }
@@ -12410,10 +12414,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Thomas Sibbald",
-   "Jonah Quintens"
-  ]
+  "afwijkingen": []
  },
- "updated": "28-11-2026 21:00"
+ "updated": "28-11-2026 21:05"
 }
