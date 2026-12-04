@@ -10796,9 +10796,9 @@
   }
  ],
  "ranking": {
-  "id": 54636,
-  "week": "44-2026",
-  "gewijzigd": "vrijdag 6 november 2026 11:59",
+  "id": 55034,
+  "week": "48-2026",
+  "gewijzigd": "donderdag 3 december 2026 14:35",
   "cats": [
    {
     "code": "HE",
@@ -10815,7 +10815,7 @@
       "r": 2,
       "n": "Dennis Koppen",
       "pt": 14978,
-      "w": 27,
+      "w": 26,
       "pid": 135573
      },
      {
@@ -10828,212 +10828,219 @@
      {
       "r": 4,
       "n": "Lars Kros",
-      "pt": 13541,
-      "w": 27,
+      "pt": 12669,
+      "w": 25,
       "pid": 159446
      },
      {
       "r": 5,
       "n": "Berend van Brenk",
-      "pt": 12866,
-      "w": 36,
+      "pt": 12609,
+      "w": 34,
       "pid": 2252580
      },
      {
       "r": 6,
-      "n": "Jasper Koppen",
-      "pt": 12234,
-      "w": 18,
-      "pid": 131853
-     },
-     {
-      "r": 7,
       "n": "Dion Hoegen",
       "pt": 11938,
-      "w": 28,
+      "w": 27,
       "pid": 3445729
+     },
+     {
+      "r": 8,
+      "n": "Jasper Koppen",
+      "pt": 10882,
+      "w": 14,
+      "pid": 131853
      },
      {
       "r": 9,
       "n": "Vihaan Shah",
-      "pt": 10569,
-      "w": 25,
+      "pt": 10386,
+      "w": 26,
       "pid": 5073902
      },
      {
       "r": 12,
       "n": "Aram Mahmoud",
       "pt": 9190,
-      "w": 20,
+      "w": 19,
       "pid": 2013987
      },
      {
       "r": 13,
+      "n": "Thomas Sibbald",
+      "pt": 8644,
+      "w": 17,
+      "pid": 140640
+     },
+     {
+      "r": 14,
       "n": "Thijs van den Berg",
-      "pt": 8867,
+      "pt": 8545,
       "w": 22,
       "pid": 159486
      },
      {
-      "r": 14,
-      "n": "Thomas Sibbald",
-      "pt": 8844,
-      "w": 18,
-      "pid": 140640
-     },
-     {
       "r": 15,
       "n": "Jop de Keijzer",
-      "pt": 8459,
-      "w": 32,
+      "pt": 8479,
+      "w": 29,
       "pid": 6003674
      },
      {
       "r": 17,
       "n": "Djayden Annema",
       "pt": 7580,
-      "w": 23,
+      "w": 20,
       "pid": 1303387
-     },
-     {
-      "r": 18,
-      "n": "Quinn Jens",
-      "pt": 7426,
-      "w": 24,
-      "pid": 2252946
      },
      {
       "r": 19,
       "n": "Nagasharan Podala Vengatesh",
-      "pt": 7124,
+      "pt": 7185,
       "w": 23,
       "pid": 5540695
      },
      {
-      "r": 20,
-      "n": "Mark Caljouw",
-      "pt": 7120,
-      "w": 13,
-      "pid": 119334
+      "r": 21,
+      "n": "Quinn Jens",
+      "pt": 7004,
+      "w": 21,
+      "pid": 2252946
      },
      {
-      "r": 23,
+      "r": 24,
+      "n": "Timo Stoffelen",
+      "pt": 6638,
+      "w": 12,
+      "pid": 209002
+     },
+     {
+      "r": 25,
+      "n": "Sean Fanseda",
+      "pt": 6516,
+      "w": 14,
+      "pid": 4634881
+     },
+     {
+      "r": 26,
       "n": "Angus Meldrum",
-      "pt": 6730,
-      "w": 15,
+      "pt": 6490,
+      "w": 16,
       "pid": 7875786
      },
      {
       "r": 29,
+      "n": "Mark Caljouw",
+      "pt": 6320,
+      "w": 12,
+      "pid": 119334
+     },
+     {
+      "r": 42,
       "n": "Nick Fransman",
-      "pt": 6240,
-      "w": 13,
+      "pt": 5760,
+      "w": 12,
       "pid": 119896
      },
      {
-      "r": 40,
-      "n": "Timo Stoffelen",
-      "pt": 5798,
-      "w": 10,
-      "pid": 209002
-     },
-     {
       "r": 43,
-      "n": "Dion Rovers",
-      "pt": 5648,
-      "w": 16,
-      "pid": 158565
-     },
-     {
-      "r": 46,
       "n": "Lennart Bijkerk",
-      "pt": 5567,
-      "w": 20,
+      "pt": 5721,
+      "w": 21,
       "pid": 119590
      },
      {
       "r": 47,
       "n": "Dennis Eversdijk",
-      "pt": 5545,
-      "w": 23,
+      "pt": 5568,
+      "w": 24,
       "pid": 192967
      },
      {
-      "r": 64,
+      "r": 58,
+      "n": "Dion Rovers",
+      "pt": 5176,
+      "w": 13,
+      "pid": 158565
+     },
+     {
+      "r": 60,
       "n": "Sander Prenen",
-      "pt": 4816,
-      "w": 16,
+      "pt": 5088,
+      "w": 15,
       "pid": 1705811
      },
      {
-      "r": 72,
-      "n": "Mees Janssen",
-      "pt": 4528,
-      "w": 12,
-      "pid": 2719476
-     },
-     {
-      "r": 77,
-      "n": "Dyon van Wijlick",
-      "pt": 4424,
-      "w": 7,
-      "pid": 209458
-     },
-     {
-      "r": 91,
+      "r": 69,
       "n": "Jonah Quintens",
-      "pt": 4000,
-      "w": 9,
+      "pt": 4800,
+      "w": 10,
       "pid": 8990549
      },
      {
-      "r": 98,
-      "n": "Sean Fanseda",
-      "pt": 3840,
-      "w": 9,
-      "pid": 4634881
-     },
-     {
-      "r": 114,
+      "r": 89,
       "n": "Ade Resky Dwicahyo",
-      "pt": 3680,
+      "pt": 4080,
       "w": 6,
       "pid": 8109512
      },
      {
-      "r": 124,
+      "r": 98,
+      "n": "Joran Kweekel",
+      "pt": 3840,
+      "w": 5,
+      "pid": 130863
+     },
+     {
+      "r": 108,
+      "n": "Mees Janssen",
+      "pt": 3708,
+      "w": 10,
+      "pid": 2719476
+     },
+     {
+      "r": 125,
       "n": "Alexander Roovers",
       "pt": 3440,
       "w": 6,
       "pid": 8990992
      },
      {
-      "r": 131,
-      "n": "Joep Strooper",
-      "pt": 3356,
+      "r": 150,
+      "n": "Dyon van Wijlick",
+      "pt": 3024,
       "w": 4,
+      "pid": 209458
+     },
+     {
+      "r": 179,
+      "n": "Joep Strooper",
+      "pt": 2716,
+      "w": 3,
       "pid": 2719542
      },
      {
-      "r": 153,
-      "n": "Joran Kweekel",
-      "pt": 3040,
-      "w": 4,
-      "pid": 130863
-     },
-     {
-      "r": 398,
+      "r": 288,
       "n": "Casper Spaans",
-      "pt": 1716,
-      "w": 3,
+      "pt": 2076,
+      "w": 4,
       "pid": 3234628
      },
      {
-      "r": 465,
+      "r": 547,
       "n": "Ruben Hoksbergen",
-      "pt": 1531,
-      "w": 3,
+      "pt": 1374,
+      "w": 2,
       "pid": 135274
+     },
+     {
+      "r": 685,
+      "n": "Imka Putrama Arlin",
+      "pt": 1200,
+      "w": 2,
+      "pid": 9918242
      }
     ]
    },
@@ -11044,275 +11051,268 @@
      {
       "r": 1,
       "n": "Flora Wang",
-      "pt": 14092,
-      "w": 31,
+      "pt": 15292,
+      "w": 32,
       "pid": 2719588
      },
      {
       "r": 2,
       "n": "Novi Wieland",
-      "pt": 12816,
-      "w": 30,
+      "pt": 13066,
+      "w": 32,
       "pid": 2254627
      },
      {
       "r": 3,
       "n": "Anouk van Wijk",
-      "pt": 12162,
-      "w": 22,
+      "pt": 11650,
+      "w": 21,
       "pid": 1705828
      },
      {
-      "r": 5,
+      "r": 4,
       "n": "Diede Odijk",
-      "pt": 10969,
-      "w": 29,
+      "pt": 11129,
+      "w": 27,
       "pid": 1303135
      },
      {
-      "r": 6,
+      "r": 5,
       "n": "Ilse Stoffelen",
       "pt": 10594,
-      "w": 24,
+      "w": 23,
       "pid": 1303106
      },
      {
       "r": 7,
       "n": "Alida Chen",
-      "pt": 10188,
-      "w": 24,
+      "pt": 10018,
+      "w": 21,
       "pid": 119830
      },
      {
       "r": 8,
+      "n": "Daphne van den Berg",
+      "pt": 9524,
+      "w": 26,
+      "pid": 1302243
+     },
+     {
+      "r": 9,
       "n": "Veda Diemel",
-      "pt": 10118,
+      "pt": 9507,
       "w": 24,
       "pid": 135891
      },
      {
-      "r": 9,
-      "n": "Daphne van den Berg",
-      "pt": 9491,
-      "w": 27,
-      "pid": 1302243
-     },
-     {
-      "r": 11,
+      "r": 10,
       "n": "Inger Pothuizen",
-      "pt": 9078,
-      "w": 21,
+      "pt": 9118,
+      "w": 23,
       "pid": 2253055
      },
      {
-      "r": 12,
-      "n": "Manon Middendorp",
-      "pt": 8901,
-      "w": 25,
-      "pid": 2719631
-     },
-     {
-      "r": 13,
-      "n": "Esmeralda van Drunen",
-      "pt": 8803,
-      "w": 22,
-      "pid": 2253123
-     },
-     {
-      "r": 15,
-      "n": "Maureen Zewald",
-      "pt": 8410,
-      "w": 14,
-      "pid": 137339
-     },
-     {
-      "r": 16,
-      "n": "Chloë Mayer",
-      "pt": 8060,
-      "w": 23,
-      "pid": 209018
-     },
-     {
-      "r": 18,
-      "n": "Stefanie Nijsse",
-      "pt": 7406,
-      "w": 12,
-      "pid": 2254243
-     },
-     {
-      "r": 20,
+      "r": 11,
       "n": "Amy Tan",
-      "pt": 7290,
-      "w": 11,
+      "pt": 8882,
+      "w": 12,
       "pid": 1157416
      },
      {
-      "r": 21,
+      "r": 13,
+      "n": "Manon Middendorp",
+      "pt": 8400,
+      "w": 22,
+      "pid": 2719631
+     },
+     {
+      "r": 14,
+      "n": "Chloë Mayer",
+      "pt": 8340,
+      "w": 28,
+      "pid": 209018
+     },
+     {
+      "r": 16,
+      "n": "Esmeralda van Drunen",
+      "pt": 8188,
+      "w": 21,
+      "pid": 2253123
+     },
+     {
+      "r": 18,
       "n": "Leonie Rovers",
-      "pt": 7261,
-      "w": 16,
+      "pt": 7912,
+      "w": 14,
       "pid": 1302244
      },
      {
-      "r": 22,
+      "r": 19,
+      "n": "Maureen Zewald",
+      "pt": 7610,
+      "w": 12,
+      "pid": 137339
+     },
+     {
+      "r": 20,
       "n": "Mette Kool",
-      "pt": 7128,
+      "pt": 7410,
       "w": 20,
       "pid": 6004011
      },
      {
-      "r": 23,
-      "n": "Jaymie Laurens",
-      "pt": 7010,
-      "w": 14,
-      "pid": 1302564
-     },
-     {
-      "r": 25,
+      "r": 28,
       "n": "Mandy Duijndam",
-      "pt": 6649,
+      "pt": 5954,
       "w": 19,
       "pid": 5540696
      },
      {
+      "r": 29,
+      "n": "Stefanie Nijsse",
+      "pt": 5904,
+      "w": 11,
+      "pid": 2254243
+     },
+     {
       "r": 30,
-      "n": "Beau Ritzen",
-      "pt": 6053,
-      "w": 19,
-      "pid": 1302338
+      "n": "Jaymie Laurens",
+      "pt": 5890,
+      "w": 10,
+      "pid": 1302564
+     },
+     {
+      "r": 31,
+      "n": "Xandra Stelling",
+      "pt": 5662,
+      "w": 9,
+      "pid": 1264722
      },
      {
       "r": 36,
+      "n": "Beau Ritzen",
+      "pt": 5440,
+      "w": 15,
+      "pid": 1302338
+     },
+     {
+      "r": 45,
       "n": "Xenia Koelmel",
-      "pt": 5280,
-      "w": 9,
+      "pt": 4840,
+      "w": 8,
       "pid": 5049208
      },
      {
-      "r": 43,
-      "n": "Chloe Tsai",
-      "pt": 4918,
-      "w": 11,
-      "pid": 5074038
-     },
-     {
-      "r": 53,
+      "r": 51,
       "n": "Chloë Li",
-      "pt": 4452,
+      "pt": 4560,
       "w": 12,
       "pid": 1706936
      },
      {
-      "r": 60,
+      "r": 58,
+      "n": "Chloe Tsai",
+      "pt": 4436,
+      "w": 11,
+      "pid": 5074038
+     },
+     {
+      "r": 61,
       "n": "Yuanyuan Jiang",
       "pt": 4256,
-      "w": 14,
+      "w": 13,
       "pid": 8109597
      },
      {
-      "r": 67,
-      "n": "Tess Schwartz",
-      "pt": 4034,
-      "w": 26,
-      "pid": 3258733
-     },
-     {
-      "r": 79,
-      "n": "Flore Vandenhoucke",
-      "pt": 3680,
-      "w": 6,
-      "pid": 7896208
-     },
-     {
-      "r": 92,
+      "r": 66,
       "n": "Nienke van der Werf",
-      "pt": 3477,
-      "w": 23,
+      "pt": 4163,
+      "w": 22,
       "pid": 6159687
      },
      {
-      "r": 96,
-      "n": "Liselotte van Balen",
-      "pt": 3444,
-      "w": 14,
-      "pid": 129031
+      "r": 74,
+      "n": "Tess Schwartz",
+      "pt": 3916,
+      "w": 23,
+      "pid": 3258733
      },
      {
-      "r": 98,
-      "n": "Florentine Schoffski",
-      "pt": 3440,
-      "w": 5,
-      "pid": 8990809
-     },
-     {
-      "r": 103,
-      "n": "Nikki Pobezin",
-      "pt": 3385,
+      "r": 83,
+      "n": "Tammi van Wonterghem",
+      "pt": 3640,
       "w": 6,
-      "pid": 209097
+      "pid": 9918624
      },
      {
-      "r": 110,
+      "r": 95,
       "n": "Aditi Prabhudesai",
-      "pt": 3238,
+      "pt": 3457,
       "w": 23,
       "pid": 8102417
      },
      {
-      "r": 133,
-      "n": "Xandra Stelling",
-      "pt": 2920,
-      "w": 4,
-      "pid": 1264722
+      "r": 97,
+      "n": "Liselotte van Balen",
+      "pt": 3440,
+      "w": 14,
+      "pid": 129031
      },
      {
-      "r": 173,
+      "r": 111,
+      "n": "Clara Lassaux",
+      "pt": 3200,
+      "w": 4,
+      "pid": 9918489
+     },
+     {
+      "r": 122,
+      "n": "Florentine Schoffski",
+      "pt": 3040,
+      "w": 4,
+      "pid": 8990809
+     },
+     {
+      "r": 131,
+      "n": "Flore Vandenhoucke",
+      "pt": 2960,
+      "w": 5,
+      "pid": 7896208
+     },
+     {
+      "r": 177,
       "n": "Lieke van Parys",
       "pt": 2520,
       "w": 6,
       "pid": 9918488
      },
      {
-      "r": 174,
-      "n": "Tammi van Wonterghem",
-      "pt": 2520,
-      "w": 4,
-      "pid": 9918624
-     },
-     {
-      "r": 194,
-      "n": "Clara Lassaux",
+      "r": 190,
+      "n": "Hristomira Popovska",
       "pt": 2400,
       "w": 3,
-      "pid": 9918489
+      "pid": 9918490
      },
      {
-      "r": 285,
+      "r": 279,
       "n": "Myke Halkema",
       "pt": 1904,
       "w": 4,
       "pid": 119310
      },
      {
-      "r": 369,
-      "n": "Hristomira Popovska",
-      "pt": 1600,
-      "w": 2,
-      "pid": 9918490
-     },
-     {
-      "r": 675,
-      "n": "Lien Lammertyn",
-      "pt": 1080,
-      "w": 3,
-      "pid": 8990980
-     },
-     {
-      "r": 775,
+      "r": 341,
       "n": "Lieke Maes",
-      "pt": 960,
-      "w": 3,
+      "pt": 1680,
+      "w": 4,
       "pid": 118828
+     },
+     {
+      "r": 353,
+      "n": "Nikki Pobezin",
+      "pt": 1652,
+      "w": 3,
+      "pid": 209097
      }
     ]
    },
@@ -11323,35 +11323,35 @@
      {
       "r": 1,
       "n": "Joep Strooper",
-      "pt": 16366,
-      "w": 29,
+      "pt": 16016,
+      "w": 30,
       "pid": 2719542
      },
      {
       "r": 2,
-      "n": "Timo Stoffelen",
-      "pt": 15870,
-      "w": 27,
-      "pid": 209002
-     },
-     {
-      "r": 3,
       "n": "Dyon van Wijlick",
       "pt": 15814,
       "w": 27,
       "pid": 209458
      },
      {
+      "r": 3,
+      "n": "Timo Stoffelen",
+      "pt": 15270,
+      "w": 26,
+      "pid": 209002
+     },
+     {
       "r": 5,
       "n": "Brian Wassink",
-      "pt": 13680,
-      "w": 27,
+      "pt": 13560,
+      "w": 23,
       "pid": 158569
      },
      {
       "r": 6,
       "n": "Lars Kros",
-      "pt": 13232,
+      "pt": 12158,
       "w": 17,
       "pid": 159446
      },
@@ -11359,228 +11359,242 @@
       "r": 7,
       "n": "Gijs Duijs",
       "pt": 12064,
-      "w": 25,
+      "w": 22,
       "pid": 158596
      },
      {
       "r": 8,
       "n": "Dennis Koppen",
-      "pt": 12037,
-      "w": 11,
+      "pt": 10837,
+      "w": 9,
       "pid": 135573
      },
      {
       "r": 9,
-      "n": "Thijs van den Berg",
-      "pt": 11026,
-      "w": 23,
-      "pid": 159486
-     },
-     {
-      "r": 10,
       "n": "Berend van Brenk",
-      "pt": 10859,
+      "pt": 10687,
       "w": 22,
       "pid": 2252580
      },
      {
-      "r": 11,
-      "n": "Lennart Bijkerk",
-      "pt": 10740,
-      "w": 17,
-      "pid": 119590
-     },
-     {
-      "r": 12,
-      "n": "Noah Jongen",
-      "pt": 10466,
-      "w": 21,
-      "pid": 1157419
-     },
-     {
-      "r": 13,
+      "r": 10,
       "n": "Ties van der Lecq",
       "pt": 10420,
       "w": 19,
       "pid": 136570
      },
      {
+      "r": 11,
+      "n": "Lennart Bijkerk",
+      "pt": 10129,
+      "w": 21,
+      "pid": 119590
+     },
+     {
+      "r": 12,
+      "n": "Noah Jongen",
+      "pt": 10066,
+      "w": 20,
+      "pid": 1157419
+     },
+     {
+      "r": 13,
+      "n": "Thijs van den Berg",
+      "pt": 9853,
+      "w": 22,
+      "pid": 159486
+     },
+     {
       "r": 15,
       "n": "Andy Buijk",
-      "pt": 9820,
-      "w": 17,
+      "pt": 9700,
+      "w": 15,
       "pid": 192490
      },
      {
-      "r": 20,
+      "r": 18,
       "n": "Ruben Wijnands",
       "pt": 9149,
-      "w": 14,
+      "w": 13,
       "pid": 131989
      },
      {
-      "r": 23,
-      "n": "Jasper Koppen",
-      "pt": 8903,
-      "w": 7,
-      "pid": 131853
-     },
-     {
       "r": 28,
-      "n": "Rik Hermans",
-      "pt": 8216,
-      "w": 20,
-      "pid": 119086
-     },
-     {
-      "r": 30,
       "n": "Ruben Jille",
       "pt": 8000,
-      "w": 15,
+      "w": 13,
       "pid": 119632
      },
      {
-      "r": 34,
-      "n": "Brandon Bessem",
-      "pt": 7353,
+      "r": 32,
+      "n": "Rik Hermans",
+      "pt": 7366,
       "w": 16,
-      "pid": 127083
+      "pid": 119086
      },
      {
-      "r": 35,
+      "r": 33,
       "n": "Djayden Annema",
       "pt": 7325,
       "w": 12,
       "pid": 1303387
      },
      {
-      "r": 38,
-      "n": "Freek Golinski",
-      "pt": 6800,
-      "w": 12,
-      "pid": 278480
+      "r": 35,
+      "n": "Jasper Koppen",
+      "pt": 7231,
+      "w": 6,
+      "pid": 131853
      },
      {
-      "r": 46,
-      "n": "Rens Lagrouw",
-      "pt": 6374,
-      "w": 17,
-      "pid": 1302528
+      "r": 37,
+      "n": "Dion Hoegen",
+      "pt": 6933,
+      "w": 9,
+      "pid": 3445729
+     },
+     {
+      "r": 44,
+      "n": "Dennis Eversdijk",
+      "pt": 6506,
+      "w": 9,
+      "pid": 192967
      },
      {
       "r": 47,
+      "n": "Freek Golinski",
+      "pt": 6400,
+      "w": 9,
+      "pid": 278480
+     },
+     {
+      "r": 49,
       "n": "Noah Haase",
       "pt": 6370,
       "w": 5,
       "pid": 1302758
      },
      {
-      "r": 49,
-      "n": "Mees Janssen",
-      "pt": 6204,
-      "w": 14,
-      "pid": 2719476
+      "r": 52,
+      "n": "Rens Lagrouw",
+      "pt": 6312,
+      "w": 17,
+      "pid": 1302528
      },
      {
-      "r": 50,
+      "r": 55,
       "n": "Vihaan Shah",
-      "pt": 6050,
+      "pt": 6087,
       "w": 8,
       "pid": 5073902
      },
      {
-      "r": 57,
-      "n": "Dion Hoegen",
-      "pt": 5675,
-      "w": 9,
-      "pid": 3445729
+      "r": 56,
+      "n": "Brandon Bessem",
+      "pt": 6081,
+      "w": 14,
+      "pid": 127083
      },
      {
-      "r": 58,
-      "n": "Jop de Keijzer",
-      "pt": 5652,
-      "w": 26,
-      "pid": 6003674
+      "r": 59,
+      "n": "Mees Janssen",
+      "pt": 5884,
+      "w": 12,
+      "pid": 2719476
      },
      {
-      "r": 60,
+      "r": 61,
       "n": "Ruben Hoksbergen",
-      "pt": 5641,
-      "w": 21,
+      "pt": 5649,
+      "w": 22,
       "pid": 135274
      },
      {
-      "r": 62,
-      "n": "Dennis Eversdijk",
-      "pt": 5630,
-      "w": 8,
-      "pid": 192967
+      "r": 67,
+      "n": "Jop de Keijzer",
+      "pt": 5372,
+      "w": 24,
+      "pid": 6003674
      },
      {
-      "r": 99,
-      "n": "Nagasharan Podala Vengatesh",
-      "pt": 4374,
-      "w": 15,
-      "pid": 5540695
-     },
-     {
-      "r": 111,
-      "n": "Vincent de Vries",
-      "pt": 4198,
-      "w": 8,
-      "pid": 119593
-     },
-     {
-      "r": 131,
+      "r": 91,
       "n": "Thomas Sibbald",
-      "pt": 3874,
-      "w": 6,
+      "pt": 4674,
+      "w": 8,
       "pid": 140640
      },
      {
-      "r": 137,
-      "n": "Quinn Jens",
-      "pt": 3798,
-      "w": 9,
-      "pid": 2252946
+      "r": 115,
+      "n": "Nagasharan Podala Vengatesh",
+      "pt": 4081,
+      "w": 13,
+      "pid": 5540695
      },
      {
-      "r": 155,
-      "n": "Marcello Kausemann",
-      "pt": 3600,
-      "w": 5,
-      "pid": 8990951
-     },
-     {
-      "r": 156,
-      "n": "Senna van den Beukel",
-      "pt": 3562,
-      "w": 14,
-      "pid": 5916326
-     },
-     {
-      "r": 185,
+      "r": 122,
       "n": "Ade Resky Dwicahyo",
-      "pt": 3200,
-      "w": 4,
+      "pt": 4000,
+      "w": 5,
       "pid": 8109512
      },
      {
-      "r": 256,
+      "r": 134,
+      "n": "Senna van den Beukel",
+      "pt": 3788,
+      "w": 16,
+      "pid": 5916326
+     },
+     {
+      "r": 146,
+      "n": "Robin Tabeling",
+      "pt": 3600,
+      "w": 5,
+      "pid": 119822
+     },
+     {
+      "r": 191,
+      "n": "Joran Kweekel",
+      "pt": 3200,
+      "w": 4,
+      "pid": 130863
+     },
+     {
+      "r": 212,
+      "n": "Quinn Jens",
+      "pt": 2916,
+      "w": 7,
+      "pid": 2252946
+     },
+     {
+      "r": 242,
+      "n": "Sean Fanseda",
+      "pt": 2694,
+      "w": 4,
+      "pid": 4634881
+     },
+     {
+      "r": 247,
+      "n": "Casper Spaans",
+      "pt": 2661,
+      "w": 5,
+      "pid": 3234628
+     },
+     {
+      "r": 249,
       "n": "Angus Meldrum",
       "pt": 2651,
       "w": 4,
       "pid": 7875786
      },
      {
-      "r": 290,
-      "n": "Robin Tabeling",
-      "pt": 2400,
-      "w": 4,
-      "pid": 119822
+      "r": 255,
+      "n": "Vincent de Vries",
+      "pt": 2598,
+      "w": 5,
+      "pid": 119593
      },
      {
-      "r": 290,
+      "r": 289,
       "n": "Nick Fransman",
       "pt": 2400,
       "w": 4,
@@ -11588,38 +11602,31 @@
      },
      {
       "r": 290,
-      "n": "Alexander Roovers",
-      "pt": 2400,
-      "w": 4,
-      "pid": 8990992
-     },
-     {
-      "r": 293,
-      "n": "Joran Kweekel",
+      "n": "Marcello Kausemann",
       "pt": 2400,
       "w": 3,
-      "pid": 130863
+      "pid": 8990951
      },
      {
-      "r": 318,
-      "n": "Sean Fanseda",
-      "pt": 2302,
+      "r": 339,
+      "n": "Wessel van der Aar",
+      "pt": 2160,
       "w": 3,
-      "pid": 4634881
+      "pid": 140148
      },
      {
-      "r": 469,
-      "n": "Casper Spaans",
-      "pt": 1861,
-      "w": 4,
-      "pid": 3234628
-     },
-     {
-      "r": 586,
-      "n": "Jonah Quintens",
+      "r": 558,
+      "n": "Luca Wiechmann",
       "pt": 1600,
       "w": 3,
-      "pid": 8990549
+      "pid": 9918601
+     },
+     {
+      "r": 606,
+      "n": "Sander Prenen",
+      "pt": 1520,
+      "w": 3,
+      "pid": 1705811
      }
     ]
    },
@@ -11630,296 +11637,310 @@
      {
       "r": 1,
       "n": "Kirsten de Wit",
-      "pt": 24150,
+      "pt": 24950,
       "w": 35,
       "pid": 1706440
      },
      {
       "r": 2,
       "n": "Debora Jille",
-      "pt": 22960,
-      "w": 17,
+      "pt": 23940,
+      "w": 20,
       "pid": 131386
      },
      {
       "r": 3,
       "n": "Meerte Loos",
       "pt": 22790,
-      "w": 32,
+      "w": 33,
       "pid": 2719657
      },
      {
       "r": 4,
       "n": "Inger Pothuizen",
-      "pt": 16992,
-      "w": 26,
+      "pt": 17142,
+      "w": 24,
       "pid": 2253055
      },
      {
       "r": 5,
       "n": "Kelly van Buiten",
-      "pt": 15766,
-      "w": 32,
+      "pt": 15460,
+      "w": 28,
       "pid": 1264966
      },
      {
       "r": 6,
       "n": "Lieke Maes",
       "pt": 14064,
-      "w": 19,
+      "w": 17,
       "pid": 118828
      },
      {
       "r": 7,
       "n": "Sterre Bang",
       "pt": 13924,
-      "w": 26,
+      "w": 23,
       "pid": 2253154
      },
      {
       "r": 8,
       "n": "Diede Odijk",
       "pt": 12805,
-      "w": 27,
+      "w": 24,
       "pid": 1303135
      },
      {
       "r": 9,
       "n": "Iris van Leijsen",
       "pt": 12772,
-      "w": 23,
+      "w": 22,
       "pid": 1707060
      },
      {
       "r": 10,
       "n": "Ilse Stoffelen",
-      "pt": 12667,
-      "w": 23,
+      "pt": 12690,
+      "w": 24,
       "pid": 1303106
+     },
+     {
+      "r": 12,
+      "n": "Alida Chen",
+      "pt": 10418,
+      "w": 9,
+      "pid": 119830
      },
      {
       "r": 13,
       "n": "Jaymie Laurens",
-      "pt": 9945,
-      "w": 10,
+      "pt": 10345,
+      "w": 13,
       "pid": 1302564
      },
      {
-      "r": 14,
-      "n": "Alida Chen",
-      "pt": 9618,
-      "w": 8,
-      "pid": 119830
-     },
-     {
-      "r": 17,
+      "r": 16,
       "n": "Alyssa Tirtosentono",
       "pt": 8950,
-      "w": 17,
+      "w": 16,
       "pid": 134778
      },
      {
-      "r": 19,
+      "r": 17,
       "n": "Anouk van Wijk",
-      "pt": 8565,
-      "w": 7,
+      "pt": 8463,
+      "w": 8,
       "pid": 1705828
      },
      {
       "r": 20,
-      "n": "Nikki Pobezin",
-      "pt": 8316,
-      "w": 12,
-      "pid": 209097
-     },
-     {
-      "r": 21,
-      "n": "Stefanie Nijsse",
-      "pt": 8298,
-      "w": 12,
-      "pid": 2254243
-     },
-     {
-      "r": 23,
-      "n": "Imke van der Aar",
-      "pt": 8150,
-      "w": 13,
-      "pid": 138314
-     },
-     {
-      "r": 28,
       "n": "Veda Diemel",
-      "pt": 7731,
-      "w": 23,
+      "pt": 8233,
+      "w": 22,
       "pid": 135891
      },
      {
-      "r": 30,
+      "r": 22,
+      "n": "Nikki Pobezin",
+      "pt": 8156,
+      "w": 13,
+      "pid": 209097
+     },
+     {
+      "r": 24,
+      "n": "Imke van der Aar",
+      "pt": 7750,
+      "w": 11,
+      "pid": 138314
+     },
+     {
+      "r": 27,
+      "n": "Stefanie Nijsse",
+      "pt": 7498,
+      "w": 9,
+      "pid": 2254243
+     },
+     {
+      "r": 31,
       "n": "Daphne van den Berg",
-      "pt": 7557,
+      "pt": 7187,
       "w": 24,
       "pid": 1302243
      },
      {
-      "r": 37,
+      "r": 34,
+      "n": "Mette Kool",
+      "pt": 6702,
+      "w": 12,
+      "pid": 6004011
+     },
+     {
+      "r": 36,
+      "n": "Leonie Rovers",
+      "pt": 6406,
+      "w": 7,
+      "pid": 1302244
+     },
+     {
+      "r": 45,
       "n": "Xandra Stelling",
-      "pt": 6292,
+      "pt": 6002,
       "w": 13,
       "pid": 1264722
      },
      {
-      "r": 41,
-      "n": "Mette Kool",
-      "pt": 6112,
-      "w": 11,
-      "pid": 6004011
-     },
-     {
-      "r": 47,
-      "n": "Chloë Li",
-      "pt": 5952,
-      "w": 9,
-      "pid": 1706936
-     },
-     {
-      "r": 50,
-      "n": "Renske Kwakkenbos",
-      "pt": 5720,
-      "w": 10,
-      "pid": 130904
-     },
-     {
-      "r": 51,
-      "n": "Liselotte van Balen",
-      "pt": 5685,
-      "w": 17,
-      "pid": 129031
-     },
-     {
-      "r": 52,
-      "n": "Myke Halkema",
-      "pt": 5680,
+      "r": 48,
+      "n": "Manon Middendorp",
+      "pt": 5796,
       "w": 16,
-      "pid": 119310
+      "pid": 2719631
      },
      {
       "r": 53,
       "n": "Yuanyuan Jiang",
       "pt": 5617,
-      "w": 19,
+      "w": 17,
       "pid": 8109597
      },
      {
-      "r": 63,
-      "n": "Manon Middendorp",
-      "pt": 5236,
-      "w": 20,
-      "pid": 2719631
+      "r": 58,
+      "n": "Liselotte van Balen",
+      "pt": 5405,
+      "w": 16,
+      "pid": 129031
      },
      {
-      "r": 71,
+      "r": 59,
+      "n": "Renske Kwakkenbos",
+      "pt": 5400,
+      "w": 10,
+      "pid": 130904
+     },
+     {
+      "r": 64,
+      "n": "Myke Halkema",
+      "pt": 5200,
+      "w": 16,
+      "pid": 119310
+     },
+     {
+      "r": 67,
       "n": "Chloe Tsai",
-      "pt": 4912,
-      "w": 17,
+      "pt": 4868,
+      "w": 15,
       "pid": 5074038
      },
      {
-      "r": 80,
-      "n": "Leonie Rovers",
-      "pt": 4734,
-      "w": 6,
-      "pid": 1302244
-     },
-     {
-      "r": 85,
-      "n": "Maureen Zewald",
-      "pt": 4490,
-      "w": 6,
-      "pid": 137339
-     },
-     {
-      "r": 87,
-      "n": "Beau Ritzen",
-      "pt": 4440,
-      "w": 12,
-      "pid": 1302338
-     },
-     {
-      "r": 90,
-      "n": "Tess Schwartz",
-      "pt": 4421,
-      "w": 27,
-      "pid": 3258733
-     },
-     {
-      "r": 93,
+      "r": 71,
       "n": "Nienke van der Werf",
-      "pt": 4346,
-      "w": 31,
+      "pt": 4765,
+      "w": 27,
       "pid": 6159687
      },
      {
-      "r": 102,
+      "r": 86,
+      "n": "Lieke van Parys",
+      "pt": 4400,
+      "w": 7,
+      "pid": 9918488
+     },
+     {
+      "r": 90,
+      "n": "Beau Ritzen",
+      "pt": 4328,
+      "w": 13,
+      "pid": 1302338
+     },
+     {
+      "r": 92,
       "n": "Aditi Prabhudesai",
-      "pt": 4056,
+      "pt": 4196,
       "w": 23,
       "pid": 8102417
      },
      {
-      "r": 105,
-      "n": "Lieke van Parys",
-      "pt": 4000,
-      "w": 6,
-      "pid": 9918488
+      "r": 93,
+      "n": "Tess Schwartz",
+      "pt": 4133,
+      "w": 24,
+      "pid": 3258733
      },
      {
-      "r": 129,
+      "r": 94,
+      "n": "Maureen Zewald",
+      "pt": 4090,
+      "w": 5,
+      "pid": 137339
+     },
+     {
+      "r": 99,
+      "n": "Flore Vandenhoucke",
+      "pt": 4000,
+      "w": 6,
+      "pid": 7896208
+     },
+     {
+      "r": 116,
       "n": "Mandy Duijndam",
       "pt": 3645,
       "w": 6,
       "pid": 5540696
      },
      {
-      "r": 132,
-      "n": "Flore Vandenhoucke",
-      "pt": 3600,
+      "r": 148,
+      "n": "Tammi van Wonterghem",
+      "pt": 3200,
       "w": 6,
-      "pid": 7896208
+      "pid": 9918624
      },
      {
-      "r": 244,
+      "r": 177,
+      "n": "Chloë Li",
+      "pt": 2880,
+      "w": 5,
+      "pid": 1706936
+     },
+     {
+      "r": 249,
       "n": "Xenia Koelmel",
       "pt": 2400,
       "w": 4,
       "pid": 5049208
      },
      {
-      "r": 325,
-      "n": "Lien Lammertyn",
-      "pt": 2000,
+      "r": 249,
+      "n": "Shreya Hochscheid",
+      "pt": 2400,
       "w": 4,
-      "pid": 8990980
+      "pid": 9972888
      },
      {
-      "r": 410,
+      "r": 251,
+      "n": "Iben Bergstein",
+      "pt": 2400,
+      "w": 3,
+      "pid": 3239757
+     },
+     {
+      "r": 413,
       "n": "Esmeralda van Drunen",
       "pt": 1780,
       "w": 4,
       "pid": 2253123
      },
      {
-      "r": 497,
-      "n": "Iben Bergstein",
-      "pt": 1600,
+      "r": 731,
+      "n": "Flora Wang",
+      "pt": 1200,
       "w": 2,
-      "pid": 3239757
+      "pid": 2719588
      },
      {
-      "r": 750,
-      "n": "Tammi van Wonterghem",
+      "r": 731,
+      "n": "Florentine Schoffski",
       "pt": 1200,
-      "w": 3,
-      "pid": 9918624
+      "w": 2,
+      "pid": 8990809
      }
     ]
    },
@@ -11930,28 +11951,28 @@
      {
       "r": 1,
       "n": "Brian Wassink",
-      "pt": 22280,
-      "w": 29,
+      "pt": 20930,
+      "w": 25,
       "pid": 158569
      },
      {
       "r": 2,
       "n": "Debora Jille",
-      "pt": 22280,
-      "w": 24,
+      "pt": 20930,
+      "w": 22,
       "pid": 131386
      },
      {
       "r": 3,
       "n": "Meerte Loos",
       "pt": 19570,
-      "w": 30,
+      "w": 31,
       "pid": 2719657
      },
      {
       "r": 4,
       "n": "Andy Buijk",
-      "pt": 15130,
+      "pt": 16170,
       "w": 19,
       "pid": 192490
      },
@@ -11959,57 +11980,57 @@
       "r": 5,
       "n": "Joep Strooper",
       "pt": 14642,
-      "w": 32,
+      "w": 33,
       "pid": 2719542
      },
      {
       "r": 6,
       "n": "Alida Chen",
       "pt": 13290,
-      "w": 26,
+      "w": 25,
       "pid": 119830
      },
      {
       "r": 7,
       "n": "Lieke Maes",
-      "pt": 13122,
-      "w": 21,
+      "pt": 13042,
+      "w": 18,
       "pid": 118828
      },
      {
-      "r": 9,
-      "n": "Dyon van Wijlick",
-      "pt": 12569,
-      "w": 22,
-      "pid": 209458
+      "r": 8,
+      "n": "Timo Stoffelen",
+      "pt": 12934,
+      "w": 30,
+      "pid": 209002
      },
      {
       "r": 10,
-      "n": "Timo Stoffelen",
-      "pt": 12334,
-      "w": 32,
-      "pid": 209002
+      "n": "Dyon van Wijlick",
+      "pt": 12489,
+      "w": 20,
+      "pid": 209458
      },
      {
       "r": 11,
       "n": "Inger Pothuizen",
-      "pt": 12084,
-      "w": 24,
+      "pt": 11994,
+      "w": 22,
       "pid": 2253055
      },
      {
       "r": 12,
       "n": "Thijs van den Berg",
-      "pt": 11899,
-      "w": 16,
+      "pt": 11936,
+      "w": 17,
       "pid": 159486
      },
      {
       "r": 13,
-      "n": "Brandon Bessem",
-      "pt": 11764,
-      "w": 23,
-      "pid": 127083
+      "n": "Kirsten de Wit",
+      "pt": 11870,
+      "w": 31,
+      "pid": 1706440
      },
      {
       "r": 14,
@@ -12021,471 +12042,485 @@
      {
       "r": 15,
       "n": "Kelly van Buiten",
-      "pt": 11372,
-      "w": 25,
+      "pt": 11532,
+      "w": 24,
       "pid": 1264966
      },
      {
       "r": 16,
-      "n": "Kirsten de Wit",
-      "pt": 11270,
-      "w": 32,
-      "pid": 1706440
-     },
-     {
-      "r": 17,
-      "n": "Stefanie Nijsse",
-      "pt": 11234,
-      "w": 21,
-      "pid": 2254243
-     },
-     {
-      "r": 18,
       "n": "Sterre Bang",
-      "pt": 11184,
-      "w": 23,
+      "pt": 11304,
+      "w": 22,
       "pid": 2253154
      },
      {
-      "r": 20,
-      "n": "Jasper Koppen",
-      "pt": 10888,
-      "w": 18,
-      "pid": 131853
+      "r": 17,
+      "n": "Brandon Bessem",
+      "pt": 11204,
+      "w": 20,
+      "pid": 127083
      },
      {
-      "r": 21,
+      "r": 19,
       "n": "Iris van Leijsen",
       "pt": 10760,
-      "w": 24,
+      "w": 22,
       "pid": 1707060
      },
      {
-      "r": 22,
+      "r": 20,
       "n": "Nikki Pobezin",
-      "pt": 10521,
+      "pt": 10718,
       "w": 30,
       "pid": 209097
      },
      {
+      "r": 21,
+      "n": "Stefanie Nijsse",
+      "pt": 9972,
+      "w": 18,
+      "pid": 2254243
+     },
+     {
+      "r": 22,
+      "n": "Jasper Koppen",
+      "pt": 9856,
+      "w": 15,
+      "pid": 131853
+     },
+     {
       "r": 23,
       "n": "Lars Kros",
-      "pt": 10329,
-      "w": 12,
+      "pt": 9428,
+      "w": 10,
       "pid": 159446
      },
      {
       "r": 24,
       "n": "Noah Jongen",
       "pt": 8798,
-      "w": 20,
+      "w": 19,
       "pid": 1157419
      },
      {
-      "r": 27,
+      "r": 29,
       "n": "Ties van der Lecq",
-      "pt": 8410,
+      "pt": 8330,
       "w": 17,
       "pid": 136570
      },
      {
-      "r": 30,
-      "n": "Gijs Duijs",
-      "pt": 8246,
-      "w": 21,
-      "pid": 158596
-     },
-     {
       "r": 31,
-      "n": "Flora Wang",
-      "pt": 7936,
-      "w": 17,
-      "pid": 2719588
-     },
-     {
-      "r": 33,
       "n": "Jaymie Laurens",
-      "pt": 7856,
-      "w": 21,
+      "pt": 8016,
+      "w": 20,
       "pid": 1302564
      },
      {
-      "r": 34,
-      "n": "Anouk van Wijk",
-      "pt": 7822,
-      "w": 18,
-      "pid": 1705828
-     },
-     {
-      "r": 37,
-      "n": "Manon Middendorp",
-      "pt": 7436,
-      "w": 20,
-      "pid": 2719631
-     },
-     {
-      "r": 41,
+      "r": 32,
       "n": "Diede Odijk",
-      "pt": 7249,
-      "w": 5,
+      "pt": 7969,
+      "w": 6,
       "pid": 1303135
      },
      {
-      "r": 43,
-      "n": "Dennis Eversdijk",
-      "pt": 7095,
-      "w": 23,
-      "pid": 192967
+      "r": 33,
+      "n": "Gijs Duijs",
+      "pt": 7932,
+      "w": 19,
+      "pid": 158596
+     },
+     {
+      "r": 36,
+      "n": "Flora Wang",
+      "pt": 7536,
+      "w": 15,
+      "pid": 2719588
+     },
+     {
+      "r": 37,
+      "n": "Anouk van Wijk",
+      "pt": 7436,
+      "w": 16,
+      "pid": 1705828
      },
      {
       "r": 48,
-      "n": "Alyssa Tirtosentono",
-      "pt": 6960,
-      "w": 13,
-      "pid": 134778
+      "n": "Berend van Brenk",
+      "pt": 6885,
+      "w": 17,
+      "pid": 2252580
+     },
+     {
+      "r": 51,
+      "n": "Dennis Eversdijk",
+      "pt": 6726,
+      "w": 22,
+      "pid": 192967
+     },
+     {
+      "r": 52,
+      "n": "Ilse Stoffelen",
+      "pt": 6697,
+      "w": 20,
+      "pid": 1303106
      },
      {
       "r": 53,
-      "n": "Chloë Li",
-      "pt": 6712,
-      "w": 14,
-      "pid": 1706936
+      "n": "Jop de Keijzer",
+      "pt": 6682,
+      "w": 29,
+      "pid": 6003674
      },
      {
       "r": 54,
-      "n": "Ilse Stoffelen",
-      "pt": 6697,
-      "w": 21,
-      "pid": 1303106
+      "n": "Alyssa Tirtosentono",
+      "pt": 6680,
+      "w": 12,
+      "pid": 134778
      },
      {
       "r": 55,
       "n": "Mark Caljouw",
-      "pt": 6640,
+      "pt": 6560,
       "w": 13,
       "pid": 119334
      },
      {
-      "r": 56,
-      "n": "Berend van Brenk",
-      "pt": 6619,
-      "w": 20,
-      "pid": 2252580
+      "r": 58,
+      "n": "Rik Hermans",
+      "pt": 6470,
+      "w": 16,
+      "pid": 119086
      },
      {
-      "r": 61,
-      "n": "Veda Diemel",
-      "pt": 6381,
-      "w": 12,
-      "pid": 135891
+      "r": 62,
+      "n": "Ruben Jille",
+      "pt": 6400,
+      "w": 13,
+      "pid": 119632
+     },
+     {
+      "r": 64,
+      "n": "Tess Schwartz",
+      "pt": 6310,
+      "w": 26,
+      "pid": 3258733
      },
      {
       "r": 65,
-      "n": "Xandra Stelling",
-      "pt": 6255,
-      "w": 11,
-      "pid": 1264722
-     },
-     {
-      "r": 68,
       "n": "Djayden Annema",
       "pt": 6168,
-      "w": 18,
+      "w": 14,
       "pid": 1303387
      },
      {
-      "r": 69,
-      "n": "Jop de Keijzer",
-      "pt": 6129,
-      "w": 31,
-      "pid": 6003674
+      "r": 68,
+      "n": "Manon Middendorp",
+      "pt": 6026,
+      "w": 14,
+      "pid": 2719631
      },
      {
-      "r": 72,
-      "n": "Imke van der Aar",
-      "pt": 6080,
-      "w": 12,
-      "pid": 138314
-     },
-     {
-      "r": 77,
+      "r": 71,
       "n": "Yuanyuan Jiang",
       "pt": 6011,
       "w": 21,
       "pid": 8109597
      },
      {
-      "r": 78,
-      "n": "Ruben Jille",
-      "pt": 6000,
-      "w": 14,
-      "pid": 119632
+      "r": 76,
+      "n": "Senna van den Beukel",
+      "pt": 5889,
+      "w": 18,
+      "pid": 5916326
      },
      {
-      "r": 80,
-      "n": "Rik Hermans",
-      "pt": 5814,
-      "w": 15,
-      "pid": 119086
-     },
-     {
-      "r": 81,
-      "n": "Leonie Rovers",
-      "pt": 5780,
-      "w": 9,
-      "pid": 1302244
-     },
-     {
-      "r": 82,
-      "n": "Tess Schwartz",
-      "pt": 5757,
-      "w": 30,
-      "pid": 3258733
-     },
-     {
-      "r": 84,
-      "n": "Daphne van den Berg",
-      "pt": 5659,
+      "r": 77,
+      "n": "Veda Diemel",
+      "pt": 5865,
       "w": 8,
-      "pid": 1302243
+      "pid": 135891
      },
      {
-      "r": 92,
+      "r": 78,
       "n": "Rens Lagrouw",
-      "pt": 5448,
+      "pt": 5769,
       "w": 14,
       "pid": 1302528
      },
      {
-      "r": 99,
-      "n": "Myke Halkema",
-      "pt": 5280,
-      "w": 14,
-      "pid": 119310
-     },
-     {
-      "r": 104,
-      "n": "Beau Ritzen",
-      "pt": 5050,
-      "w": 15,
-      "pid": 1302338
-     },
-     {
-      "r": 120,
-      "n": "Dion Rovers",
-      "pt": 4672,
-      "w": 14,
-      "pid": 158565
-     },
-     {
-      "r": 122,
-      "n": "Ruben Hoksbergen",
-      "pt": 4633,
-      "w": 21,
-      "pid": 135274
-     },
-     {
-      "r": 124,
-      "n": "Senna van den Beukel",
-      "pt": 4622,
-      "w": 17,
-      "pid": 5916326
-     },
-     {
-      "r": 130,
-      "n": "Dion Hoegen",
-      "pt": 4513,
-      "w": 5,
-      "pid": 3445729
-     },
-     {
-      "r": 135,
-      "n": "Mette Kool",
-      "pt": 4376,
+      "r": 90,
+      "n": "Xandra Stelling",
+      "pt": 5473,
       "w": 9,
+      "pid": 1264722
+     },
+     {
+      "r": 91,
+      "n": "Imke van der Aar",
+      "pt": 5440,
+      "w": 10,
+      "pid": 138314
+     },
+     {
+      "r": 92,
+      "n": "Mette Kool",
+      "pt": 5432,
+      "w": 10,
       "pid": 6004011
      },
      {
-      "r": 137,
+      "r": 93,
+      "n": "Beau Ritzen",
+      "pt": 5386,
+      "w": 14,
+      "pid": 1302338
+     },
+     {
+      "r": 96,
+      "n": "Daphne van den Berg",
+      "pt": 5245,
+      "w": 7,
+      "pid": 1302243
+     },
+     {
+      "r": 97,
+      "n": "Leonie Rovers",
+      "pt": 5216,
+      "w": 8,
+      "pid": 1302244
+     },
+     {
+      "r": 100,
+      "n": "Dion Hoegen",
+      "pt": 5130,
+      "w": 6,
+      "pid": 3445729
+     },
+     {
+      "r": 105,
+      "n": "Myke Halkema",
+      "pt": 4960,
+      "w": 15,
+      "pid": 119310
+     },
+     {
+      "r": 112,
+      "n": "Chloë Li",
+      "pt": 4728,
+      "w": 13,
+      "pid": 1706936
+     },
+     {
+      "r": 114,
       "n": "Sander Prenen",
-      "pt": 4320,
-      "w": 12,
+      "pt": 4672,
+      "w": 13,
       "pid": 1705811
      },
      {
-      "r": 138,
-      "n": "Freek Golinski",
-      "pt": 4320,
-      "w": 9,
-      "pid": 278480
+      "r": 117,
+      "n": "Ruben Hoksbergen",
+      "pt": 4633,
+      "w": 22,
+      "pid": 135274
      },
      {
-      "r": 147,
+      "r": 118,
+      "n": "Dion Rovers",
+      "pt": 4624,
+      "w": 12,
+      "pid": 158565
+     },
+     {
+      "r": 131,
       "n": "Aram Mahmoud",
-      "pt": 4240,
+      "pt": 4320,
       "w": 6,
       "pid": 2013987
      },
      {
-      "r": 151,
+      "r": 148,
       "n": "Novi Wieland",
       "pt": 4172,
       "w": 5,
       "pid": 2254627
      },
      {
-      "r": 153,
-      "n": "Ruben Wijnands",
-      "pt": 4151,
-      "w": 12,
-      "pid": 131989
-     },
-     {
-      "r": 154,
-      "n": "Lennart Bijkerk",
-      "pt": 4114,
-      "w": 14,
-      "pid": 119590
-     },
-     {
-      "r": 159,
-      "n": "Liselotte van Balen",
-      "pt": 4056,
-      "w": 16,
-      "pid": 129031
-     },
-     {
-      "r": 175,
-      "n": "Renske Kwakkenbos",
-      "pt": 3880,
-      "w": 8,
-      "pid": 130904
-     },
-     {
-      "r": 191,
-      "n": "Vincent de Vries",
-      "pt": 3722,
-      "w": 7,
-      "pid": 119593
-     },
-     {
-      "r": 193,
-      "n": "Quinn Jens",
-      "pt": 3712,
-      "w": 14,
-      "pid": 2252946
-     },
-     {
-      "r": 201,
-      "n": "Mandy Duijndam",
-      "pt": 3653,
-      "w": 6,
-      "pid": 5540696
-     },
-     {
-      "r": 206,
+      "r": 150,
       "n": "Nienke van der Werf",
-      "pt": 3624,
+      "pt": 4154,
       "w": 27,
       "pid": 6159687
      },
      {
-      "r": 208,
+      "r": 156,
       "n": "Nagasharan Podala Vengatesh",
-      "pt": 3601,
-      "w": 12,
+      "pt": 4099,
+      "w": 14,
       "pid": 5540695
      },
      {
-      "r": 224,
-      "n": "Marcello Kausemann",
-      "pt": 3520,
-      "w": 6,
-      "pid": 8990951
+      "r": 161,
+      "n": "Renske Kwakkenbos",
+      "pt": 4000,
+      "w": 9,
+      "pid": 130904
      },
      {
-      "r": 245,
-      "n": "Lien Lammertyn",
-      "pt": 3360,
-      "w": 6,
-      "pid": 8990980
+      "r": 167,
+      "n": "Amy Tan",
+      "pt": 3932,
+      "w": 9,
+      "pid": 1157416
      },
      {
-      "r": 301,
+      "r": 180,
+      "n": "Liselotte van Balen",
+      "pt": 3856,
+      "w": 16,
+      "pid": 129031
+     },
+     {
+      "r": 183,
+      "n": "Lennart Bijkerk",
+      "pt": 3842,
+      "w": 12,
+      "pid": 119590
+     },
+     {
+      "r": 184,
+      "n": "Freek Golinski",
+      "pt": 3840,
+      "w": 7,
+      "pid": 278480
+     },
+     {
+      "r": 189,
       "n": "Angus Meldrum",
-      "pt": 3016,
-      "w": 4,
+      "pt": 3816,
+      "w": 6,
       "pid": 7875786
      },
      {
-      "r": 349,
+      "r": 210,
+      "n": "Wessel van der Aar",
+      "pt": 3600,
+      "w": 6,
+      "pid": 140148
+     },
+     {
+      "r": 230,
+      "n": "Ruben Wijnands",
+      "pt": 3471,
+      "w": 10,
+      "pid": 131989
+     },
+     {
+      "r": 232,
+      "n": "Quinn Jens",
+      "pt": 3460,
+      "w": 12,
+      "pid": 2252946
+     },
+     {
+      "r": 235,
+      "n": "Mandy Duijndam",
+      "pt": 3416,
+      "w": 6,
+      "pid": 5540696
+     },
+     {
+      "r": 240,
+      "n": "Vincent de Vries",
+      "pt": 3402,
+      "w": 6,
+      "pid": 119593
+     },
+     {
+      "r": 267,
+      "n": "Robin Tabeling",
+      "pt": 3200,
+      "w": 5,
+      "pid": 119822
+     },
+     {
+      "r": 348,
       "n": "Thomas Sibbald",
-      "pt": 2746,
+      "pt": 2786,
       "w": 5,
       "pid": 140640
      },
      {
-      "r": 398,
-      "n": "Mees Janssen",
-      "pt": 2612,
+      "r": 379,
+      "n": "Lien Lammertyn",
+      "pt": 2680,
       "w": 5,
-      "pid": 2719476
+      "pid": 8990980
      },
      {
-      "r": 405,
+      "r": 392,
+      "n": "Casper Spaans",
+      "pt": 2640,
+      "w": 3,
+      "pid": 3234628
+     },
+     {
+      "r": 409,
       "n": "Maureen Zewald",
       "pt": 2584,
       "w": 2,
       "pid": 137339
      },
      {
-      "r": 408,
-      "n": "Amy Tan",
-      "pt": 2560,
-      "w": 6,
-      "pid": 1157416
-     },
-     {
-      "r": 462,
-      "n": "Wessel van der Aar",
-      "pt": 2400,
+      "r": 435,
+      "n": "Marcello Kausemann",
+      "pt": 2480,
       "w": 4,
-      "pid": 140148
+      "pid": 8990951
      },
      {
-      "r": 501,
+      "r": 463,
+      "n": "Aditi Prabhudesai",
+      "pt": 2406,
+      "w": 12,
+      "pid": 8102417
+     },
+     {
+      "r": 496,
+      "n": "Tammi van Wonterghem",
+      "pt": 2280,
+      "w": 4,
+      "pid": 9918624
+     },
+     {
+      "r": 507,
+      "n": "Mees Janssen",
+      "pt": 2260,
+      "w": 4,
+      "pid": 2719476
+     },
+     {
+      "r": 512,
       "n": "Chloe Tsai",
-      "pt": 2237,
+      "pt": 2250,
       "w": 5,
       "pid": 5074038
      },
      {
-      "r": 568,
+      "r": 517,
+      "n": "Iben Bergstein",
+      "pt": 2240,
+      "w": 3,
+      "pid": 3239757
+     },
+     {
+      "r": 570,
       "n": "Joran Kweekel",
       "pt": 2080,
       "w": 3,
       "pid": 130863
-     },
-     {
-      "r": 612,
-      "n": "Robin Tabeling",
-      "pt": 2000,
-      "w": 3,
-      "pid": 119822
-     },
-     {
-      "r": 663,
-      "n": "Casper Spaans",
-      "pt": 1920,
-      "w": 2,
-      "pid": 3234628
-     },
-     {
-      "r": 799,
-      "n": "Aditi Prabhudesai",
-      "pt": 1704,
-      "w": 15,
-      "pid": 8102417
      }
     ]
    }
@@ -12599,5 +12634,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "28-11-2026 22:30"
+ "updated": "04-12-2026 06:57"
 }
