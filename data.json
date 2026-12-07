@@ -10798,7 +10798,7 @@
  "ranking": {
   "id": 55034,
   "week": "48-2026",
-  "gewijzigd": "donderdag 3 december 2026 14:35",
+  "gewijzigd": "zondag 6 december 2026 17:24",
   "cats": [
    {
     "code": "HE",
@@ -10896,10 +10896,10 @@
       "pid": 1303387
      },
      {
-      "r": 19,
+      "r": 20,
       "n": "Nagasharan Podala Vengatesh",
-      "pt": 7185,
-      "w": 23,
+      "pt": 7042,
+      "w": 22,
       "pid": 5540695
      },
      {
@@ -10938,24 +10938,24 @@
       "pid": 119334
      },
      {
-      "r": 42,
+      "r": 41,
       "n": "Nick Fransman",
       "pt": 5760,
       "w": 12,
       "pid": 119896
      },
      {
-      "r": 43,
+      "r": 42,
       "n": "Lennart Bijkerk",
       "pt": 5721,
       "w": 21,
       "pid": 119590
      },
      {
-      "r": 47,
+      "r": 49,
       "n": "Dennis Eversdijk",
-      "pt": 5568,
-      "w": 24,
+      "pt": 5540,
+      "w": 23,
       "pid": 192967
      },
      {
@@ -11001,7 +11001,7 @@
       "pid": 2719476
      },
      {
-      "r": 125,
+      "r": 124,
       "n": "Alexander Roovers",
       "pt": 3440,
       "w": 6,
@@ -11189,10 +11189,10 @@
       "pid": 1264722
      },
      {
-      "r": 36,
+      "r": 38,
       "n": "Beau Ritzen",
-      "pt": 5440,
-      "w": 15,
+      "pt": 5202,
+      "w": 14,
       "pid": 1302338
      },
      {
@@ -11454,46 +11454,46 @@
       "pid": 3445729
      },
      {
-      "r": 44,
-      "n": "Dennis Eversdijk",
-      "pt": 6506,
-      "w": 9,
-      "pid": 192967
-     },
-     {
-      "r": 47,
+      "r": 46,
       "n": "Freek Golinski",
       "pt": 6400,
       "w": 9,
       "pid": 278480
      },
      {
-      "r": 49,
+      "r": 48,
       "n": "Noah Haase",
       "pt": 6370,
       "w": 5,
       "pid": 1302758
      },
      {
-      "r": 52,
+      "r": 51,
       "n": "Rens Lagrouw",
       "pt": 6312,
       "w": 17,
       "pid": 1302528
      },
      {
-      "r": 55,
+      "r": 54,
       "n": "Vihaan Shah",
       "pt": 6087,
       "w": 8,
       "pid": 5073902
      },
      {
-      "r": 56,
+      "r": 55,
       "n": "Brandon Bessem",
       "pt": 6081,
       "w": 14,
       "pid": 127083
+     },
+     {
+      "r": 58,
+      "n": "Dennis Eversdijk",
+      "pt": 5908,
+      "w": 8,
+      "pid": 192967
      },
      {
       "r": 59,
@@ -11524,18 +11524,18 @@
       "pid": 140640
      },
      {
-      "r": 115,
-      "n": "Nagasharan Podala Vengatesh",
-      "pt": 4081,
-      "w": 13,
-      "pid": 5540695
-     },
-     {
-      "r": 122,
+      "r": 121,
       "n": "Ade Resky Dwicahyo",
       "pt": 4000,
       "w": 5,
       "pid": 8109512
+     },
+     {
+      "r": 127,
+      "n": "Nagasharan Podala Vengatesh",
+      "pt": 3914,
+      "w": 12,
+      "pid": 5540695
      },
      {
       "r": 134,
@@ -11834,7 +11834,7 @@
       "r": 71,
       "n": "Nienke van der Werf",
       "pt": 4765,
-      "w": 27,
+      "w": 26,
       "pid": 6159687
      },
      {
@@ -11855,7 +11855,7 @@
       "r": 92,
       "n": "Aditi Prabhudesai",
       "pt": 4196,
-      "w": 23,
+      "w": 22,
       "pid": 8102417
      },
      {
@@ -12250,7 +12250,7 @@
       "pid": 1302528
      },
      {
-      "r": 90,
+      "r": 89,
       "n": "Xandra Stelling",
       "pt": 5473,
       "w": 9,
@@ -12348,60 +12348,60 @@
       "pid": 2254627
      },
      {
-      "r": 150,
-      "n": "Nienke van der Werf",
-      "pt": 4154,
-      "w": 27,
-      "pid": 6159687
-     },
-     {
-      "r": 156,
-      "n": "Nagasharan Podala Vengatesh",
-      "pt": 4099,
-      "w": 14,
-      "pid": 5540695
-     },
-     {
-      "r": 161,
+      "r": 159,
       "n": "Renske Kwakkenbos",
       "pt": 4000,
       "w": 9,
       "pid": 130904
      },
      {
-      "r": 167,
+      "r": 165,
       "n": "Amy Tan",
       "pt": 3932,
       "w": 9,
       "pid": 1157416
      },
      {
-      "r": 180,
+      "r": 178,
       "n": "Liselotte van Balen",
       "pt": 3856,
       "w": 16,
       "pid": 129031
      },
      {
-      "r": 183,
+      "r": 181,
       "n": "Lennart Bijkerk",
       "pt": 3842,
       "w": 12,
       "pid": 119590
      },
      {
-      "r": 184,
+      "r": 182,
       "n": "Freek Golinski",
       "pt": 3840,
       "w": 7,
       "pid": 278480
      },
      {
-      "r": 189,
+      "r": 187,
       "n": "Angus Meldrum",
       "pt": 3816,
       "w": 6,
       "pid": 7875786
+     },
+     {
+      "r": 188,
+      "n": "Nienke van der Werf",
+      "pt": 3799,
+      "w": 26,
+      "pid": 6159687
+     },
+     {
+      "r": 194,
+      "n": "Nagasharan Podala Vengatesh",
+      "pt": 3722,
+      "w": 13,
+      "pid": 5540695
      },
      {
       "r": 210,
@@ -12446,35 +12446,35 @@
       "pid": 119822
      },
      {
-      "r": 348,
+      "r": 347,
       "n": "Thomas Sibbald",
       "pt": 2786,
       "w": 5,
       "pid": 140640
      },
      {
-      "r": 379,
+      "r": 378,
       "n": "Lien Lammertyn",
       "pt": 2680,
       "w": 5,
       "pid": 8990980
      },
      {
-      "r": 392,
+      "r": 391,
       "n": "Casper Spaans",
       "pt": 2640,
       "w": 3,
       "pid": 3234628
      },
      {
-      "r": 409,
+      "r": 408,
       "n": "Maureen Zewald",
       "pt": 2584,
       "w": 2,
       "pid": 137339
      },
      {
-      "r": 435,
+      "r": 434,
       "n": "Marcello Kausemann",
       "pt": 2480,
       "w": 4,
@@ -12634,5 +12634,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "04-12-2026 06:57"
+ "updated": "07-12-2026 18:00"
 }
