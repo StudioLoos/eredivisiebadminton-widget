@@ -296,7 +296,7 @@
    "home": "2dA Smashing",
    "away": "FIT Almere",
    "hs": 0,
-   "as": 4,
+   "as": 5,
    "rows": [
     {
      "code": "MD",
@@ -331,7 +331,9 @@
      ],
      "away": [
       "Noah Haase"
-     ]
+     ],
+     "score": "15-21 17-21",
+     "winner": "away"
     },
     {
      "code": "VE1",
@@ -1006,7 +1008,7 @@
      "home": "2dA Smashing",
      "away": "FIT Almere",
      "hs": 0,
-     "as": 4,
+     "as": 5,
      "rows": [
       {
        "code": "MD",
@@ -1041,7 +1043,9 @@
        ],
        "away": [
         "Noah Haase"
-       ]
+       ],
+       "score": "15-21 17-21",
+       "winner": "away"
       },
       {
        "code": "VE1",
@@ -4822,6 +4826,15 @@
   },
   {
    "pos": 17,
+   "speler": "Noah Haase",
+   "club": "FIT Almere",
+   "w": 8,
+   "gp": 8,
+   "games": "16 – 2",
+   "punten": "364 – 260"
+  },
+  {
+   "pos": 18,
    "speler": "Ade Resky Dwicahyo",
    "club": "PK Keukens Roosterse",
    "w": 8,
@@ -4830,7 +4843,7 @@
    "punten": "390 – 293"
   },
   {
-   "pos": 18,
+   "pos": 19,
    "speler": "Robin Tabeling",
    "club": "2dA Smashing",
    "w": 8,
@@ -4839,7 +4852,7 @@
    "punten": "511 – 401"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "speler": "Inger Pothuizen",
    "club": "2dA Smashing",
    "w": 8,
@@ -4848,7 +4861,7 @@
    "punten": "575 – 522"
   },
   {
-   "pos": 20,
+   "pos": 21,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 8,
@@ -4857,7 +4870,7 @@
    "punten": "574 – 545"
   },
   {
-   "pos": 21,
+   "pos": 22,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 8,
@@ -4866,7 +4879,7 @@
    "punten": "697 – 688"
   },
   {
-   "pos": 22,
+   "pos": 23,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 8,
@@ -4875,22 +4888,13 @@
    "punten": "853 – 883"
   },
   {
-   "pos": 23,
+   "pos": 24,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 7,
    "gp": 7,
    "games": "14 – 1",
    "punten": "317 – 232"
-  },
-  {
-   "pos": 24,
-   "speler": "Noah Haase",
-   "club": "FIT Almere",
-   "w": 7,
-   "gp": 7,
-   "games": "14 – 2",
-   "punten": "322 – 228"
   },
   {
    "pos": 25,
@@ -4915,9 +4919,9 @@
    "speler": "Marijn Put",
    "club": "2dA Smashing",
    "w": 7,
-   "gp": 12,
-   "games": "16 – 11",
-   "punten": "507 – 473"
+   "gp": 13,
+   "games": "16 – 13",
+   "punten": "539 – 515"
   },
   {
    "pos": 28,
@@ -5722,6 +5726,7 @@
   "Aram Mahmoud": 3952,
   "Ruben Jille": 4748,
   "Joep Strooper": 4885,
+  "Noah Haase": 4884,
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
   "Inger Pothuizen": 5196,
@@ -5729,7 +5734,6 @@
   "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
   "Iben Bergstein": 5163,
-  "Noah Haase": 4884,
   "Debora Jille": 3975,
   "Andy Buijk": 5154,
   "Marijn Put": 5204,
@@ -6050,10 +6054,10 @@
     {
      "pos": 7,
      "speler": "Noah Haase",
-     "e": "5 – 0",
+     "e": "6 – 0",
      "d": "1 – 0",
      "m": "1 – 0",
-     "tot": "7/7"
+     "tot": "8/8"
     },
     {
      "pos": 8,
@@ -6494,10 +6498,10 @@
     {
      "pos": 3,
      "speler": "Marijn Put",
-     "e": "4 – 3",
+     "e": "4 – 4",
      "d": "1 – 1",
      "m": "2 – 1",
-     "tot": "7/12"
+     "tot": "7/13"
     },
     {
      "pos": 4,
@@ -7262,6 +7266,38 @@
    "speler": [
     {
      "names": [
+      "Noah Haase"
+     ],
+     "club": "FIT Almere",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-68",
+     "saldo": 16,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Robin Tabeling",
+        "Casper Spaans"
+       ],
+       "tclub": "2dA Smashing",
+       "w": 1,
+       "score": "21-19 21-17"
+      },
+      {
+       "code": "ME1",
+       "tegen": [
+        "Marijn Put"
+       ],
+       "tclub": "2dA Smashing",
+       "w": 1,
+       "score": "21-15 21-17"
+      }
+     ]
+    },
+    {
+     "names": [
       "Amy Tan"
      ],
      "club": "Velo Badminton",
@@ -7301,29 +7337,6 @@
        "tclub": "PK Keukens Roosterse",
        "w": 1,
        "score": "21-7 21-13"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Diede Odijk"
-     ],
-     "club": "FIT Almere",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-23",
-     "saldo": 19,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Maureen Zewald",
-        "Lieke Maes"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-15 21-8"
       }
      ]
     }
@@ -7379,23 +7392,23 @@
       },
       {
        "names": [
-        "Dennis Koppen"
+        "Noah Haase"
        ],
        "club": "FIT Almere",
        "w": 1,
        "p": 1,
        "games": "2-0",
-       "punten": "42-34",
-       "saldo": 8,
+       "punten": "42-32",
+       "saldo": 10,
        "res": [
         {
-         "code": "ME2",
+         "code": "ME1",
          "tegen": [
-          "Jonah Quintens"
+          "Marijn Put"
          ],
          "tclub": "2dA Smashing",
          "w": 1,
-         "score": "21-17 21-17"
+         "score": "21-15 21-17"
         }
        ]
       }
@@ -13379,5 +13392,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 20:35"
+ "updated": "12-12-2026 20:50"
 }
