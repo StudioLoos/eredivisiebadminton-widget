@@ -204,7 +204,7 @@
    "home": "Velo Badminton",
    "away": "BC Drop Shot",
    "hs": 3,
-   "as": 2,
+   "as": 3,
    "rows": [
     {
      "code": "MD",
@@ -261,7 +261,9 @@
      ],
      "away": [
       "Lars Kros"
-     ]
+     ],
+     "score": "9-21 21-17 15-21",
+     "winner": "away"
     },
     {
      "code": "VE2",
@@ -922,7 +924,7 @@
      "home": "Velo Badminton",
      "away": "BC Drop Shot",
      "hs": 3,
-     "as": 2,
+     "as": 3,
      "rows": [
       {
        "code": "MD",
@@ -979,7 +981,9 @@
        ],
        "away": [
         "Lars Kros"
-       ]
+       ],
+       "score": "9-21 21-17 15-21",
+       "winner": "away"
       },
       {
        "code": "VE2",
@@ -5018,6 +5022,15 @@
   },
   {
    "pos": 37,
+   "speler": "Lars Kros",
+   "club": "BC Drop Shot",
+   "w": 6,
+   "gp": 15,
+   "games": "14 – 21",
+   "punten": "626 – 654"
+  },
+  {
+   "pos": 38,
    "speler": "Noah Jongen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -5026,7 +5039,7 @@
    "punten": "636 – 690"
   },
   {
-   "pos": 38,
+   "pos": 39,
    "speler": "Xenia Koelmel",
    "club": "PK Keukens Roosterse",
    "w": 5,
@@ -5035,7 +5048,7 @@
    "punten": "459 – 460"
   },
   {
-   "pos": 39,
+   "pos": 40,
    "speler": "Sterre Bang",
    "club": "2dA Smashing",
    "w": 5,
@@ -5044,22 +5057,13 @@
    "punten": "441 – 405"
   },
   {
-   "pos": 40,
+   "pos": 41,
    "speler": "Flore Vandenhoucke",
    "club": "PK Keukens Roosterse",
    "w": 5,
    "gp": 10,
    "games": "12 – 14",
    "punten": "459 – 486"
-  },
-  {
-   "pos": 41,
-   "speler": "Lars Kros",
-   "club": "BC Drop Shot",
-   "w": 5,
-   "gp": 14,
-   "games": "12 – 20",
-   "punten": "567 – 609"
   },
   {
    "pos": 42,
@@ -5612,21 +5616,21 @@
   },
   {
    "pos": 103,
-   "speler": "Mees Janssen",
-   "club": "Velo Badminton",
-   "w": 0,
-   "gp": 11,
-   "games": "3 – 22",
-   "punten": "376 – 508"
-  },
-  {
-   "pos": 104,
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
    "gp": 11,
    "games": "0 – 22",
    "punten": "295 – 464"
+  },
+  {
+   "pos": 104,
+   "speler": "Mees Janssen",
+   "club": "Velo Badminton",
+   "w": 0,
+   "gp": 12,
+   "games": "4 – 24",
+   "punten": "421 – 567"
   }
  ],
  "top10": [
@@ -5758,11 +5762,11 @@
   "Ruben Wijnands": 4749,
   "Wessel van der Aar": 5153,
   "Imke van der Aar": 5159,
+  "Lars Kros": 5151,
   "Noah Jongen": 5344,
   "Xenia Koelmel": 5348,
   "Sterre Bang": 5197,
   "Flore Vandenhoucke": 5340,
-  "Lars Kros": 5151,
   "Lieke van Parys": 5753,
   "Gijs Duijs": 5758,
   "Adith Karthikeyan Priya": 3972,
@@ -5824,8 +5828,8 @@
   "Lien Lammertyn": 5349,
   "Chloe Tsai": 5085,
   "Maureen Zewald": 5199,
-  "Mees Janssen": 5077,
-  "Anouk van Wijk": 4752
+  "Anouk van Wijk": 4752,
+  "Mees Janssen": 5077
  },
  "photos": {
   "Alyssa Tirtosentono": "fotos/alyssa-tirtosentono.jpg",
@@ -6308,10 +6312,10 @@
     {
      "pos": 6,
      "speler": "Lars Kros",
-     "e": "5 – 4",
+     "e": "6 – 4",
      "d": "0 – 5",
      "m": "–",
-     "tot": "5/14"
+     "tot": "6/15"
     },
     {
      "pos": 7,
@@ -6776,10 +6780,10 @@
     {
      "pos": 11,
      "speler": "Mees Janssen",
-     "e": "0 – 4",
+     "e": "0 – 5",
      "d": "0 – 5",
      "m": "0 – 2",
-     "tot": "0/11"
+     "tot": "0/12"
     }
    ]
   }
@@ -13404,5 +13408,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 21:00"
+ "updated": "12-12-2026 21:05"
 }
