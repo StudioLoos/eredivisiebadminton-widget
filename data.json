@@ -4111,7 +4111,88 @@
      "when": "za 12 dec · 19:00",
      "start": "2026-12-12T19:00:00",
      "loc": "DEGIRO-hal",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Ties van der Lecq",
+        "Teun Yntema"
+       ],
+       "away": [
+        "Noah Jongen",
+        "Alexander Roovers"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Debora Jille",
+        "Mette Kool"
+       ],
+       "away": [
+        "Iris van Leijsen",
+        "Flore Vandenhoucke"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Aram Mahmoud"
+       ],
+       "away": [
+        "Alexander Roovers"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Novi Wieland"
+       ],
+       "away": [
+        "Flore Vandenhoucke"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Teun Yntema"
+       ],
+       "away": [
+        "Vihaan Shah"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Chloë Mayer"
+       ],
+       "away": [
+        "Stefanie Nijsse"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Aram Mahmoud",
+        "Debora Jille"
+       ],
+       "away": [
+        "Noah Jongen",
+        "Iris van Leijsen"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Ties van der Lecq",
+        "Mette Kool"
+       ],
+       "away": [
+        "Rik Hermans",
+        "Stefanie Nijsse"
+       ]
+      }
+     ]
     },
     {
      "home": "Velo Badminton",
@@ -4176,6 +4257,17 @@
        ],
        "away": [
         "Tammi van Wonterghem"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Rens Lagrouw",
+        "Myke Halkema"
+       ],
+       "away": [
+        "Andy Buijk",
+        "Imke van der Aar"
        ]
       },
       {
@@ -4558,7 +4650,88 @@
     "home": "BC Duinwijck",
     "away": "PK Keukens Roosterse",
     "when": "za 12 dec · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Ties van der Lecq",
+       "Teun Yntema"
+      ],
+      "away": [
+       "Noah Jongen",
+       "Alexander Roovers"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Debora Jille",
+       "Mette Kool"
+      ],
+      "away": [
+       "Iris van Leijsen",
+       "Flore Vandenhoucke"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Aram Mahmoud"
+      ],
+      "away": [
+       "Alexander Roovers"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Novi Wieland"
+      ],
+      "away": [
+       "Flore Vandenhoucke"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Teun Yntema"
+      ],
+      "away": [
+       "Vihaan Shah"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Chloë Mayer"
+      ],
+      "away": [
+       "Stefanie Nijsse"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Aram Mahmoud",
+       "Debora Jille"
+      ],
+      "away": [
+       "Noah Jongen",
+       "Iris van Leijsen"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Ties van der Lecq",
+       "Mette Kool"
+      ],
+      "away": [
+       "Rik Hermans",
+       "Stefanie Nijsse"
+      ]
+     }
+    ]
    },
    {
     "home": "Velo Badminton",
@@ -4621,6 +4794,17 @@
       ],
       "away": [
        "Tammi van Wonterghem"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Rens Lagrouw",
+       "Myke Halkema"
+      ],
+      "away": [
+       "Andy Buijk",
+       "Imke van der Aar"
       ]
      },
      {
@@ -13098,5 +13282,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 18:40"
+ "updated": "12-12-2026 18:45"
 }

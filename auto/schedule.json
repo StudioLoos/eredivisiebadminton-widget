@@ -248,7 +248,7 @@
 "start": "2026-12-12T19:00:00",
 "home": "BC Duinwijck",
 "away": "PK Keukens Roosterse",
-"lineup": false,
+"lineup": true,
 "done_at": null
 },
 {
