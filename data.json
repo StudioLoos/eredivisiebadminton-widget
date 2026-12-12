@@ -186,7 +186,7 @@
    "home": "Velo Badminton",
    "away": "BC Drop Shot",
    "hs": 0,
-   "as": 1,
+   "as": 2,
    "rows": [
     {
      "code": "MD",
@@ -210,7 +210,9 @@
      "away": [
       "Imke van der Aar",
       "Iben Bergstein"
-     ]
+     ],
+     "score": "13-21 14-21",
+     "winner": "away"
     },
     {
      "code": "ME1",
@@ -868,7 +870,7 @@
      "home": "Velo Badminton",
      "away": "BC Drop Shot",
      "hs": 0,
-     "as": 1,
+     "as": 2,
      "rows": [
       {
        "code": "MD",
@@ -892,7 +894,9 @@
        "away": [
         "Imke van der Aar",
         "Iben Bergstein"
-       ]
+       ],
+       "score": "13-21 14-21",
+       "winner": "away"
       },
       {
        "code": "ME1",
@@ -4811,6 +4815,15 @@
   },
   {
    "pos": 22,
+   "speler": "Iben Bergstein",
+   "club": "BC Drop Shot",
+   "w": 7,
+   "gp": 7,
+   "games": "14 – 1",
+   "punten": "317 – 232"
+  },
+  {
+   "pos": 23,
    "speler": "Debora Jille",
    "club": "BC Duinwijck",
    "w": 7,
@@ -4819,7 +4832,7 @@
    "punten": "348 – 238"
   },
   {
-   "pos": 23,
+   "pos": 24,
    "speler": "Andy Buijk",
    "club": "BC Drop Shot",
    "w": 7,
@@ -4828,7 +4841,7 @@
    "punten": "424 – 367"
   },
   {
-   "pos": 24,
+   "pos": 25,
    "speler": "Marijn Put",
    "club": "2dA Smashing",
    "w": 7,
@@ -4837,7 +4850,7 @@
    "punten": "507 – 473"
   },
   {
-   "pos": 25,
+   "pos": 26,
    "speler": "Kelly van Buiten",
    "club": "Decorette Amersfoort",
    "w": 7,
@@ -4846,7 +4859,7 @@
    "punten": "634 – 683"
   },
   {
-   "pos": 26,
+   "pos": 27,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 7,
@@ -4855,22 +4868,13 @@
    "punten": "796 – 829"
   },
   {
-   "pos": 27,
+   "pos": 28,
    "speler": "Joran Kweekel",
    "club": "Dunlop DKC",
    "w": 6,
    "gp": 6,
    "games": "12 – 1",
    "punten": "275 – 198"
-  },
-  {
-   "pos": 28,
-   "speler": "Iben Bergstein",
-   "club": "BC Drop Shot",
-   "w": 6,
-   "gp": 6,
-   "games": "12 – 1",
-   "punten": "275 – 205"
   },
   {
    "pos": 29,
@@ -4919,6 +4923,15 @@
   },
   {
    "pos": 34,
+   "speler": "Imke van der Aar",
+   "club": "BC Drop Shot",
+   "w": 6,
+   "gp": 13,
+   "games": "13 – 16",
+   "punten": "510 – 513"
+  },
+  {
+   "pos": 35,
    "speler": "Noah Jongen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -4927,7 +4940,7 @@
    "punten": "583 – 633"
   },
   {
-   "pos": 35,
+   "pos": 36,
    "speler": "Amy Tan",
    "club": "Velo Badminton",
    "w": 6,
@@ -4936,16 +4949,16 @@
    "punten": "655 – 685"
   },
   {
-   "pos": 36,
+   "pos": 37,
    "speler": "Veda Diemel",
    "club": "Velo Badminton",
    "w": 6,
-   "gp": 18,
-   "games": "14 – 28",
-   "punten": "726 – 813"
+   "gp": 19,
+   "games": "14 – 30",
+   "punten": "753 – 855"
   },
   {
-   "pos": 37,
+   "pos": 38,
    "speler": "Xenia Koelmel",
    "club": "PK Keukens Roosterse",
    "w": 5,
@@ -4954,22 +4967,13 @@
    "punten": "459 – 460"
   },
   {
-   "pos": 38,
+   "pos": 39,
    "speler": "Sterre Bang",
    "club": "2dA Smashing",
    "w": 5,
    "gp": 10,
    "games": "12 – 12",
    "punten": "441 – 405"
-  },
-  {
-   "pos": 39,
-   "speler": "Imke van der Aar",
-   "club": "BC Drop Shot",
-   "w": 5,
-   "gp": 12,
-   "games": "11 – 16",
-   "punten": "468 – 486"
   },
   {
    "pos": 40,
@@ -5237,9 +5241,9 @@
    "speler": "Myke Halkema",
    "club": "Velo Badminton",
    "w": 2,
-   "gp": 18,
-   "games": "8 – 34",
-   "punten": "697 – 857"
+   "gp": 19,
+   "games": "8 – 36",
+   "punten": "724 – 899"
   },
   {
    "pos": 70,
@@ -5662,24 +5666,24 @@
   "Inger Pothuizen": 5196,
   "Timo Stoffelen": 3970,
   "Tammi van Wonterghem": 5157,
+  "Iben Bergstein": 5163,
   "Debora Jille": 3975,
   "Andy Buijk": 5154,
   "Marijn Put": 5204,
   "Kelly van Buiten": 4751,
   "Iris van Leijsen": 5341,
   "Joran Kweekel": 5757,
-  "Iben Bergstein": 5163,
   "Noah Haase": 4884,
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
   "Ruben Wijnands": 4749,
   "Wessel van der Aar": 5153,
+  "Imke van der Aar": 5159,
   "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
   "Xenia Koelmel": 5348,
   "Sterre Bang": 5197,
-  "Imke van der Aar": 5159,
   "Lars Kros": 5151,
   "Lieke van Parys": 5753,
   "Gijs Duijs": 5758,
@@ -6185,19 +6189,19 @@
     },
     {
      "pos": 2,
+     "speler": "Iben Bergstein",
+     "e": "–",
+     "d": "4 – 0",
+     "m": "3 – 0",
+     "tot": "7/7"
+    },
+    {
+     "pos": 3,
      "speler": "Andy Buijk",
      "e": "–",
      "d": "4 – 1",
      "m": "3 – 2",
      "tot": "7/10"
-    },
-    {
-     "pos": 3,
-     "speler": "Iben Bergstein",
-     "e": "–",
-     "d": "3 – 0",
-     "m": "3 – 0",
-     "tot": "6/6"
     },
     {
      "pos": 4,
@@ -6211,9 +6215,9 @@
      "pos": 5,
      "speler": "Imke van der Aar",
      "e": "–",
-     "d": "3 – 3",
+     "d": "4 – 3",
      "m": "2 – 4",
-     "tot": "5/12"
+     "tot": "6/13"
     },
     {
      "pos": 6,
@@ -6615,9 +6619,9 @@
      "pos": 2,
      "speler": "Veda Diemel",
      "e": "5 – 4",
-     "d": "1 – 8",
+     "d": "1 – 9",
      "m": "–",
-     "tot": "6/18"
+     "tot": "6/19"
     },
     {
      "pos": 3,
@@ -6639,9 +6643,9 @@
      "pos": 5,
      "speler": "Myke Halkema",
      "e": "–",
-     "d": "1 – 8",
+     "d": "1 – 9",
      "m": "1 – 8",
-     "tot": "2/18"
+     "tot": "2/19"
     },
     {
      "pos": 6,
@@ -7188,6 +7192,52 @@
    "speler": [
     {
      "names": [
+      "Iben Bergstein"
+     ],
+     "club": "BC Drop Shot",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-27",
+     "saldo": 15,
+     "res": [
+      {
+       "code": "VD",
+       "tegen": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-13 21-14"
+      }
+     ]
+    },
+    {
+     "names": [
+      "Imke van der Aar"
+     ],
+     "club": "BC Drop Shot",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-27",
+     "saldo": 15,
+     "res": [
+      {
+       "code": "VD",
+       "tegen": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-13 21-14"
+      }
+     ]
+    },
+    {
+     "names": [
       "Ruben Jille"
      ],
      "club": "Decorette Amersfoort",
@@ -7206,52 +7256,6 @@
        "tclub": "Dunlop DKC",
        "w": 1,
        "score": "21-16 21-11"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Ruben Wijnands"
-     ],
-     "club": "Decorette Amersfoort",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-27",
-     "saldo": 15,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Gijs Duijs",
-        "Nagasharan Podala Vengatesh"
-       ],
-       "tclub": "Dunlop DKC",
-       "w": 1,
-       "score": "21-16 21-11"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Andy Buijk"
-     ],
-     "club": "BC Drop Shot",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "44-30",
-     "saldo": 14,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Luca Wiechmann",
-        "Rens Lagrouw"
-       ],
-       "tclub": "Velo Badminton",
-       "w": 1,
-       "score": "21-9 23-21"
       }
      ]
     }
@@ -7349,6 +7353,30 @@
      "code": "DD",
      "label": "Damesdubbel",
      "top": [
+      {
+       "names": [
+        "Imke van der Aar",
+        "Iben Bergstein"
+       ],
+       "club": "BC Drop Shot",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-27",
+       "saldo": 15,
+       "res": [
+        {
+         "code": "VD",
+         "tegen": [
+          "Myke Halkema",
+          "Veda Diemel"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-13 21-14"
+        }
+       ]
+      },
       {
        "names": [
         "Kelly van Buiten",
@@ -13127,5 +13155,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 19:45"
+ "updated": "12-12-2026 19:50"
 }
