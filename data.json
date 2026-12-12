@@ -6,7 +6,7 @@
    "home": "Decorette Amersfoort",
    "away": "Dunlop DKC",
    "hs": 2,
-   "as": 0,
+   "as": 1,
    "rows": [
     {
      "code": "MD",
@@ -41,7 +41,9 @@
      ],
      "away": [
       "Mark Caljouw"
-     ]
+     ],
+     "score": "8-21 15-21",
+     "winner": "away"
     },
     {
      "code": "VE1",
@@ -694,7 +696,7 @@
      "home": "Decorette Amersfoort",
      "away": "Dunlop DKC",
      "hs": 2,
-     "as": 0,
+     "as": 1,
      "rows": [
       {
        "code": "MD",
@@ -729,7 +731,9 @@
        ],
        "away": [
         "Mark Caljouw"
-       ]
+       ],
+       "score": "8-21 15-21",
+       "winner": "away"
       },
       {
        "code": "VE1",
@@ -6332,19 +6336,19 @@
     },
     {
      "pos": 2,
+     "speler": "Mark Caljouw",
+     "e": "5 – 2",
+     "d": "1 – 0",
+     "m": "4 – 3",
+     "tot": "10/15"
+    },
+    {
+     "pos": 3,
      "speler": "Jaymie Laurens",
      "e": "–",
      "d": "5 – 5",
      "m": "5 – 4",
      "tot": "10/19"
-    },
-    {
-     "pos": 3,
-     "speler": "Mark Caljouw",
-     "e": "4 – 2",
-     "d": "1 – 0",
-     "m": "4 – 3",
-     "tot": "9/14"
     },
     {
      "pos": 4,
@@ -6583,10 +6587,10 @@
     {
      "pos": 8,
      "speler": "Dion Hoegen",
-     "e": "2 – 3",
+     "e": "2 – 4",
      "d": "–",
      "m": "0 – 2",
-     "tot": "2/7"
+     "tot": "2/8"
     },
     {
      "pos": 9,
@@ -7218,6 +7222,28 @@
    "speler": [
     {
      "names": [
+      "Mark Caljouw"
+     ],
+     "club": "Dunlop DKC",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-23",
+     "saldo": 19,
+     "res": [
+      {
+       "code": "ME1",
+       "tegen": [
+        "Dion Hoegen"
+       ],
+       "tclub": "Decorette Amersfoort",
+       "w": 1,
+       "score": "21-8 21-15"
+      }
+     ]
+    },
+    {
+     "names": [
       "Iben Bergstein"
      ],
      "club": "BC Drop Shot",
@@ -7261,36 +7287,58 @@
        "score": "21-13 21-14"
       }
      ]
-    },
-    {
-     "names": [
-      "Ruben Jille"
-     ],
-     "club": "Decorette Amersfoort",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-27",
-     "saldo": 15,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Gijs Duijs",
-        "Nagasharan Podala Vengatesh"
-       ],
-       "tclub": "Dunlop DKC",
-       "w": 1,
-       "score": "21-16 21-11"
-      }
-     ]
     }
    ],
    "cats": [
     {
      "code": "HE",
      "label": "Herenenkel",
-     "top": []
+     "top": [
+      {
+       "names": [
+        "Mark Caljouw"
+       ],
+       "club": "Dunlop DKC",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-23",
+       "saldo": 19,
+       "res": [
+        {
+         "code": "ME1",
+         "tegen": [
+          "Dion Hoegen"
+         ],
+         "tclub": "Decorette Amersfoort",
+         "w": 1,
+         "score": "21-8 21-15"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Dion Hoegen"
+       ],
+       "club": "Decorette Amersfoort",
+       "w": 0,
+       "p": 1,
+       "games": "0-2",
+       "punten": "23-42",
+       "saldo": -19,
+       "res": [
+        {
+         "code": "ME1",
+         "tegen": [
+          "Mark Caljouw"
+         ],
+         "tclub": "Dunlop DKC",
+         "w": 0,
+         "score": "8-21 15-21"
+        }
+       ]
+      }
+     ]
     },
     {
      "code": "DE",
@@ -13201,7 +13249,10 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Mark Caljouw",
+   "Dion Hoegen"
+  ]
  },
- "updated": "12-12-2026 20:01"
+ "updated": "12-12-2026 20:05"
 }
