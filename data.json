@@ -107,7 +107,7 @@
   {
    "home": "BC Duinwijck",
    "away": "PK Keukens Roosterse",
-   "hs": 4,
+   "hs": 5,
    "as": 2,
    "rows": [
     {
@@ -200,7 +200,9 @@
      "away": [
       "Rik Hermans",
       "Stefanie Nijsse"
-     ]
+     ],
+     "score": "21-13 21-14",
+     "winner": "home"
     }
    ]
   },
@@ -833,7 +835,7 @@
     {
      "home": "BC Duinwijck",
      "away": "PK Keukens Roosterse",
-     "hs": 4,
+     "hs": 5,
      "as": 2,
      "rows": [
       {
@@ -926,7 +928,9 @@
        "away": [
         "Rik Hermans",
         "Stefanie Nijsse"
-       ]
+       ],
+       "score": "21-13 21-14",
+       "winner": "home"
       }
      ]
     },
@@ -5935,8 +5939,8 @@
      "speler": "Ties van der Lecq",
      "e": "–",
      "d": "7 – 2",
-     "m": "6 – 1",
-     "tot": "13/16"
+     "m": "7 – 1",
+     "tot": "14/17"
     },
     {
      "pos": 2,
@@ -5996,19 +6000,19 @@
     },
     {
      "pos": 9,
+     "speler": "Mette Kool",
+     "e": "2 – 1",
+     "d": "1 – 1",
+     "m": "2 – 0",
+     "tot": "5/7"
+    },
+    {
+     "pos": 10,
      "speler": "Adith Karthikeyan Priya",
      "e": "4 – 0",
      "d": "–",
      "m": "–",
      "tot": "4/4"
-    },
-    {
-     "pos": 10,
-     "speler": "Mette Kool",
-     "e": "2 – 1",
-     "d": "1 – 1",
-     "m": "1 – 0",
-     "tot": "4/6"
     },
     {
      "pos": 11,
@@ -6198,14 +6202,6 @@
     },
     {
      "pos": 10,
-     "speler": "Rik Hermans",
-     "e": "–",
-     "d": "0 – 2",
-     "m": "2 – 1",
-     "tot": "2/5"
-    },
-    {
-     "pos": 11,
      "speler": "Thijs van den Berg",
      "e": "1 – 1",
      "d": "1 – 2",
@@ -6213,12 +6209,20 @@
      "tot": "2/5"
     },
     {
+     "pos": 11,
+     "speler": "Rik Hermans",
+     "e": "–",
+     "d": "0 – 2",
+     "m": "2 – 2",
+     "tot": "2/6"
+    },
+    {
      "pos": 12,
      "speler": "Stefanie Nijsse",
      "e": "0 – 2",
      "d": "–",
-     "m": "2 – 2",
-     "tot": "2/6"
+     "m": "2 – 3",
+     "tot": "2/7"
     },
     {
      "pos": 13,
@@ -7359,34 +7363,34 @@
     },
     {
      "names": [
-      "Kelly van Buiten"
+      "Ties van der Lecq"
      ],
-     "club": "Decorette Amersfoort",
+     "club": "BC Duinwijck",
      "w": 2,
      "p": 2,
      "games": "4-1",
-     "punten": "100-90",
-     "saldo": 10,
+     "punten": "99-80",
+     "saldo": 19,
      "res": [
       {
-       "code": "VD",
+       "code": "MD",
        "tegen": [
-        "Jaymie Laurens",
-        "Lieke van Parys"
+        "Noah Jongen",
+        "Alexander Roovers"
        ],
-       "tclub": "Dunlop DKC",
+       "tclub": "PK Keukens Roosterse",
        "w": 1,
-       "score": "16-21 21-13 21-18"
+       "score": "21-18 15-21 21-14"
       },
       {
-       "code": "GD1",
+       "code": "GD2",
        "tegen": [
-        "Mark Caljouw",
-        "Jaymie Laurens"
+        "Rik Hermans",
+        "Stefanie Nijsse"
        ],
-       "tclub": "Dunlop DKC",
+       "tclub": "PK Keukens Roosterse",
        "w": 1,
-       "score": "21-19 21-19"
+       "score": "21-13 21-14"
       }
      ]
     }
@@ -7696,6 +7700,30 @@
      "code": "GD",
      "label": "Gemengd dubbel",
      "top": [
+      {
+       "names": [
+        "Ties van der Lecq",
+        "Mette Kool"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-27",
+       "saldo": 15,
+       "res": [
+        {
+         "code": "GD2",
+         "tegen": [
+          "Rik Hermans",
+          "Stefanie Nijsse"
+         ],
+         "tclub": "PK Keukens Roosterse",
+         "w": 1,
+         "score": "21-13 21-14"
+        }
+       ]
+      },
       {
        "names": [
         "Ruben Jille",
@@ -13489,7 +13517,12 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Ties van der Lecq",
+   "Mette Kool",
+   "Rik Hermans",
+   "Stefanie Nijsse"
+  ]
  },
- "updated": "12-12-2026 21:15"
+ "updated": "12-12-2026 21:25"
 }
