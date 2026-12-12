@@ -6,7 +6,7 @@
    "home": "Decorette Amersfoort",
    "away": "Dunlop DKC",
    "hs": 2,
-   "as": 2,
+   "as": 3,
    "rows": [
     {
      "code": "MD",
@@ -63,7 +63,9 @@
      ],
      "away": [
       "Nagasharan Podala Vengatesh"
-     ]
+     ],
+     "score": "14-21 13-21",
+     "winner": "away"
     },
     {
      "code": "VE2",
@@ -714,7 +716,7 @@
      "home": "Decorette Amersfoort",
      "away": "Dunlop DKC",
      "hs": 2,
-     "as": 2,
+     "as": 3,
      "rows": [
       {
        "code": "MD",
@@ -771,7 +773,9 @@
        ],
        "away": [
         "Nagasharan Podala Vengatesh"
-       ]
+       ],
+       "score": "14-21 13-21",
+       "winner": "away"
       },
       {
        "code": "VE2",
@@ -5385,12 +5389,12 @@
   },
   {
    "pos": 80,
-   "speler": "Berend van Brenk",
-   "club": "Decorette Amersfoort",
+   "speler": "Nagasharan Podala Vengatesh",
+   "club": "Dunlop DKC",
    "w": 1,
-   "gp": 7,
-   "games": "3 – 12",
-   "punten": "229 – 304"
+   "gp": 5,
+   "games": "2 – 8",
+   "punten": "153 – 195"
   },
   {
    "pos": 81,
@@ -5403,6 +5407,15 @@
   },
   {
    "pos": 82,
+   "speler": "Berend van Brenk",
+   "club": "Decorette Amersfoort",
+   "w": 1,
+   "gp": 8,
+   "games": "3 – 14",
+   "punten": "256 – 346"
+  },
+  {
+   "pos": 83,
    "speler": "Dion Rovers",
    "club": "Velo Badminton",
    "w": 1,
@@ -5411,7 +5424,7 @@
    "punten": "380 – 493"
   },
   {
-   "pos": 83,
+   "pos": 84,
    "speler": "Quinn Jens",
    "club": "FIT Almere",
    "w": 0,
@@ -5420,7 +5433,7 @@
    "punten": "34 – 42"
   },
   {
-   "pos": 84,
+   "pos": 85,
    "speler": "Vincent de Vries",
    "club": "2dA Smashing",
    "w": 0,
@@ -5429,7 +5442,7 @@
    "punten": "33 – 42"
   },
   {
-   "pos": 85,
+   "pos": 86,
    "speler": "Aditi Prabhudesai",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5438,7 +5451,7 @@
    "punten": "28 – 42"
   },
   {
-   "pos": 86,
+   "pos": 87,
    "speler": "Dennis Eversdijk",
    "club": "Velo Badminton",
    "w": 0,
@@ -5447,7 +5460,7 @@
    "punten": "31 – 47"
   },
   {
-   "pos": 87,
+   "pos": 88,
    "speler": "Manon Middendorp",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5456,7 +5469,7 @@
    "punten": "26 – 42"
   },
   {
-   "pos": 88,
+   "pos": 89,
    "speler": "Beau Ritzen",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5465,7 +5478,7 @@
    "punten": "25 – 42"
   },
   {
-   "pos": 89,
+   "pos": 90,
    "speler": "Senna van den Beukel",
    "club": "Velo Badminton",
    "w": 0,
@@ -5474,7 +5487,7 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 90,
+   "pos": 91,
    "speler": "Tess Schwartz",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5483,7 +5496,7 @@
    "punten": "22 – 42"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Liselotte van Balen",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5492,7 +5505,7 @@
    "punten": "89 – 111"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5501,7 +5514,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 93,
+   "pos": 94,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5510,7 +5523,7 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 94,
+   "pos": 95,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5519,7 +5532,7 @@
    "punten": "51 – 84"
   },
   {
-   "pos": 95,
+   "pos": 96,
    "speler": "Chloë Li",
    "club": "Velo Badminton",
    "w": 0,
@@ -5528,7 +5541,7 @@
    "punten": "48 – 84"
   },
   {
-   "pos": 96,
+   "pos": 97,
    "speler": "Djayden Annema",
    "club": "FIT Almere",
    "w": 0,
@@ -5537,7 +5550,7 @@
    "punten": "46 – 84"
   },
   {
-   "pos": 97,
+   "pos": 98,
    "speler": "Lennart Bijkerk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5546,7 +5559,7 @@
    "punten": "44 – 84"
   },
   {
-   "pos": 98,
+   "pos": 99,
    "speler": "Jop de Keijzer",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5555,22 +5568,13 @@
    "punten": "104 – 143"
   },
   {
-   "pos": 99,
+   "pos": 100,
    "speler": "Lien Lammertyn",
    "club": "PK Keukens Roosterse",
    "w": 0,
    "gp": 3,
    "games": "0 – 6",
    "punten": "85 – 126"
-  },
-  {
-   "pos": 100,
-   "speler": "Nagasharan Podala Vengatesh",
-   "club": "Dunlop DKC",
-   "w": 0,
-   "gp": 4,
-   "games": "0 – 8",
-   "punten": "111 – 168"
   },
   {
    "pos": 101,
@@ -5781,8 +5785,9 @@
   "Daphne van den Berg": 5352,
   "Sean Fanseda": 5114,
   "Alexander Roovers": 5360,
-  "Berend van Brenk": 4750,
+  "Nagasharan Podala Vengatesh": 5763,
   "Mandy Duijndam": 5156,
+  "Berend van Brenk": 4750,
   "Dion Rovers": 5076,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
@@ -5801,7 +5806,6 @@
   "Lennart Bijkerk": 4760,
   "Jop de Keijzer": 5777,
   "Lien Lammertyn": 5349,
-  "Nagasharan Podala Vengatesh": 5763,
   "Chloe Tsai": 5085,
   "Maureen Zewald": 5199,
   "Mees Janssen": 5077,
@@ -6420,6 +6424,14 @@
     },
     {
      "pos": 8,
+     "speler": "Nagasharan Podala Vengatesh",
+     "e": "1 – 2",
+     "d": "0 – 2",
+     "m": "–",
+     "tot": "1/5"
+    },
+    {
+     "pos": 9,
      "speler": "Tess Schwartz",
      "e": "0 – 1",
      "d": "–",
@@ -6427,7 +6439,7 @@
      "tot": "0/1"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "speler": "Aditi Prabhudesai",
      "e": "0 – 1",
      "d": "–",
@@ -6435,7 +6447,7 @@
      "tot": "0/1"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Liselotte van Balen",
      "e": "0 – 1",
      "d": "–",
@@ -6443,7 +6455,7 @@
      "tot": "0/2"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "speler": "Nienke van der Werf",
      "e": "0 – 1",
      "d": "–",
@@ -6451,20 +6463,12 @@
      "tot": "0/2"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "speler": "Jop de Keijzer",
      "e": "0 – 1",
      "d": "0 – 1",
      "m": "0 – 1",
      "tot": "0/3"
-    },
-    {
-     "pos": 13,
-     "speler": "Nagasharan Podala Vengatesh",
-     "e": "0 – 2",
-     "d": "0 – 2",
-     "m": "–",
-     "tot": "0/4"
     }
    ]
   },
@@ -6631,10 +6635,10 @@
     {
      "pos": 9,
      "speler": "Berend van Brenk",
-     "e": "1 – 5",
+     "e": "1 – 6",
      "d": "0 – 1",
      "m": "–",
-     "tot": "1/7"
+     "tot": "1/8"
     },
     {
      "pos": 10,
@@ -7353,6 +7357,28 @@
       },
       {
        "names": [
+        "Nagasharan Podala Vengatesh"
+       ],
+       "club": "Dunlop DKC",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-27",
+       "saldo": 15,
+       "res": [
+        {
+         "code": "ME2",
+         "tegen": [
+          "Berend van Brenk"
+         ],
+         "tclub": "Decorette Amersfoort",
+         "w": 1,
+         "score": "21-14 21-13"
+        }
+       ]
+      },
+      {
+       "names": [
         "Dennis Koppen"
        ],
        "club": "FIT Almere",
@@ -7370,28 +7396,6 @@
          "tclub": "2dA Smashing",
          "w": 1,
          "score": "21-17 21-17"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Angus Meldrum"
-       ],
-       "club": "Velo Badminton",
-       "w": 1,
-       "p": 1,
-       "games": "0-0",
-       "punten": "0-0",
-       "saldo": 0,
-       "res": [
-        {
-         "code": "ME1",
-         "tegen": [
-          "Nick Fransman"
-         ],
-         "tclub": "BC Drop Shot",
-         "w": 1,
-         "score": " (opgave)"
         }
        ]
       }
@@ -13375,5 +13379,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 20:25"
+ "updated": "12-12-2026 20:35"
 }
