@@ -183,8 +183,8 @@
   {
    "home": "Velo Badminton",
    "away": "BC Drop Shot",
-   "hs": "",
-   "as": "",
+   "hs": 0,
+   "as": 1,
    "rows": [
     {
      "code": "MD",
@@ -195,7 +195,9 @@
      "away": [
       "Andy Buijk",
       "Wessel van der Aar"
-     ]
+     ],
+     "score": "9-21 21-23",
+     "winner": "away"
     },
     {
      "code": "VD",
@@ -861,8 +863,8 @@
     {
      "home": "Velo Badminton",
      "away": "BC Drop Shot",
-     "hs": "",
-     "as": "",
+     "hs": 0,
+     "as": 1,
      "rows": [
       {
        "code": "MD",
@@ -873,7 +875,9 @@
        "away": [
         "Andy Buijk",
         "Wessel van der Aar"
-       ]
+       ],
+       "score": "9-21 21-23",
+       "winner": "away"
       },
       {
        "code": "VD",
@@ -6177,6 +6181,14 @@
     },
     {
      "pos": 2,
+     "speler": "Andy Buijk",
+     "e": "–",
+     "d": "4 – 1",
+     "m": "3 – 2",
+     "tot": "7/10"
+    },
+    {
+     "pos": 3,
      "speler": "Iben Bergstein",
      "e": "–",
      "d": "3 – 0",
@@ -6184,20 +6196,12 @@
      "tot": "6/6"
     },
     {
-     "pos": 3,
-     "speler": "Andy Buijk",
-     "e": "–",
-     "d": "3 – 1",
-     "m": "3 – 2",
-     "tot": "6/9"
-    },
-    {
      "pos": 4,
      "speler": "Wessel van der Aar",
      "e": "–",
-     "d": "2 – 0",
+     "d": "3 – 0",
      "m": "3 – 3",
-     "tot": "5/8"
+     "tot": "6/9"
     },
     {
      "pos": 5,
@@ -6615,17 +6619,17 @@
      "pos": 3,
      "speler": "Luca Wiechmann",
      "e": "1 – 0",
-     "d": "1 – 2",
+     "d": "1 – 3",
      "m": "0 – 1",
-     "tot": "2/5"
+     "tot": "2/6"
     },
     {
      "pos": 4,
      "speler": "Rens Lagrouw",
      "e": "–",
-     "d": "1 – 8",
+     "d": "1 – 9",
      "m": "1 – 5",
-     "tot": "2/15"
+     "tot": "2/16"
     },
     {
      "pos": 5,
@@ -7226,24 +7230,24 @@
     },
     {
      "names": [
-      "Gijs Duijs"
+      "Andy Buijk"
      ],
-     "club": "Dunlop DKC",
-     "w": 0,
+     "club": "BC Drop Shot",
+     "w": 1,
      "p": 1,
-     "games": "0-2",
-     "punten": "27-42",
-     "saldo": -15,
+     "games": "2-0",
+     "punten": "44-30",
+     "saldo": 14,
      "res": [
       {
        "code": "MD",
        "tegen": [
-        "Ruben Jille",
-        "Ruben Wijnands"
+        "Luca Wiechmann",
+        "Rens Lagrouw"
        ],
-       "tclub": "Decorette Amersfoort",
-       "w": 0,
-       "score": "16-21 11-21"
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-9 23-21"
       }
      ]
     }
@@ -7289,25 +7293,49 @@
       },
       {
        "names": [
-        "Gijs Duijs",
-        "Nagasharan Podala Vengatesh"
+        "Andy Buijk",
+        "Wessel van der Aar"
        ],
-       "club": "Dunlop DKC",
-       "w": 0,
+       "club": "BC Drop Shot",
+       "w": 1,
        "p": 1,
-       "games": "0-2",
-       "punten": "27-42",
-       "saldo": -15,
+       "games": "2-0",
+       "punten": "44-30",
+       "saldo": 14,
        "res": [
         {
          "code": "MD",
          "tegen": [
-          "Ruben Jille",
-          "Ruben Wijnands"
+          "Luca Wiechmann",
+          "Rens Lagrouw"
          ],
-         "tclub": "Decorette Amersfoort",
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-9 23-21"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Luca Wiechmann",
+        "Rens Lagrouw"
+       ],
+       "club": "Velo Badminton",
+       "w": 0,
+       "p": 1,
+       "games": "0-2",
+       "punten": "30-44",
+       "saldo": -14,
+       "res": [
+        {
+         "code": "MD",
+         "tegen": [
+          "Andy Buijk",
+          "Wessel van der Aar"
+         ],
+         "tclub": "BC Drop Shot",
          "w": 0,
-         "score": "16-21 11-21"
+         "score": "9-21 21-23"
         }
        ]
       }
@@ -9217,30 +9245,6 @@
       },
       {
        "names": [
-        "Mark Caljouw",
-        "Jaymie Laurens"
-       ],
-       "club": "Dunlop DKC",
-       "w": 1,
-       "p": 1,
-       "games": "2-0",
-       "punten": "42-25",
-       "saldo": 17,
-       "res": [
-        {
-         "code": "GD1",
-         "tegen": [
-          "Luca Wiechmann",
-          "Amy Tan"
-         ],
-         "tclub": "Velo Badminton",
-         "w": 1,
-         "score": "21-14 21-11"
-        }
-       ]
-      },
-      {
-       "names": [
         "Brian Wassink",
         "Alyssa Tirtosentono"
        ],
@@ -9260,6 +9264,30 @@
          "tclub": "2dA Smashing",
          "w": 1,
          "score": "21-10 21-15"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Mark Caljouw",
+        "Jaymie Laurens"
+       ],
+       "club": "Dunlop DKC",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-25",
+       "saldo": 17,
+       "res": [
+        {
+         "code": "GD1",
+         "tegen": [
+          "Luca Wiechmann",
+          "Amy Tan"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-14 21-11"
         }
        ]
       }
@@ -10187,30 +10215,6 @@
       },
       {
        "names": [
-        "Dyon van Wijlick",
-        "Hristomira Popovska"
-       ],
-       "club": "FIT Almere",
-       "w": 1,
-       "p": 1,
-       "games": "2-0",
-       "punten": "42-29",
-       "saldo": 13,
-       "res": [
-        {
-         "code": "GD2",
-         "tegen": [
-          "Ruben Wijnands",
-          "Shreya Hochscheid"
-         ],
-         "tclub": "Decorette Amersfoort",
-         "w": 1,
-         "score": "21-19 21-10"
-        }
-       ]
-      },
-      {
-       "names": [
         "Sterre Bang",
         "Robin Tabeling"
        ],
@@ -10230,6 +10234,30 @@
          "tclub": "BC Drop Shot",
          "w": 1,
          "score": "21-11 21-18"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Dyon van Wijlick",
+        "Hristomira Popovska"
+       ],
+       "club": "FIT Almere",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-29",
+       "saldo": 13,
+       "res": [
+        {
+         "code": "GD2",
+         "tegen": [
+          "Ruben Wijnands",
+          "Shreya Hochscheid"
+         ],
+         "tclub": "Decorette Amersfoort",
+         "w": 1,
+         "score": "21-19 21-10"
         }
        ]
       }
@@ -13046,10 +13074,14 @@
  "check": {
   "afwijkingen": [
    "Ruben Jille",
+   "Andy Buijk",
    "Ruben Wijnands",
+   "Wessel van der Aar",
    "Gijs Duijs",
+   "Luca Wiechmann",
+   "Rens Lagrouw",
    "Nagasharan Podala Vengatesh"
   ]
  },
- "updated": "12-12-2026 19:35"
+ "updated": "12-12-2026 19:40"
 }
