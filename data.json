@@ -4022,7 +4022,88 @@
      "when": "za 12 dec · 19:00",
      "start": "2026-12-12T19:00:00",
      "loc": "Sporthal Juliana van Stolberghal",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Ruben Jille",
+        "Ruben Wijnands"
+       ],
+       "away": [
+        "Gijs Duijs",
+        "Nagasharan Podala Vengatesh"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Kelly van Buiten",
+        "Renske Kwakkenbos"
+       ],
+       "away": [
+        "Jaymie Laurens",
+        "Lieke van Parys"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Dion Hoegen"
+       ],
+       "away": [
+        "Mark Caljouw"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Anouk van Wijk"
+       ],
+       "away": [
+        "Flora Wang"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Berend van Brenk"
+       ],
+       "away": [
+        "Nagasharan Podala Vengatesh"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Esmeralda van Drunen"
+       ],
+       "away": [
+        "Lieke van Parys"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Ruben Jille",
+        "Kelly van Buiten"
+       ],
+       "away": [
+        "Mark Caljouw",
+        "Jaymie Laurens"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Ruben Wijnands",
+        "Renske Kwakkenbos"
+       ],
+       "away": [
+        "Gijs Duijs",
+        "Flora Wang"
+       ]
+      }
+     ]
     },
     {
      "home": "BC Duinwijck",
@@ -4046,7 +4127,88 @@
      "when": "za 12 dec · 19:00",
      "start": "2026-12-12T19:00:00",
      "loc": "Achterlo",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Robin Tabeling",
+        "Casper Spaans"
+       ],
+       "away": [
+        "Dyon van Wijlick",
+        "Noah Haase"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Maureen Zewald",
+        "Lieke Maes"
+       ],
+       "away": [
+        "Diede Odijk",
+        "Kirsten de Wit"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Marijn Put"
+       ],
+       "away": [
+        "Noah Haase"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Maureen Zewald"
+       ],
+       "away": [
+        "Diede Odijk"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Jonah Quintens"
+       ],
+       "away": [
+        "Dennis Koppen"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Leonie Rovers"
+       ],
+       "away": [
+        "Alida Chen"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Robin Tabeling",
+        "Lieke Maes"
+       ],
+       "away": [
+        "Kirsten de Wit",
+        "Dyon van Wijlick"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Marijn Put",
+        "Leonie Rovers"
+       ],
+       "away": [
+        "Alida Chen",
+        "Dennis Koppen"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -4239,7 +4401,88 @@
     "home": "Decorette Amersfoort",
     "away": "Dunlop DKC",
     "when": "za 12 dec · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Ruben Jille",
+       "Ruben Wijnands"
+      ],
+      "away": [
+       "Gijs Duijs",
+       "Nagasharan Podala Vengatesh"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Kelly van Buiten",
+       "Renske Kwakkenbos"
+      ],
+      "away": [
+       "Jaymie Laurens",
+       "Lieke van Parys"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Dion Hoegen"
+      ],
+      "away": [
+       "Mark Caljouw"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Anouk van Wijk"
+      ],
+      "away": [
+       "Flora Wang"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Berend van Brenk"
+      ],
+      "away": [
+       "Nagasharan Podala Vengatesh"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Esmeralda van Drunen"
+      ],
+      "away": [
+       "Lieke van Parys"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Ruben Jille",
+       "Kelly van Buiten"
+      ],
+      "away": [
+       "Mark Caljouw",
+       "Jaymie Laurens"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Ruben Wijnands",
+       "Renske Kwakkenbos"
+      ],
+      "away": [
+       "Gijs Duijs",
+       "Flora Wang"
+      ]
+     }
+    ]
    },
    {
     "home": "BC Duinwijck",
@@ -4257,7 +4500,88 @@
     "home": "2dA Smashing",
     "away": "FIT Almere",
     "when": "za 12 dec · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Robin Tabeling",
+       "Casper Spaans"
+      ],
+      "away": [
+       "Dyon van Wijlick",
+       "Noah Haase"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Maureen Zewald",
+       "Lieke Maes"
+      ],
+      "away": [
+       "Diede Odijk",
+       "Kirsten de Wit"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Marijn Put"
+      ],
+      "away": [
+       "Noah Haase"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Maureen Zewald"
+      ],
+      "away": [
+       "Diede Odijk"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Jonah Quintens"
+      ],
+      "away": [
+       "Dennis Koppen"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Leonie Rovers"
+      ],
+      "away": [
+       "Alida Chen"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Robin Tabeling",
+       "Lieke Maes"
+      ],
+      "away": [
+       "Kirsten de Wit",
+       "Dyon van Wijlick"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Marijn Put",
+       "Leonie Rovers"
+      ],
+      "away": [
+       "Alida Chen",
+       "Dennis Koppen"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -12634,5 +12958,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "07-12-2026 18:00"
+ "updated": "12-12-2026 18:35"
 }
