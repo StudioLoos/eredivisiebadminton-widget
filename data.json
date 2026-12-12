@@ -6,7 +6,7 @@
    "home": "Decorette Amersfoort",
    "away": "Dunlop DKC",
    "hs": 2,
-   "as": 1,
+   "as": 2,
    "rows": [
     {
      "code": "MD",
@@ -52,7 +52,9 @@
      ],
      "away": [
       "Flora Wang"
-     ]
+     ],
+     "score": "15-21 19-21",
+     "winner": "away"
     },
     {
      "code": "ME2",
@@ -288,7 +290,7 @@
    "home": "2dA Smashing",
    "away": "FIT Almere",
    "hs": 0,
-   "as": 3,
+   "as": 4,
    "rows": [
     {
      "code": "MD",
@@ -352,7 +354,9 @@
      ],
      "away": [
       "Alida Chen"
-     ]
+     ],
+     "score": "16-21 24-26",
+     "winner": "away"
     },
     {
      "code": "GD1",
@@ -706,7 +710,7 @@
      "home": "Decorette Amersfoort",
      "away": "Dunlop DKC",
      "hs": 2,
-     "as": 1,
+     "as": 2,
      "rows": [
       {
        "code": "MD",
@@ -752,7 +756,9 @@
        ],
        "away": [
         "Flora Wang"
-       ]
+       ],
+       "score": "15-21 19-21",
+       "winner": "away"
       },
       {
        "code": "ME2",
@@ -988,7 +994,7 @@
      "home": "2dA Smashing",
      "away": "FIT Almere",
      "hs": 0,
-     "as": 3,
+     "as": 4,
      "rows": [
       {
        "code": "MD",
@@ -1052,7 +1058,9 @@
        ],
        "away": [
         "Alida Chen"
-       ]
+       ],
+       "score": "16-21 24-26",
+       "winner": "away"
       },
       {
        "code": "GD1",
@@ -4667,6 +4675,24 @@
   },
   {
    "pos": 2,
+   "speler": "Alida Chen",
+   "club": "FIT Almere",
+   "w": 12,
+   "gp": 16,
+   "games": "25 – 14",
+   "punten": "749 – 694"
+  },
+  {
+   "pos": 3,
+   "speler": "Flora Wang",
+   "club": "Dunlop DKC",
+   "w": 12,
+   "gp": 17,
+   "games": "27 – 12",
+   "punten": "768 – 650"
+  },
+  {
+   "pos": 4,
    "speler": "Diede Odijk",
    "club": "FIT Almere",
    "w": 12,
@@ -4675,7 +4701,7 @@
    "punten": "876 – 833"
   },
   {
-   "pos": 3,
+   "pos": 5,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
@@ -4684,7 +4710,7 @@
    "punten": "479 – 309"
   },
   {
-   "pos": 4,
+   "pos": 6,
    "speler": "Meerte Loos",
    "club": "BC Duinwijck",
    "w": 11,
@@ -4693,7 +4719,7 @@
    "punten": "501 – 322"
   },
   {
-   "pos": 5,
+   "pos": 7,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 11,
@@ -4702,31 +4728,13 @@
    "punten": "522 – 366"
   },
   {
-   "pos": 6,
+   "pos": 8,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 11,
    "gp": 15,
    "games": "24 – 13",
    "punten": "754 – 660"
-  },
-  {
-   "pos": 7,
-   "speler": "Alida Chen",
-   "club": "FIT Almere",
-   "w": 11,
-   "gp": 15,
-   "games": "23 – 14",
-   "punten": "702 – 654"
-  },
-  {
-   "pos": 8,
-   "speler": "Flora Wang",
-   "club": "Dunlop DKC",
-   "w": 11,
-   "gp": 16,
-   "games": "25 – 12",
-   "punten": "726 – 616"
   },
   {
    "pos": 9,
@@ -5255,9 +5263,9 @@
    "speler": "Leonie Rovers",
    "club": "2dA Smashing",
    "w": 2,
-   "gp": 8,
-   "games": "6 – 14",
-   "punten": "343 – 409"
+   "gp": 9,
+   "games": "6 – 16",
+   "punten": "383 – 456"
   },
   {
    "pos": 68,
@@ -5576,21 +5584,21 @@
   },
   {
    "pos": 103,
-   "speler": "Anouk van Wijk",
-   "club": "Decorette Amersfoort",
-   "w": 0,
-   "gp": 10,
-   "games": "0 – 20",
-   "punten": "261 – 422"
-  },
-  {
-   "pos": 104,
    "speler": "Mees Janssen",
    "club": "Velo Badminton",
    "w": 0,
    "gp": 11,
    "games": "3 – 22",
    "punten": "376 – 508"
+  },
+  {
+   "pos": 104,
+   "speler": "Anouk van Wijk",
+   "club": "Decorette Amersfoort",
+   "w": 0,
+   "gp": 11,
+   "games": "0 – 22",
+   "punten": "295 – 464"
   }
  ],
  "top10": [
@@ -5605,6 +5613,24 @@
   },
   {
    "pos": 2,
+   "speler": "Alida Chen",
+   "club": "FIT Almere",
+   "w": 12,
+   "gp": 16,
+   "games": "25 – 14",
+   "punten": "749 – 694"
+  },
+  {
+   "pos": 3,
+   "speler": "Flora Wang",
+   "club": "Dunlop DKC",
+   "w": 12,
+   "gp": 17,
+   "games": "27 – 12",
+   "punten": "768 – 650"
+  },
+  {
+   "pos": 4,
    "speler": "Diede Odijk",
    "club": "FIT Almere",
    "w": 12,
@@ -5613,7 +5639,7 @@
    "punten": "876 – 833"
   },
   {
-   "pos": 3,
+   "pos": 5,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5622,7 +5648,7 @@
    "punten": "479 – 309"
   },
   {
-   "pos": 4,
+   "pos": 6,
    "speler": "Meerte Loos",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5631,7 +5657,7 @@
    "punten": "501 – 322"
   },
   {
-   "pos": 5,
+   "pos": 7,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5640,31 +5666,13 @@
    "punten": "522 – 366"
   },
   {
-   "pos": 6,
+   "pos": 8,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 11,
    "gp": 15,
    "games": "24 – 13",
    "punten": "754 – 660"
-  },
-  {
-   "pos": 7,
-   "speler": "Alida Chen",
-   "club": "FIT Almere",
-   "w": 11,
-   "gp": 15,
-   "games": "23 – 14",
-   "punten": "702 – 654"
-  },
-  {
-   "pos": 8,
-   "speler": "Flora Wang",
-   "club": "Dunlop DKC",
-   "w": 11,
-   "gp": 16,
-   "games": "25 – 12",
-   "punten": "726 – 616"
   },
   {
    "pos": 9,
@@ -5687,13 +5695,13 @@
  ],
  "ids": {
   "Ties van der Lecq": 3966,
+  "Alida Chen": 4878,
+  "Flora Wang": 5754,
   "Diede Odijk": 4879,
   "Brian Wassink": 3971,
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
   "Kirsten de Wit": 4888,
-  "Alida Chen": 4878,
-  "Flora Wang": 5754,
   "Dyon van Wijlick": 4886,
   "Chloë Mayer": 3978,
   "Dennis Koppen": 4883,
@@ -5788,8 +5796,8 @@
   "Nagasharan Podala Vengatesh": 5763,
   "Chloe Tsai": 5085,
   "Maureen Zewald": 5199,
-  "Anouk van Wijk": 4752,
-  "Mees Janssen": 5077
+  "Mees Janssen": 5077,
+  "Anouk van Wijk": 4752
  },
  "photos": {
   "Alyssa Tirtosentono": "fotos/alyssa-tirtosentono.jpg",
@@ -5981,6 +5989,14 @@
    "rows": [
     {
      "pos": 1,
+     "speler": "Alida Chen",
+     "e": "4 – 2",
+     "d": "2 – 0",
+     "m": "6 – 2",
+     "tot": "12/16"
+    },
+    {
+     "pos": 2,
      "speler": "Diede Odijk",
      "e": "3 – 6",
      "d": "8 – 1",
@@ -5988,19 +6004,11 @@
      "tot": "12/19"
     },
     {
-     "pos": 2,
+     "pos": 3,
      "speler": "Kirsten de Wit",
      "e": "–",
      "d": "7 – 1",
      "m": "4 – 3",
-     "tot": "11/15"
-    },
-    {
-     "pos": 3,
-     "speler": "Alida Chen",
-     "e": "3 – 2",
-     "d": "2 – 0",
-     "m": "6 – 2",
      "tot": "11/15"
     },
     {
@@ -6349,10 +6357,10 @@
     {
      "pos": 1,
      "speler": "Flora Wang",
-     "e": "7 – 1",
+     "e": "8 – 1",
      "d": "1 – 1",
      "m": "3 – 3",
-     "tot": "11/16"
+     "tot": "12/17"
     },
     {
      "pos": 2,
@@ -6522,10 +6530,10 @@
     {
      "pos": 9,
      "speler": "Leonie Rovers",
-     "e": "2 – 4",
+     "e": "2 – 5",
      "d": "0 – 1",
      "m": "0 – 1",
-     "tot": "2/8"
+     "tot": "2/9"
     },
     {
      "pos": 10,
@@ -6647,10 +6655,10 @@
     {
      "pos": 13,
      "speler": "Anouk van Wijk",
-     "e": "0 – 7",
+     "e": "0 – 8",
      "d": "0 – 1",
      "m": "0 – 2",
-     "tot": "0/10"
+     "tot": "0/11"
     }
    ]
   },
@@ -7410,23 +7418,45 @@
       },
       {
        "names": [
-        "Chloe Tsai"
+        "Flora Wang"
        ],
-       "club": "BC Drop Shot",
-       "w": 0,
+       "club": "Dunlop DKC",
+       "w": 1,
        "p": 1,
-       "games": "0-2",
-       "punten": "14-42",
-       "saldo": -28,
+       "games": "2-0",
+       "punten": "42-34",
+       "saldo": 8,
        "res": [
         {
          "code": "VE1",
          "tegen": [
-          "Amy Tan"
+          "Anouk van Wijk"
          ],
-         "tclub": "Velo Badminton",
-         "w": 0,
-         "score": "8-21 6-21"
+         "tclub": "Decorette Amersfoort",
+         "w": 1,
+         "score": "21-15 21-19"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Alida Chen"
+       ],
+       "club": "FIT Almere",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "47-40",
+       "saldo": 7,
+       "res": [
+        {
+         "code": "VE2",
+         "tegen": [
+          "Leonie Rovers"
+         ],
+         "tclub": "2dA Smashing",
+         "w": 1,
+         "score": "21-16 26-24"
         }
        ]
       }
@@ -13338,5 +13368,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 20:10"
+ "updated": "12-12-2026 20:15"
 }
