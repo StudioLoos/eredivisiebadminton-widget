@@ -5,7 +5,7 @@
   {
    "home": "Decorette Amersfoort",
    "away": "Dunlop DKC",
-   "hs": 3,
+   "hs": 4,
    "as": 4,
    "rows": [
     {
@@ -100,7 +100,9 @@
      "away": [
       "Gijs Duijs",
       "Flora Wang"
-     ]
+     ],
+     "score": "21-19 20-22 21-19",
+     "winner": "home"
     }
    ]
   },
@@ -743,7 +745,7 @@
     {
      "home": "Decorette Amersfoort",
      "away": "Dunlop DKC",
-     "hs": 3,
+     "hs": 4,
      "as": 4,
      "rows": [
       {
@@ -838,7 +840,9 @@
        "away": [
         "Gijs Duijs",
         "Flora Wang"
-       ]
+       ],
+       "score": "21-19 20-22 21-19",
+       "winner": "home"
       }
      ]
     },
@@ -4689,13 +4693,13 @@
   {
    "pos": 5,
    "team": "Dunlop DKC",
-   "pts": 33,
-   "gp": 9,
+   "pts": 37,
+   "gp": 10,
    "w": 4,
-   "g": 1,
+   "g": 2,
    "v": 4,
-   "wed": "33 – 39",
-   "games": "83 – 81"
+   "wed": "37 – 43",
+   "games": "93 – 90"
   },
   {
    "pos": 6,
@@ -4711,13 +4715,13 @@
   {
    "pos": 7,
    "team": "Decorette Amersfoort",
-   "pts": 20,
-   "gp": 7,
+   "pts": 24,
+   "gp": 8,
    "w": 2,
-   "g": 1,
+   "g": 2,
    "v": 4,
-   "wed": "20 – 36",
-   "games": "48 – 78"
+   "wed": "24 – 40",
+   "games": "57 – 88"
   },
   {
    "pos": 8,
@@ -4764,9 +4768,9 @@
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 12,
-   "gp": 17,
-   "games": "27 – 12",
-   "punten": "768 – 650"
+   "gp": 18,
+   "games": "28 – 14",
+   "punten": "828 – 712"
   },
   {
    "pos": 5,
@@ -4977,6 +4981,15 @@
   },
   {
    "pos": 28,
+   "speler": "Ruben Wijnands",
+   "club": "Decorette Amersfoort",
+   "w": 7,
+   "gp": 10,
+   "games": "15 – 7",
+   "punten": "425 – 395"
+  },
+  {
+   "pos": 29,
    "speler": "Marijn Put",
    "club": "2dA Smashing",
    "w": 7,
@@ -4985,7 +4998,7 @@
    "punten": "567 – 557"
   },
   {
-   "pos": 29,
+   "pos": 30,
    "speler": "Imke van der Aar",
    "club": "BC Drop Shot",
    "w": 7,
@@ -4994,7 +5007,7 @@
    "punten": "552 – 537"
   },
   {
-   "pos": 30,
+   "pos": 31,
    "speler": "Amy Tan",
    "club": "Velo Badminton",
    "w": 7,
@@ -5003,7 +5016,7 @@
    "punten": "727 – 739"
   },
   {
-   "pos": 31,
+   "pos": 32,
    "speler": "Veda Diemel",
    "club": "Velo Badminton",
    "w": 7,
@@ -5012,7 +5025,7 @@
    "punten": "795 – 891"
   },
   {
-   "pos": 32,
+   "pos": 33,
    "speler": "Joran Kweekel",
    "club": "Dunlop DKC",
    "w": 6,
@@ -5021,7 +5034,7 @@
    "punten": "275 – 198"
   },
   {
-   "pos": 33,
+   "pos": 34,
    "speler": "Jasper Koppen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -5030,22 +5043,13 @@
    "punten": "338 – 276"
   },
   {
-   "pos": 34,
+   "pos": 35,
    "speler": "Freek Golinski",
    "club": "2dA Smashing",
    "w": 6,
    "gp": 7,
    "games": "12 – 5",
    "punten": "332 – 268"
-  },
-  {
-   "pos": 35,
-   "speler": "Ruben Wijnands",
-   "club": "Decorette Amersfoort",
-   "w": 6,
-   "gp": 9,
-   "games": "13 – 6",
-   "punten": "363 – 335"
   },
   {
    "pos": 36,
@@ -5133,9 +5137,9 @@
    "speler": "Gijs Duijs",
    "club": "Dunlop DKC",
    "w": 5,
-   "gp": 15,
-   "games": "13 – 20",
-   "punten": "567 – 621"
+   "gp": 16,
+   "games": "14 – 22",
+   "punten": "627 – 683"
   },
   {
    "pos": 46,
@@ -5202,6 +5206,15 @@
   },
   {
    "pos": 53,
+   "speler": "Renske Kwakkenbos",
+   "club": "Decorette Amersfoort",
+   "w": 3,
+   "gp": 5,
+   "games": "7 – 6",
+   "punten": "249 – 245"
+  },
+  {
+   "pos": 54,
    "speler": "Vihaan Shah",
    "club": "PK Keukens Roosterse",
    "w": 3,
@@ -5210,7 +5223,7 @@
    "punten": "341 – 323"
   },
   {
-   "pos": 54,
+   "pos": 55,
    "speler": "Jonah Quintens",
    "club": "2dA Smashing",
    "w": 3,
@@ -5219,7 +5232,7 @@
    "punten": "266 – 277"
   },
   {
-   "pos": 55,
+   "pos": 56,
    "speler": "Shreya Hochscheid",
    "club": "Decorette Amersfoort",
    "w": 3,
@@ -5228,7 +5241,7 @@
    "punten": "343 – 359"
   },
   {
-   "pos": 56,
+   "pos": 57,
    "speler": "Nick Fransman",
    "club": "BC Drop Shot",
    "w": 3,
@@ -5237,7 +5250,7 @@
    "punten": "362 – 412"
   },
   {
-   "pos": 57,
+   "pos": 58,
    "speler": "Thomas Sibbald",
    "club": "Dunlop DKC",
    "w": 3,
@@ -5246,7 +5259,7 @@
    "punten": "555 – 636"
   },
   {
-   "pos": 58,
+   "pos": 59,
    "speler": "Marcello Kausemann",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5255,22 +5268,13 @@
    "punten": "135 – 113"
   },
   {
-   "pos": 59,
+   "pos": 60,
    "speler": "Imka Putrama Arlin",
    "club": "Decorette Amersfoort",
    "w": 2,
    "gp": 4,
    "games": "6 – 5",
    "punten": "196 – 207"
-  },
-  {
-   "pos": 60,
-   "speler": "Renske Kwakkenbos",
-   "club": "Decorette Amersfoort",
-   "w": 2,
-   "gp": 4,
-   "games": "5 – 5",
-   "punten": "187 – 185"
   },
   {
    "pos": 61,
@@ -5702,9 +5706,9 @@
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 12,
-   "gp": 17,
-   "games": "27 – 12",
-   "punten": "768 – 650"
+   "gp": 18,
+   "games": "28 – 14",
+   "punten": "828 – 712"
   },
   {
    "pos": 5,
@@ -5789,6 +5793,7 @@
   "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
   "Debora Jille": 3975,
+  "Ruben Wijnands": 4749,
   "Marijn Put": 5204,
   "Imke van der Aar": 5159,
   "Amy Tan": 5073,
@@ -5796,7 +5801,6 @@
   "Joran Kweekel": 5757,
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
-  "Ruben Wijnands": 4749,
   "Wessel van der Aar": 5153,
   "Lars Kros": 5151,
   "Lieke van Parys": 5753,
@@ -5814,6 +5818,7 @@
   "Lieke Maes": 5198,
   "Brandon Bessem": 5155,
   "Florentine Schoffski": 5339,
+  "Renske Kwakkenbos": 4777,
   "Vihaan Shah": 5345,
   "Jonah Quintens": 5203,
   "Shreya Hochscheid": 4759,
@@ -5821,7 +5826,6 @@
   "Thomas Sibbald": 5759,
   "Marcello Kausemann": 5337,
   "Imka Putrama Arlin": 4762,
-  "Renske Kwakkenbos": 4777,
   "Thijs van den Berg": 5343,
   "Rik Hermans": 5342,
   "Luca Wiechmann": 5080,
@@ -6427,8 +6431,8 @@
      "speler": "Flora Wang",
      "e": "8 – 1",
      "d": "1 – 1",
-     "m": "3 – 3",
-     "tot": "12/17"
+     "m": "3 – 4",
+     "tot": "12/18"
     },
     {
      "pos": 2,
@@ -6467,8 +6471,8 @@
      "speler": "Gijs Duijs",
      "e": "–",
      "d": "2 – 6",
-     "m": "3 – 4",
-     "tot": "5/15"
+     "m": "3 – 5",
+     "tot": "5/16"
     },
     {
      "pos": 7,
@@ -6645,8 +6649,8 @@
      "speler": "Ruben Wijnands",
      "e": "–",
      "d": "6 – 0",
-     "m": "0 – 3",
-     "tot": "6/9"
+     "m": "1 – 3",
+     "tot": "7/10"
     },
     {
      "pos": 4,
@@ -6658,6 +6662,14 @@
     },
     {
      "pos": 5,
+     "speler": "Renske Kwakkenbos",
+     "e": "–",
+     "d": "2 – 1",
+     "m": "1 – 1",
+     "tot": "3/5"
+    },
+    {
+     "pos": 6,
      "speler": "Shreya Hochscheid",
      "e": "–",
      "d": "2 – 2",
@@ -6665,19 +6677,11 @@
      "tot": "3/7"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "speler": "Imka Putrama Arlin",
      "e": "1 – 1",
      "d": "0 – 1",
      "m": "1 – 0",
-     "tot": "2/4"
-    },
-    {
-     "pos": 7,
-     "speler": "Renske Kwakkenbos",
-     "e": "–",
-     "d": "2 – 1",
-     "m": "0 – 1",
      "tot": "2/4"
     },
     {
@@ -7314,7 +7318,7 @@
   {
    "round": "Speelronde 9",
    "date": "12 december",
-   "voorlopig": true,
+   "voorlopig": false,
    "speler": [
     {
      "names": [
@@ -13539,5 +13543,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 21:44"
+ "updated": "12-12-2026 22:00"
 }
