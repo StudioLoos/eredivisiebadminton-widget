@@ -4716,10 +4716,10 @@
    "pos": 1,
    "speler": "Ties van der Lecq",
    "club": "BC Duinwijck",
-   "w": 13,
-   "gp": 16,
-   "games": "27 – 8",
-   "punten": "694 – 523"
+   "w": 14,
+   "gp": 17,
+   "games": "29 – 8",
+   "punten": "736 – 550"
   },
   {
    "pos": 2,
@@ -5065,6 +5065,15 @@
   },
   {
    "pos": 40,
+   "speler": "Mette Kool",
+   "club": "BC Duinwijck",
+   "w": 5,
+   "gp": 7,
+   "games": "11 – 5",
+   "punten": "317 – 267"
+  },
+  {
+   "pos": 41,
    "speler": "Xenia Koelmel",
    "club": "PK Keukens Roosterse",
    "w": 5,
@@ -5073,7 +5082,7 @@
    "punten": "459 – 460"
   },
   {
-   "pos": 41,
+   "pos": 42,
    "speler": "Sterre Bang",
    "club": "2dA Smashing",
    "w": 5,
@@ -5082,7 +5091,7 @@
    "punten": "441 – 405"
   },
   {
-   "pos": 42,
+   "pos": 43,
    "speler": "Flore Vandenhoucke",
    "club": "PK Keukens Roosterse",
    "w": 5,
@@ -5091,7 +5100,7 @@
    "punten": "459 – 486"
   },
   {
-   "pos": 43,
+   "pos": 44,
    "speler": "Gijs Duijs",
    "club": "Dunlop DKC",
    "w": 5,
@@ -5100,7 +5109,7 @@
    "punten": "567 – 621"
   },
   {
-   "pos": 44,
+   "pos": 45,
    "speler": "Adith Karthikeyan Priya",
    "club": "BC Duinwijck",
    "w": 4,
@@ -5109,7 +5118,7 @@
    "punten": "168 – 101"
   },
   {
-   "pos": 45,
+   "pos": 46,
    "speler": "Hristomira Popovska",
    "club": "FIT Almere",
    "w": 4,
@@ -5118,22 +5127,13 @@
    "punten": "220 – 172"
   },
   {
-   "pos": 46,
+   "pos": 47,
    "speler": "Clara Lassaux",
    "club": "BC Drop Shot",
    "w": 4,
    "gp": 6,
    "games": "9 – 5",
    "punten": "266 – 227"
-  },
-  {
-   "pos": 47,
-   "speler": "Mette Kool",
-   "club": "BC Duinwijck",
-   "w": 4,
-   "gp": 6,
-   "games": "9 – 5",
-   "punten": "275 – 240"
   },
   {
    "pos": 48,
@@ -5254,15 +5254,6 @@
   },
   {
    "pos": 61,
-   "speler": "Rik Hermans",
-   "club": "PK Keukens Roosterse",
-   "w": 2,
-   "gp": 5,
-   "games": "4 – 7",
-   "punten": "198 – 211"
-  },
-  {
-   "pos": 62,
    "speler": "Thijs van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5271,7 +5262,7 @@
    "punten": "184 – 217"
   },
   {
-   "pos": 63,
+   "pos": 62,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
@@ -5280,13 +5271,22 @@
    "punten": "192 – 241"
   },
   {
-   "pos": 64,
-   "speler": "Stefanie Nijsse",
+   "pos": 63,
+   "speler": "Rik Hermans",
    "club": "PK Keukens Roosterse",
    "w": 2,
    "gp": 6,
    "games": "4 – 9",
-   "punten": "215 – 254"
+   "punten": "225 – 253"
+  },
+  {
+   "pos": 64,
+   "speler": "Stefanie Nijsse",
+   "club": "PK Keukens Roosterse",
+   "w": 2,
+   "gp": 7,
+   "games": "4 – 11",
+   "punten": "242 – 296"
   },
   {
    "pos": 65,
@@ -5654,10 +5654,10 @@
    "pos": 1,
    "speler": "Ties van der Lecq",
    "club": "BC Duinwijck",
-   "w": 13,
-   "gp": 16,
-   "games": "27 – 8",
-   "punten": "694 – 523"
+   "w": 14,
+   "gp": 17,
+   "games": "29 – 8",
+   "punten": "736 – 550"
   },
   {
    "pos": 2,
@@ -5781,6 +5781,7 @@
   "Lars Kros": 5151,
   "Lieke van Parys": 5753,
   "Noah Jongen": 5344,
+  "Mette Kool": 3965,
   "Xenia Koelmel": 5348,
   "Sterre Bang": 5197,
   "Flore Vandenhoucke": 5340,
@@ -5788,7 +5789,6 @@
   "Adith Karthikeyan Priya": 3972,
   "Hristomira Popovska": 4866,
   "Clara Lassaux": 5158,
-  "Mette Kool": 3965,
   "Esmeralda van Drunen": 4757,
   "Novi Wieland": 3976,
   "Lieke Maes": 5198,
@@ -5802,9 +5802,9 @@
   "Marcello Kausemann": 5337,
   "Imka Putrama Arlin": 4762,
   "Renske Kwakkenbos": 4777,
-  "Rik Hermans": 5342,
   "Thijs van den Berg": 5343,
   "Luca Wiechmann": 5080,
+  "Rik Hermans": 5342,
   "Stefanie Nijsse": 5354,
   "Casper Spaans": 5205,
   "Dion Hoegen": 4747,
@@ -13517,12 +13517,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Ties van der Lecq",
-   "Mette Kool",
-   "Rik Hermans",
-   "Stefanie Nijsse"
-  ]
+  "afwijkingen": []
  },
- "updated": "12-12-2026 21:25"
+ "updated": "12-12-2026 21:30"
 }
