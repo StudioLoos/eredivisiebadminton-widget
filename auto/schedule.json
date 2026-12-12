@@ -255,7 +255,7 @@
 "start": "2026-12-12T19:00:00",
 "home": "Velo Badminton",
 "away": "BC Drop Shot",
-"lineup": false,
+"lineup": true,
 "done_at": null
 },
 {

@@ -4119,7 +4119,77 @@
      "when": "za 12 dec · 19:00",
      "start": "2026-12-12T19:00:00",
      "loc": "VELO hal",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Luca Wiechmann",
+        "Rens Lagrouw"
+       ],
+       "away": [
+        "Andy Buijk",
+        "Wessel van der Aar"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ],
+       "away": [
+        "Imke van der Aar",
+        "Iben Bergstein"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Angus Meldrum"
+       ],
+       "away": [
+        "Nick Fransman"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Amy Tan"
+       ],
+       "away": [
+        "Chloe Tsai"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Mees Janssen"
+       ],
+       "away": [
+        "Lars Kros"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Veda Diemel"
+       ],
+       "away": [
+        "Tammi van Wonterghem"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Luca Wiechmann",
+        "Amy Tan"
+       ],
+       "away": [
+        "Brandon Bessem",
+        "Iben Bergstein"
+       ]
+      }
+     ]
     },
     {
      "home": "2dA Smashing",
@@ -4494,7 +4564,77 @@
     "home": "Velo Badminton",
     "away": "BC Drop Shot",
     "when": "za 12 dec · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Luca Wiechmann",
+       "Rens Lagrouw"
+      ],
+      "away": [
+       "Andy Buijk",
+       "Wessel van der Aar"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Myke Halkema",
+       "Veda Diemel"
+      ],
+      "away": [
+       "Imke van der Aar",
+       "Iben Bergstein"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Angus Meldrum"
+      ],
+      "away": [
+       "Nick Fransman"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Amy Tan"
+      ],
+      "away": [
+       "Chloe Tsai"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Mees Janssen"
+      ],
+      "away": [
+       "Lars Kros"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Veda Diemel"
+      ],
+      "away": [
+       "Tammi van Wonterghem"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Luca Wiechmann",
+       "Amy Tan"
+      ],
+      "away": [
+       "Brandon Bessem",
+       "Iben Bergstein"
+      ]
+     }
+    ]
    },
    {
     "home": "2dA Smashing",
@@ -12958,5 +13098,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 18:35"
+ "updated": "12-12-2026 18:40"
 }
