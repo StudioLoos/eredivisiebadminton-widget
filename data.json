@@ -4533,7 +4533,88 @@
      "when": "za 19 dec · 19:00",
      "start": "2026-12-19T19:00:00",
      "loc": "Albertzaal",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Noah Jongen",
+        "Marcello Kausemann"
+       ],
+       "away": [
+        "Luca Wiechmann",
+        "Rens Lagrouw"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Iris van Leijsen",
+        "Florentine Schoffski"
+       ],
+       "away": [
+        "Myke Halkema",
+        "Veda Diemel"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Vihaan Shah"
+       ],
+       "away": [
+        "Angus Meldrum"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Stefanie Nijsse"
+       ],
+       "away": [
+        "Amy Tan"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Sander Prenen"
+       ],
+       "away": [
+        "Mees Janssen"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Daphne van den Berg"
+       ],
+       "away": [
+        "Veda Diemel"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Marcello Kausemann",
+        "Iris van Leijsen"
+       ],
+       "away": [
+        "Dion Rovers",
+        "Myke Halkema"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Noah Jongen",
+        "Stefanie Nijsse"
+       ],
+       "away": [
+        "Angus Meldrum",
+        "Amy Tan"
+       ]
+      }
+     ]
     },
     {
      "home": "Dunlop DKC",
@@ -4618,7 +4699,7 @@
         "Liselotte van Balen"
        ],
        "away": [
-        "Aram Mahmoud",
+        "Ties van der Lecq",
         "Florine Wille"
        ]
       }
@@ -4872,7 +4953,88 @@
     "home": "PK Keukens Roosterse",
     "away": "Velo Badminton",
     "when": "za 19 dec · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Noah Jongen",
+       "Marcello Kausemann"
+      ],
+      "away": [
+       "Luca Wiechmann",
+       "Rens Lagrouw"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Iris van Leijsen",
+       "Florentine Schoffski"
+      ],
+      "away": [
+       "Myke Halkema",
+       "Veda Diemel"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Vihaan Shah"
+      ],
+      "away": [
+       "Angus Meldrum"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Stefanie Nijsse"
+      ],
+      "away": [
+       "Amy Tan"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Sander Prenen"
+      ],
+      "away": [
+       "Mees Janssen"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Daphne van den Berg"
+      ],
+      "away": [
+       "Veda Diemel"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Marcello Kausemann",
+       "Iris van Leijsen"
+      ],
+      "away": [
+       "Dion Rovers",
+       "Myke Halkema"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Noah Jongen",
+       "Stefanie Nijsse"
+      ],
+      "away": [
+       "Angus Meldrum",
+       "Amy Tan"
+      ]
+     }
+    ]
    },
    {
     "home": "Dunlop DKC",
@@ -4955,7 +5117,7 @@
        "Liselotte van Balen"
       ],
       "away": [
-       "Aram Mahmoud",
+       "Ties van der Lecq",
        "Florine Wille"
       ]
      }
@@ -13867,5 +14029,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 18:35"
+ "updated": "19-12-2026 18:40"
 }
