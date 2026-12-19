@@ -108,7 +108,7 @@
    "home": "PK Keukens Roosterse",
    "away": "Velo Badminton",
    "hs": 3,
-   "as": 0,
+   "as": 3,
    "rows": [
     {
      "code": "MD",
@@ -154,7 +154,9 @@
      ],
      "away": [
       "Amy Tan"
-     ]
+     ],
+     "score": "15-21 14-21",
+     "winner": "away"
     },
     {
      "code": "ME2",
@@ -163,7 +165,9 @@
      ],
      "away": [
       "Mees Janssen"
-     ]
+     ],
+     "score": "14-21 18-21",
+     "winner": "away"
     },
     {
      "code": "VE2",
@@ -172,7 +176,9 @@
      ],
      "away": [
       "Veda Diemel"
-     ]
+     ],
+     "score": "19-21 11-21",
+     "winner": "away"
     },
     {
      "code": "GD1",
@@ -776,7 +782,7 @@
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
      "hs": 3,
-     "as": 0,
+     "as": 3,
      "rows": [
       {
        "code": "MD",
@@ -822,7 +828,9 @@
        ],
        "away": [
         "Amy Tan"
-       ]
+       ],
+       "score": "15-21 14-21",
+       "winner": "away"
       },
       {
        "code": "ME2",
@@ -831,7 +839,9 @@
        ],
        "away": [
         "Mees Janssen"
-       ]
+       ],
+       "score": "14-21 18-21",
+       "winner": "away"
       },
       {
        "code": "VE2",
@@ -840,7 +850,9 @@
        ],
        "away": [
         "Veda Diemel"
-       ]
+       ],
+       "score": "19-21 11-21",
+       "winner": "away"
       },
       {
        "code": "GD1",
@@ -6483,10 +6495,10 @@
     {
      "pos": 12,
      "speler": "Stefanie Nijsse",
-     "e": "0 – 2",
+     "e": "0 – 3",
      "d": "–",
      "m": "2 – 3",
-     "tot": "2/7"
+     "tot": "2/8"
     },
     {
      "pos": 13,
@@ -6499,18 +6511,18 @@
     {
      "pos": 14,
      "speler": "Sander Prenen",
-     "e": "1 – 0",
+     "e": "1 – 1",
      "d": "–",
      "m": "0 – 1",
-     "tot": "1/2"
+     "tot": "1/3"
     },
     {
      "pos": 15,
      "speler": "Daphne van den Berg",
-     "e": "1 – 0",
+     "e": "1 – 1",
      "d": "0 – 1",
      "m": "–",
-     "tot": "1/2"
+     "tot": "1/3"
     },
     {
      "pos": 16,
@@ -6980,18 +6992,18 @@
     {
      "pos": 1,
      "speler": "Amy Tan",
-     "e": "6 – 3",
+     "e": "7 – 3",
      "d": "–",
      "m": "1 – 8",
-     "tot": "7/18"
+     "tot": "8/19"
     },
     {
      "pos": 2,
      "speler": "Veda Diemel",
-     "e": "6 – 4",
+     "e": "7 – 4",
      "d": "1 – 10",
      "m": "–",
-     "tot": "7/21"
+     "tot": "8/22"
     },
     {
      "pos": 3,
@@ -7035,6 +7047,14 @@
     },
     {
      "pos": 8,
+     "speler": "Mees Janssen",
+     "e": "1 – 5",
+     "d": "0 – 5",
+     "m": "0 – 2",
+     "tot": "1/13"
+    },
+    {
+     "pos": 9,
      "speler": "Senna van den Beukel",
      "e": "–",
      "d": "0 – 1",
@@ -7042,7 +7062,7 @@
      "tot": "0/1"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "speler": "Dennis Eversdijk",
      "e": "0 – 1",
      "d": "–",
@@ -7050,20 +7070,12 @@
      "tot": "0/1"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Chloë Li",
      "e": "0 – 1",
      "d": "–",
      "m": "0 – 1",
      "tot": "0/2"
-    },
-    {
-     "pos": 11,
-     "speler": "Mees Janssen",
-     "e": "0 – 5",
-     "d": "0 – 5",
-     "m": "0 – 2",
-     "tot": "0/12"
     }
    ]
   }
@@ -7758,9 +7770,31 @@
       },
       {
        "names": [
-        "Tammi van Wonterghem"
+        "Amy Tan"
        ],
-       "club": "BC Drop Shot",
+       "club": "Velo Badminton",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-29",
+       "saldo": 13,
+       "res": [
+        {
+         "code": "VE1",
+         "tegen": [
+          "Stefanie Nijsse"
+         ],
+         "tclub": "PK Keukens Roosterse",
+         "w": 1,
+         "score": "21-15 21-14"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Veda Diemel"
+       ],
+       "club": "Velo Badminton",
        "w": 1,
        "p": 1,
        "games": "2-0",
@@ -7770,33 +7804,11 @@
         {
          "code": "VE2",
          "tegen": [
-          "Maureen Zewald"
+          "Daphne van den Berg"
          ],
-         "tclub": "2dA Smashing",
+         "tclub": "PK Keukens Roosterse",
          "w": 1,
          "score": "21-19 21-11"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Florine Wille"
-       ],
-       "club": "BC Duinwijck",
-       "w": 1,
-       "p": 1,
-       "games": "2-0",
-       "punten": "42-37",
-       "saldo": 5,
-       "res": [
-        {
-         "code": "VE2",
-         "tegen": [
-          "Aditi Prabhudesai"
-         ],
-         "tclub": "Dunlop DKC",
-         "w": 1,
-         "score": "21-19 21-18"
         }
        ]
       }
@@ -14262,7 +14274,14 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Amy Tan",
+   "Veda Diemel",
+   "Stefanie Nijsse",
+   "Sander Prenen",
+   "Daphne van den Berg",
+   "Mees Janssen"
+  ]
  },
- "updated": "19-12-2026 20:55"
+ "updated": "19-12-2026 21:05"
 }
