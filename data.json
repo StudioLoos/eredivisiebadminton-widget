@@ -198,7 +198,7 @@
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
    "hs": 1,
-   "as": 3,
+   "as": 4,
    "rows": [
     {
      "code": "MD",
@@ -244,7 +244,9 @@
      ],
      "away": [
       "Chloë Mayer"
-     ]
+     ],
+     "score": "11-21 4-21",
+     "winner": "away"
     },
     {
      "code": "ME2",
@@ -858,7 +860,7 @@
      "home": "Dunlop DKC",
      "away": "BC Duinwijck",
      "hs": 1,
-     "as": 3,
+     "as": 4,
      "rows": [
       {
        "code": "MD",
@@ -904,7 +906,9 @@
        ],
        "away": [
         "Chloë Mayer"
-       ]
+       ],
+       "score": "11-21 4-21",
+       "winner": "away"
       },
       {
        "code": "ME2",
@@ -6184,6 +6188,14 @@
     },
     {
      "pos": 2,
+     "speler": "Chloë Mayer",
+     "e": "11 – 0",
+     "d": "1 – 1",
+     "m": "–",
+     "tot": "12/13"
+    },
+    {
+     "pos": 3,
      "speler": "Brian Wassink",
      "e": "–",
      "d": "5 – 0",
@@ -6191,19 +6203,11 @@
      "tot": "11/11"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "speler": "Meerte Loos",
      "e": "–",
      "d": "5 – 1",
      "m": "6 – 0",
-     "tot": "11/12"
-    },
-    {
-     "pos": 4,
-     "speler": "Chloë Mayer",
-     "e": "10 – 0",
-     "d": "1 – 1",
-     "m": "–",
      "tot": "11/12"
     },
     {
@@ -6725,10 +6729,10 @@
     {
      "pos": 10,
      "speler": "Tess Schwartz",
-     "e": "0 – 1",
+     "e": "0 – 2",
      "d": "–",
      "m": "–",
-     "tot": "0/1"
+     "tot": "0/2"
     },
     {
      "pos": 11,
@@ -7702,6 +7706,28 @@
      "top": [
       {
        "names": [
+        "Chloë Mayer"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-15",
+       "saldo": 27,
+       "res": [
+        {
+         "code": "VE1",
+         "tegen": [
+          "Tess Schwartz"
+         ],
+         "tclub": "Dunlop DKC",
+         "w": 1,
+         "score": "21-11 21-4"
+        }
+       ]
+      },
+      {
+       "names": [
         "Florine Wille"
        ],
        "club": "BC Duinwijck",
@@ -7741,28 +7767,6 @@
          "tclub": "BC Drop Shot",
          "w": 1,
          "score": "21-23 21-19 21-19"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Mandy Duijndam"
-       ],
-       "club": "BC Drop Shot",
-       "w": 0,
-       "p": 1,
-       "games": "1-2",
-       "punten": "61-63",
-       "saldo": -2,
-       "res": [
-        {
-         "code": "VE1",
-         "tegen": [
-          "Inger Pothuizen"
-         ],
-         "tclub": "2dA Smashing",
-         "w": 0,
-         "score": "23-21 19-21 19-21"
         }
        ]
       }
@@ -14179,7 +14183,10 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Chloë Mayer",
+   "Tess Schwartz"
+  ]
  },
- "updated": "19-12-2026 20:31"
+ "updated": "19-12-2026 20:50"
 }
