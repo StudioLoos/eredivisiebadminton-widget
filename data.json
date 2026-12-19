@@ -97,7 +97,7 @@
   {
    "home": "PK Keukens Roosterse",
    "away": "Velo Badminton",
-   "hs": 1,
+   "hs": 2,
    "as": 0,
    "rows": [
     {
@@ -122,7 +122,9 @@
      "away": [
       "Myke Halkema",
       "Veda Diemel"
-     ]
+     ],
+     "score": "15-21 21-16 21-9",
+     "winner": "home"
     },
     {
      "code": "ME1",
@@ -188,7 +190,7 @@
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
    "hs": 1,
-   "as": 0,
+   "as": 1,
    "rows": [
     {
      "code": "MD",
@@ -199,7 +201,9 @@
      "away": [
       "Ties van der Lecq",
       "Timo Stoffelen"
-     ]
+     ],
+     "score": "21-16 26-28 12-21",
+     "winner": "away"
     },
     {
      "code": "VD",
@@ -741,7 +745,7 @@
     {
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
-     "hs": 1,
+     "hs": 2,
      "as": 0,
      "rows": [
       {
@@ -766,7 +770,9 @@
        "away": [
         "Myke Halkema",
         "Veda Diemel"
-       ]
+       ],
+       "score": "15-21 21-16 21-9",
+       "winner": "home"
       },
       {
        "code": "ME1",
@@ -832,7 +838,7 @@
      "home": "Dunlop DKC",
      "away": "BC Duinwijck",
      "hs": 1,
-     "as": 0,
+     "as": 1,
      "rows": [
       {
        "code": "MD",
@@ -843,7 +849,9 @@
        "away": [
         "Ties van der Lecq",
         "Timo Stoffelen"
-       ]
+       ],
+       "score": "21-16 26-28 12-21",
+       "winner": "away"
       },
       {
        "code": "VD",
@@ -6136,9 +6144,9 @@
      "pos": 1,
      "speler": "Ties van der Lecq",
      "e": "–",
-     "d": "7 – 2",
+     "d": "8 – 2",
      "m": "7 – 1",
-     "tot": "14/17"
+     "tot": "15/18"
     },
     {
      "pos": 2,
@@ -6184,9 +6192,9 @@
      "pos": 7,
      "speler": "Timo Stoffelen",
      "e": "4 – 3",
-     "d": "3 – 2",
+     "d": "4 – 2",
      "m": "1 – 1",
-     "tot": "8/14"
+     "tot": "9/15"
     },
     {
      "pos": 8,
@@ -6328,19 +6336,19 @@
    "rows": [
     {
      "pos": 1,
+     "speler": "Iris van Leijsen",
+     "e": "0 – 1",
+     "d": "5 – 6",
+     "m": "4 – 5",
+     "tot": "9/21"
+    },
+    {
+     "pos": 2,
      "speler": "Ade Resky Dwicahyo",
      "e": "4 – 0",
      "d": "4 – 0",
      "m": "–",
      "tot": "8/8"
-    },
-    {
-     "pos": 2,
-     "speler": "Iris van Leijsen",
-     "e": "0 – 1",
-     "d": "4 – 6",
-     "m": "4 – 5",
-     "tot": "8/20"
     },
     {
      "pos": 3,
@@ -6378,9 +6386,9 @@
      "pos": 7,
      "speler": "Florentine Schoffski",
      "e": "3 – 0",
-     "d": "0 – 1",
+     "d": "1 – 1",
      "m": "–",
-     "tot": "3/4"
+     "tot": "4/5"
     },
     {
      "pos": 8,
@@ -6620,9 +6628,9 @@
      "pos": 3,
      "speler": "Mark Caljouw",
      "e": "5 – 2",
-     "d": "1 – 0",
+     "d": "1 – 1",
      "m": "4 – 4",
-     "tot": "10/16"
+     "tot": "10/17"
     },
     {
      "pos": 4,
@@ -6644,9 +6652,9 @@
      "pos": 6,
      "speler": "Gijs Duijs",
      "e": "–",
-     "d": "2 – 6",
+     "d": "2 – 7",
      "m": "3 – 5",
-     "tot": "5/16"
+     "tot": "5/17"
     },
     {
      "pos": 7,
@@ -6923,9 +6931,9 @@
      "pos": 2,
      "speler": "Veda Diemel",
      "e": "6 – 4",
-     "d": "1 – 9",
+     "d": "1 – 10",
      "m": "–",
-     "tot": "7/20"
+     "tot": "7/21"
     },
     {
      "pos": 3,
@@ -6955,9 +6963,9 @@
      "pos": 6,
      "speler": "Myke Halkema",
      "e": "–",
-     "d": "1 – 9",
+     "d": "1 – 10",
      "m": "1 – 9",
-     "tot": "2/20"
+     "tot": "2/21"
     },
     {
      "pos": 7,
@@ -7629,25 +7637,25 @@
       },
       {
        "names": [
-        "Robin Tabeling",
-        "Casper Spaans"
+        "Ties van der Lecq",
+        "Timo Stoffelen"
        ],
-       "club": "2dA Smashing",
-       "w": 0,
+       "club": "BC Duinwijck",
+       "w": 1,
        "p": 1,
-       "games": "0-2",
-       "punten": "39-44",
-       "saldo": -5,
+       "games": "2-1",
+       "punten": "65-59",
+       "saldo": 6,
        "res": [
         {
          "code": "MD",
          "tegen": [
-          "Wessel van der Aar",
-          "Andy Buijk"
+          "Mark Caljouw",
+          "Gijs Duijs"
          ],
-         "tclub": "BC Drop Shot",
-         "w": 0,
-         "score": "21-23 18-21"
+         "tclub": "Dunlop DKC",
+         "w": 1,
+         "score": "16-21 28-26 21-12"
         }
        ]
       }
@@ -7683,6 +7691,30 @@
       },
       {
        "names": [
+        "Iris van Leijsen",
+        "Florentine Schoffski"
+       ],
+       "club": "PK Keukens Roosterse",
+       "w": 1,
+       "p": 1,
+       "games": "2-1",
+       "punten": "57-46",
+       "saldo": 11,
+       "res": [
+        {
+         "code": "VD",
+         "tegen": [
+          "Myke Halkema",
+          "Veda Diemel"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "15-21 21-16 21-9"
+        }
+       ]
+      },
+      {
+       "names": [
         "Jaymie Laurens",
         "Liselotte van Balen"
        ],
@@ -7702,30 +7734,6 @@
          "tclub": "BC Duinwijck",
          "w": 1,
          "score": "21-17 14-21 21-18"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Chloë Mayer",
-        "Novi Wieland"
-       ],
-       "club": "BC Duinwijck",
-       "w": 0,
-       "p": 1,
-       "games": "1-2",
-       "punten": "56-56",
-       "saldo": 0,
-       "res": [
-        {
-         "code": "VD",
-         "tegen": [
-          "Jaymie Laurens",
-          "Liselotte van Balen"
-         ],
-         "tclub": "Dunlop DKC",
-         "w": 0,
-         "score": "17-21 21-14 18-21"
         }
        ]
       }
@@ -13964,7 +13972,16 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Ties van der Lecq",
+   "Mark Caljouw",
+   "Timo Stoffelen",
+   "Iris van Leijsen",
+   "Veda Diemel",
+   "Gijs Duijs",
+   "Florentine Schoffski",
+   "Myke Halkema"
+  ]
  },
- "updated": "19-12-2026 19:45"
+ "updated": "19-12-2026 19:55"
 }
