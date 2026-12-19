@@ -5224,6 +5224,24 @@
   },
   {
    "pos": 29,
+   "speler": "Amy Tan",
+   "club": "Velo Badminton",
+   "w": 8,
+   "gp": 19,
+   "games": "19 – 25",
+   "punten": "769 – 768"
+  },
+  {
+   "pos": 30,
+   "speler": "Veda Diemel",
+   "club": "Velo Badminton",
+   "w": 8,
+   "gp": 22,
+   "games": "19 – 32",
+   "punten": "883 – 978"
+  },
+  {
+   "pos": 31,
    "speler": "Debora Jille",
    "club": "BC Duinwijck",
    "w": 7,
@@ -5232,7 +5250,7 @@
    "punten": "402 – 295"
   },
   {
-   "pos": 30,
+   "pos": 32,
    "speler": "Ruben Wijnands",
    "club": "Decorette Amersfoort",
    "w": 7,
@@ -5241,7 +5259,7 @@
    "punten": "425 – 395"
   },
   {
-   "pos": 31,
+   "pos": 33,
    "speler": "Wessel van der Aar",
    "club": "BC Drop Shot",
    "w": 7,
@@ -5250,7 +5268,7 @@
    "punten": "411 – 388"
   },
   {
-   "pos": 32,
+   "pos": 34,
    "speler": "Marijn Put",
    "club": "2dA Smashing",
    "w": 7,
@@ -5259,31 +5277,13 @@
    "punten": "567 – 557"
   },
   {
-   "pos": 33,
+   "pos": 35,
    "speler": "Noah Jongen",
    "club": "PK Keukens Roosterse",
    "w": 7,
    "gp": 18,
    "games": "17 – 24",
    "punten": "726 – 774"
-  },
-  {
-   "pos": 34,
-   "speler": "Amy Tan",
-   "club": "Velo Badminton",
-   "w": 7,
-   "gp": 18,
-   "games": "17 – 25",
-   "punten": "727 – 739"
-  },
-  {
-   "pos": 35,
-   "speler": "Veda Diemel",
-   "club": "Velo Badminton",
-   "w": 7,
-   "gp": 21,
-   "games": "17 – 32",
-   "punten": "841 – 948"
   },
   {
    "pos": 36,
@@ -5530,15 +5530,6 @@
   },
   {
    "pos": 63,
-   "speler": "Stefanie Nijsse",
-   "club": "PK Keukens Roosterse",
-   "w": 2,
-   "gp": 7,
-   "games": "4 – 11",
-   "punten": "242 – 296"
-  },
-  {
-   "pos": 64,
    "speler": "Dion Hoegen",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -5547,13 +5538,22 @@
    "punten": "322 – 377"
   },
   {
-   "pos": 65,
+   "pos": 64,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
    "gp": 8,
    "games": "4 – 12",
    "punten": "245 – 323"
+  },
+  {
+   "pos": 65,
+   "speler": "Stefanie Nijsse",
+   "club": "PK Keukens Roosterse",
+   "w": 2,
+   "gp": 8,
+   "games": "4 – 13",
+   "punten": "271 – 338"
   },
   {
    "pos": 66,
@@ -5647,24 +5647,6 @@
   },
   {
    "pos": 76,
-   "speler": "Sander Prenen",
-   "club": "PK Keukens Roosterse",
-   "w": 1,
-   "gp": 2,
-   "games": "2 – 3",
-   "punten": "96 – 94"
-  },
-  {
-   "pos": 77,
-   "speler": "Daphne van den Berg",
-   "club": "PK Keukens Roosterse",
-   "w": 1,
-   "gp": 2,
-   "games": "2 – 3",
-   "punten": "86 – 84"
-  },
-  {
-   "pos": 78,
    "speler": "Teun Yntema",
    "club": "BC Duinwijck",
    "w": 1,
@@ -5673,7 +5655,7 @@
    "punten": "88 – 95"
   },
   {
-   "pos": 79,
+   "pos": 77,
    "speler": "Sean Fanseda",
    "club": "BC Drop Shot",
    "w": 1,
@@ -5682,13 +5664,31 @@
    "punten": "88 – 95"
   },
   {
-   "pos": 80,
+   "pos": 78,
    "speler": "Liselotte van Balen",
    "club": "Dunlop DKC",
    "w": 1,
    "gp": 3,
    "games": "3 – 5",
    "punten": "145 – 167"
+  },
+  {
+   "pos": 79,
+   "speler": "Sander Prenen",
+   "club": "PK Keukens Roosterse",
+   "w": 1,
+   "gp": 3,
+   "games": "2 – 5",
+   "punten": "128 – 136"
+  },
+  {
+   "pos": 80,
+   "speler": "Daphne van den Berg",
+   "club": "PK Keukens Roosterse",
+   "w": 1,
+   "gp": 3,
+   "games": "2 – 5",
+   "punten": "116 – 126"
   },
   {
    "pos": 81,
@@ -5746,6 +5746,15 @@
   },
   {
    "pos": 87,
+   "speler": "Mees Janssen",
+   "club": "Velo Badminton",
+   "w": 1,
+   "gp": 13,
+   "games": "6 – 24",
+   "punten": "463 – 599"
+  },
+  {
+   "pos": 88,
    "speler": "Quinn Jens",
    "club": "FIT Almere",
    "w": 0,
@@ -5754,7 +5763,7 @@
    "punten": "34 – 42"
   },
   {
-   "pos": 88,
+   "pos": 89,
    "speler": "Vincent de Vries",
    "club": "2dA Smashing",
    "w": 0,
@@ -5763,7 +5772,7 @@
    "punten": "33 – 42"
   },
   {
-   "pos": 89,
+   "pos": 90,
    "speler": "Dennis Eversdijk",
    "club": "Velo Badminton",
    "w": 0,
@@ -5772,7 +5781,7 @@
    "punten": "31 – 47"
   },
   {
-   "pos": 90,
+   "pos": 91,
    "speler": "Manon Middendorp",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5781,7 +5790,7 @@
    "punten": "26 – 42"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Beau Ritzen",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5790,7 +5799,7 @@
    "punten": "25 – 42"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Senna van den Beukel",
    "club": "Velo Badminton",
    "w": 0,
@@ -5799,7 +5808,7 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 93,
+   "pos": 94,
    "speler": "Aditi Prabhudesai",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5808,7 +5817,7 @@
    "punten": "65 – 84"
   },
   {
-   "pos": 94,
+   "pos": 95,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5817,7 +5826,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 95,
+   "pos": 96,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5826,7 +5835,7 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 96,
+   "pos": 97,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5835,7 +5844,7 @@
    "punten": "51 – 84"
   },
   {
-   "pos": 97,
+   "pos": 98,
    "speler": "Chloë Li",
    "club": "Velo Badminton",
    "w": 0,
@@ -5844,7 +5853,7 @@
    "punten": "48 – 84"
   },
   {
-   "pos": 98,
+   "pos": 99,
    "speler": "Djayden Annema",
    "club": "FIT Almere",
    "w": 0,
@@ -5853,7 +5862,7 @@
    "punten": "46 – 84"
   },
   {
-   "pos": 99,
+   "pos": 100,
    "speler": "Lennart Bijkerk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5862,7 +5871,7 @@
    "punten": "44 – 84"
   },
   {
-   "pos": 100,
+   "pos": 101,
    "speler": "Tess Schwartz",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5871,7 +5880,7 @@
    "punten": "37 – 84"
   },
   {
-   "pos": 101,
+   "pos": 102,
    "speler": "Jop de Keijzer",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5880,7 +5889,7 @@
    "punten": "104 – 143"
   },
   {
-   "pos": 102,
+   "pos": 103,
    "speler": "Lien Lammertyn",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5889,7 +5898,7 @@
    "punten": "85 – 126"
   },
   {
-   "pos": 103,
+   "pos": 104,
    "speler": "Chloe Tsai",
    "club": "BC Drop Shot",
    "w": 0,
@@ -5898,22 +5907,13 @@
    "punten": "160 – 243"
   },
   {
-   "pos": 104,
+   "pos": 105,
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
    "gp": 11,
    "games": "0 – 22",
    "punten": "295 – 464"
-  },
-  {
-   "pos": 105,
-   "speler": "Mees Janssen",
-   "club": "Velo Badminton",
-   "w": 0,
-   "gp": 12,
-   "games": "4 – 24",
-   "punten": "421 – 567"
   }
  ],
  "top10": [
@@ -6037,13 +6037,13 @@
   "Robin Tabeling": 5202,
   "Kelly van Buiten": 4751,
   "Lars Kros": 5151,
+  "Amy Tan": 5073,
+  "Veda Diemel": 5075,
   "Debora Jille": 3975,
   "Ruben Wijnands": 4749,
   "Wessel van der Aar": 5153,
   "Marijn Put": 5204,
   "Noah Jongen": 5344,
-  "Amy Tan": 5073,
-  "Veda Diemel": 5075,
   "Joran Kweekel": 5757,
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
@@ -6071,9 +6071,9 @@
   "Imka Putrama Arlin": 4762,
   "Thijs van den Berg": 5343,
   "Rik Hermans": 5342,
-  "Stefanie Nijsse": 5354,
   "Dion Hoegen": 4747,
   "Luca Wiechmann": 5080,
+  "Stefanie Nijsse": 5354,
   "Casper Spaans": 5205,
   "Leonie Rovers": 5200,
   "Angus Meldrum": 5079,
@@ -6084,17 +6084,18 @@
   "Nikki Pobezin": 5353,
   "Yuanyuan Jiang": 5084,
   "Ilse Stoffelen": 4880,
-  "Sander Prenen": 5346,
-  "Daphne van den Berg": 5352,
   "Teun Yntema": 3968,
   "Sean Fanseda": 5114,
   "Liselotte van Balen": 5761,
+  "Sander Prenen": 5346,
+  "Daphne van den Berg": 5352,
   "Alexander Roovers": 5360,
   "Nagasharan Podala Vengatesh": 5763,
   "Berend van Brenk": 4750,
   "Maureen Zewald": 5199,
   "Mandy Duijndam": 5156,
   "Dion Rovers": 5076,
+  "Mees Janssen": 5077,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
   "Dennis Eversdijk": 5070,
@@ -6112,8 +6113,7 @@
   "Jop de Keijzer": 5777,
   "Lien Lammertyn": 5349,
   "Chloe Tsai": 5085,
-  "Anouk van Wijk": 4752,
-  "Mees Janssen": 5077
+  "Anouk van Wijk": 4752
  },
  "photos": {
   "Alyssa Tirtosentono": "fotos/alyssa-tirtosentono.jpg",
@@ -14274,14 +14274,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Amy Tan",
-   "Veda Diemel",
-   "Stefanie Nijsse",
-   "Sander Prenen",
-   "Daphne van den Berg",
-   "Mees Janssen"
-  ]
+  "afwijkingen": []
  },
- "updated": "19-12-2026 21:05"
+ "updated": "19-12-2026 21:10"
 }
