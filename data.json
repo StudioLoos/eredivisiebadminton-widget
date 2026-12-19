@@ -97,8 +97,8 @@
   {
    "home": "PK Keukens Roosterse",
    "away": "Velo Badminton",
-   "hs": "",
-   "as": "",
+   "hs": 1,
+   "as": 0,
    "rows": [
     {
      "code": "MD",
@@ -109,7 +109,9 @@
      "away": [
       "Luca Wiechmann",
       "Rens Lagrouw"
-     ]
+     ],
+     "score": "21-10 21-13",
+     "winner": "home"
     },
     {
      "code": "VD",
@@ -737,8 +739,8 @@
     {
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
-     "hs": "",
-     "as": "",
+     "hs": 1,
+     "as": 0,
      "rows": [
       {
        "code": "MD",
@@ -749,7 +751,9 @@
        "away": [
         "Luca Wiechmann",
         "Rens Lagrouw"
-       ]
+       ],
+       "score": "21-10 21-13",
+       "winner": "home"
       },
       {
        "code": "VD",
@@ -5183,6 +5187,15 @@
   },
   {
    "pos": 32,
+   "speler": "Noah Jongen",
+   "club": "PK Keukens Roosterse",
+   "w": 7,
+   "gp": 18,
+   "games": "17 – 24",
+   "punten": "726 – 774"
+  },
+  {
+   "pos": 33,
    "speler": "Amy Tan",
    "club": "Velo Badminton",
    "w": 7,
@@ -5191,7 +5204,7 @@
    "punten": "727 – 739"
   },
   {
-   "pos": 33,
+   "pos": 34,
    "speler": "Veda Diemel",
    "club": "Velo Badminton",
    "w": 7,
@@ -5200,7 +5213,7 @@
    "punten": "795 – 891"
   },
   {
-   "pos": 34,
+   "pos": 35,
    "speler": "Joran Kweekel",
    "club": "Dunlop DKC",
    "w": 6,
@@ -5209,7 +5222,7 @@
    "punten": "275 – 198"
   },
   {
-   "pos": 35,
+   "pos": 36,
    "speler": "Jasper Koppen",
    "club": "PK Keukens Roosterse",
    "w": 6,
@@ -5218,7 +5231,7 @@
    "punten": "338 – 276"
   },
   {
-   "pos": 36,
+   "pos": 37,
    "speler": "Freek Golinski",
    "club": "2dA Smashing",
    "w": 6,
@@ -5227,7 +5240,7 @@
    "punten": "332 – 268"
   },
   {
-   "pos": 37,
+   "pos": 38,
    "speler": "Lars Kros",
    "club": "BC Drop Shot",
    "w": 6,
@@ -5236,22 +5249,13 @@
    "punten": "626 – 654"
   },
   {
-   "pos": 38,
+   "pos": 39,
    "speler": "Lieke van Parys",
    "club": "Dunlop DKC",
    "w": 6,
    "gp": 16,
    "games": "19 – 21",
    "punten": "727 – 760"
-  },
-  {
-   "pos": 39,
-   "speler": "Noah Jongen",
-   "club": "PK Keukens Roosterse",
-   "w": 6,
-   "gp": 17,
-   "games": "15 – 24",
-   "punten": "684 – 751"
   },
   {
    "pos": 40,
@@ -5372,6 +5376,15 @@
   },
   {
    "pos": 53,
+   "speler": "Marcello Kausemann",
+   "club": "PK Keukens Roosterse",
+   "w": 3,
+   "gp": 4,
+   "games": "6 – 3",
+   "punten": "177 – 136"
+  },
+  {
+   "pos": 54,
    "speler": "Renske Kwakkenbos",
    "club": "Decorette Amersfoort",
    "w": 3,
@@ -5380,7 +5393,7 @@
    "punten": "249 – 245"
   },
   {
-   "pos": 54,
+   "pos": 55,
    "speler": "Vihaan Shah",
    "club": "PK Keukens Roosterse",
    "w": 3,
@@ -5389,7 +5402,7 @@
    "punten": "341 – 323"
   },
   {
-   "pos": 55,
+   "pos": 56,
    "speler": "Jonah Quintens",
    "club": "2dA Smashing",
    "w": 3,
@@ -5398,7 +5411,7 @@
    "punten": "266 – 277"
   },
   {
-   "pos": 56,
+   "pos": 57,
    "speler": "Shreya Hochscheid",
    "club": "Decorette Amersfoort",
    "w": 3,
@@ -5407,7 +5420,7 @@
    "punten": "343 – 359"
   },
   {
-   "pos": 57,
+   "pos": 58,
    "speler": "Nick Fransman",
    "club": "BC Drop Shot",
    "w": 3,
@@ -5416,22 +5429,13 @@
    "punten": "362 – 412"
   },
   {
-   "pos": 58,
+   "pos": 59,
    "speler": "Thomas Sibbald",
    "club": "Dunlop DKC",
    "w": 3,
    "gp": 14,
    "games": "11 – 22",
    "punten": "555 – 636"
-  },
-  {
-   "pos": 59,
-   "speler": "Marcello Kausemann",
-   "club": "PK Keukens Roosterse",
-   "w": 2,
-   "gp": 3,
-   "games": "4 – 3",
-   "punten": "135 – 113"
   },
   {
    "pos": 60,
@@ -5462,15 +5466,6 @@
   },
   {
    "pos": 63,
-   "speler": "Luca Wiechmann",
-   "club": "Velo Badminton",
-   "w": 2,
-   "gp": 7,
-   "games": "4 – 10",
-   "punten": "222 – 281"
-  },
-  {
-   "pos": 64,
    "speler": "Stefanie Nijsse",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5479,13 +5474,22 @@
    "punten": "242 – 296"
   },
   {
-   "pos": 65,
+   "pos": 64,
    "speler": "Dion Hoegen",
    "club": "Decorette Amersfoort",
    "w": 2,
    "gp": 8,
    "games": "6 – 13",
    "punten": "322 – 377"
+  },
+  {
+   "pos": 65,
+   "speler": "Luca Wiechmann",
+   "club": "Velo Badminton",
+   "w": 2,
+   "gp": 8,
+   "games": "4 – 12",
+   "punten": "245 – 323"
   },
   {
    "pos": 66,
@@ -5519,9 +5523,9 @@
    "speler": "Rens Lagrouw",
    "club": "Velo Badminton",
    "w": 2,
-   "gp": 17,
-   "games": "7 – 31",
-   "punten": "573 – 773"
+   "gp": 18,
+   "games": "7 – 33",
+   "punten": "596 – 815"
   },
   {
    "pos": 70,
@@ -5963,6 +5967,7 @@
   "Ruben Wijnands": 4749,
   "Wessel van der Aar": 5153,
   "Marijn Put": 5204,
+  "Noah Jongen": 5344,
   "Amy Tan": 5073,
   "Veda Diemel": 5075,
   "Joran Kweekel": 5757,
@@ -5970,7 +5975,6 @@
   "Freek Golinski": 5201,
   "Lars Kros": 5151,
   "Lieke van Parys": 5753,
-  "Noah Jongen": 5344,
   "Mette Kool": 3965,
   "Novi Wieland": 3976,
   "Xenia Koelmel": 5348,
@@ -5984,19 +5988,19 @@
   "Lieke Maes": 5198,
   "Brandon Bessem": 5155,
   "Florentine Schoffski": 5339,
+  "Marcello Kausemann": 5337,
   "Renske Kwakkenbos": 4777,
   "Vihaan Shah": 5345,
   "Jonah Quintens": 5203,
   "Shreya Hochscheid": 4759,
   "Nick Fransman": 5152,
   "Thomas Sibbald": 5759,
-  "Marcello Kausemann": 5337,
   "Imka Putrama Arlin": 4762,
   "Thijs van den Berg": 5343,
   "Rik Hermans": 5342,
-  "Luca Wiechmann": 5080,
   "Stefanie Nijsse": 5354,
   "Dion Hoegen": 4747,
+  "Luca Wiechmann": 5080,
   "Casper Spaans": 5205,
   "Leonie Rovers": 5200,
   "Angus Meldrum": 5079,
@@ -6336,19 +6340,19 @@
     },
     {
      "pos": 3,
+     "speler": "Noah Jongen",
+     "e": "–",
+     "d": "5 – 5",
+     "m": "2 – 6",
+     "tot": "7/18"
+    },
+    {
+     "pos": 4,
      "speler": "Jasper Koppen",
      "e": "2 – 1",
      "d": "–",
      "m": "4 – 0",
      "tot": "6/7"
-    },
-    {
-     "pos": 4,
-     "speler": "Noah Jongen",
-     "e": "–",
-     "d": "4 – 5",
-     "m": "2 – 6",
-     "tot": "6/17"
     },
     {
      "pos": 5,
@@ -6376,19 +6380,19 @@
     },
     {
      "pos": 8,
+     "speler": "Marcello Kausemann",
+     "e": "–",
+     "d": "2 – 0",
+     "m": "1 – 1",
+     "tot": "3/4"
+    },
+    {
+     "pos": 9,
      "speler": "Vihaan Shah",
      "e": "3 – 4",
      "d": "–",
      "m": "–",
      "tot": "3/7"
-    },
-    {
-     "pos": 9,
-     "speler": "Marcello Kausemann",
-     "e": "–",
-     "d": "1 – 0",
-     "m": "1 – 1",
-     "tot": "2/3"
     },
     {
      "pos": 10,
@@ -6923,9 +6927,9 @@
      "pos": 3,
      "speler": "Luca Wiechmann",
      "e": "1 – 0",
-     "d": "1 – 3",
+     "d": "1 – 4",
      "m": "0 – 2",
-     "tot": "2/7"
+     "tot": "2/8"
     },
     {
      "pos": 4,
@@ -6939,9 +6943,9 @@
      "pos": 5,
      "speler": "Rens Lagrouw",
      "e": "–",
-     "d": "1 – 9",
+     "d": "1 – 10",
      "m": "1 – 6",
-     "tot": "2/17"
+     "tot": "2/18"
     },
     {
      "pos": 6,
@@ -7488,6 +7492,52 @@
    "speler": [
     {
      "names": [
+      "Marcello Kausemann"
+     ],
+     "club": "PK Keukens Roosterse",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-23",
+     "saldo": 19,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Luca Wiechmann",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-10 21-13"
+      }
+     ]
+    },
+    {
+     "names": [
+      "Noah Jongen"
+     ],
+     "club": "PK Keukens Roosterse",
+     "w": 1,
+     "p": 1,
+     "games": "2-0",
+     "punten": "42-23",
+     "saldo": 19,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Luca Wiechmann",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-10 21-13"
+      }
+     ]
+    },
+    {
+     "names": [
       "Imke van der Aar"
      ],
      "club": "BC Drop Shot",
@@ -7508,52 +7558,6 @@
        "score": "21-16 21-17"
       }
      ]
-    },
-    {
-     "names": [
-      "Tammi van Wonterghem"
-     ],
-     "club": "BC Drop Shot",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "42-33",
-     "saldo": 9,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Inger Pothuizen",
-        "Sterre Bang"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-16 21-17"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Andy Buijk"
-     ],
-     "club": "BC Drop Shot",
-     "w": 1,
-     "p": 1,
-     "games": "2-0",
-     "punten": "44-39",
-     "saldo": 5,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Robin Tabeling",
-        "Casper Spaans"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "23-21 21-18"
-      }
-     ]
     }
    ],
    "cats": [
@@ -7571,6 +7575,30 @@
      "code": "HD",
      "label": "Herendubbel",
      "top": [
+      {
+       "names": [
+        "Noah Jongen",
+        "Marcello Kausemann"
+       ],
+       "club": "PK Keukens Roosterse",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-23",
+       "saldo": 19,
+       "res": [
+        {
+         "code": "MD",
+         "tegen": [
+          "Luca Wiechmann",
+          "Rens Lagrouw"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-10 21-13"
+        }
+       ]
+      },
       {
        "names": [
         "Wessel van der Aar",
@@ -13910,5 +13938,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 19:20"
+ "updated": "19-12-2026 19:35"
 }
