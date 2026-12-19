@@ -103,7 +103,7 @@
   {
    "home": "PK Keukens Roosterse",
    "away": "Velo Badminton",
-   "hs": 2,
+   "hs": 3,
    "as": 0,
    "rows": [
     {
@@ -139,7 +139,9 @@
      ],
      "away": [
       "Angus Meldrum"
-     ]
+     ],
+     "score": "21-11 12-21 21-12",
+     "winner": "home"
     },
     {
      "code": "VE1",
@@ -196,7 +198,7 @@
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
    "hs": 1,
-   "as": 2,
+   "as": 3,
    "rows": [
     {
      "code": "MD",
@@ -260,7 +262,9 @@
      ],
      "away": [
       "Florine Wille"
-     ]
+     ],
+     "score": "19-21 18-21",
+     "winner": "away"
     },
     {
      "code": "GD1",
@@ -759,7 +763,7 @@
     {
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
-     "hs": 2,
+     "hs": 3,
      "as": 0,
      "rows": [
       {
@@ -795,7 +799,9 @@
        ],
        "away": [
         "Angus Meldrum"
-       ]
+       ],
+       "score": "21-11 12-21 21-12",
+       "winner": "home"
       },
       {
        "code": "VE1",
@@ -852,7 +858,7 @@
      "home": "Dunlop DKC",
      "away": "BC Duinwijck",
      "hs": 1,
-     "as": 2,
+     "as": 3,
      "rows": [
       {
        "code": "MD",
@@ -916,7 +922,9 @@
        ],
        "away": [
         "Florine Wille"
-       ]
+       ],
+       "score": "19-21 18-21",
+       "winner": "away"
       },
       {
        "code": "GD1",
@@ -5026,15 +5034,6 @@
   },
   {
    "pos": 11,
-   "speler": "Aram Mahmoud",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 13,
-   "games": "22 – 6",
-   "punten": "565 – 452"
-  },
-  {
-   "pos": 12,
    "speler": "Dennis Koppen",
    "club": "FIT Almere",
    "w": 11,
@@ -5043,7 +5042,7 @@
    "punten": "584 – 483"
   },
   {
-   "pos": 13,
+   "pos": 12,
    "speler": "Jaymie Laurens",
    "club": "Dunlop DKC",
    "w": 11,
@@ -5052,16 +5051,16 @@
    "punten": "826 – 872"
   },
   {
-   "pos": 14,
-   "speler": "Andy Buijk",
-   "club": "BC Drop Shot",
+   "pos": 13,
+   "speler": "Aram Mahmoud",
+   "club": "BC Duinwijck",
    "w": 10,
-   "gp": 13,
-   "games": "20 – 8",
-   "punten": "552 – 457"
+   "gp": 12,
+   "games": "20 – 6",
+   "punten": "523 – 423"
   },
   {
-   "pos": 15,
+   "pos": 14,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 10,
@@ -5070,7 +5069,7 @@
    "punten": "622 – 553"
   },
   {
-   "pos": 16,
+   "pos": 15,
    "speler": "Mark Caljouw",
    "club": "Dunlop DKC",
    "w": 10,
@@ -5079,16 +5078,16 @@
    "punten": "671 – 654"
   },
   {
-   "pos": 17,
-   "speler": "Inger Pothuizen",
-   "club": "2dA Smashing",
+   "pos": 16,
+   "speler": "Andy Buijk",
+   "club": "BC Drop Shot",
    "w": 9,
-   "gp": 14,
-   "games": "20 – 15",
-   "punten": "671 – 625"
+   "gp": 12,
+   "games": "18 – 8",
+   "punten": "510 – 430"
   },
   {
-   "pos": 18,
+   "pos": 17,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 9,
@@ -5097,7 +5096,7 @@
    "punten": "639 – 604"
   },
   {
-   "pos": 19,
+   "pos": 18,
    "speler": "Joep Strooper",
    "club": "FIT Almere",
    "w": 9,
@@ -5106,7 +5105,7 @@
    "punten": "795 – 776"
   },
   {
-   "pos": 20,
+   "pos": 19,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 9,
@@ -5115,7 +5114,7 @@
    "punten": "775 – 763"
   },
   {
-   "pos": 21,
+   "pos": 20,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 9,
@@ -5124,7 +5123,7 @@
    "punten": "958 – 990"
   },
   {
-   "pos": 22,
+   "pos": 21,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 8,
@@ -5133,7 +5132,7 @@
    "punten": "357 – 262"
   },
   {
-   "pos": 23,
+   "pos": 22,
    "speler": "Noah Haase",
    "club": "FIT Almere",
    "w": 8,
@@ -5142,13 +5141,22 @@
    "punten": "364 – 260"
   },
   {
-   "pos": 24,
+   "pos": 23,
    "speler": "Ade Resky Dwicahyo",
    "club": "PK Keukens Roosterse",
    "w": 8,
    "gp": 8,
    "games": "16 – 3",
    "punten": "390 – 293"
+  },
+  {
+   "pos": 24,
+   "speler": "Inger Pothuizen",
+   "club": "2dA Smashing",
+   "w": 8,
+   "gp": 13,
+   "games": "18 – 14",
+   "punten": "608 – 564"
   },
   {
    "pos": 25,
@@ -5461,9 +5469,9 @@
    "speler": "Thomas Sibbald",
    "club": "Dunlop DKC",
    "w": 3,
-   "gp": 15,
-   "games": "11 – 24",
-   "punten": "584 – 678"
+   "gp": 14,
+   "games": "11 – 22",
+   "punten": "555 – 636"
   },
   {
    "pos": 60,
@@ -5524,9 +5532,9 @@
    "speler": "Casper Spaans",
    "club": "2dA Smashing",
    "w": 2,
-   "gp": 9,
-   "games": "4 – 16",
-   "punten": "332 – 393"
+   "gp": 8,
+   "games": "4 – 14",
+   "punten": "305 – 351"
   },
   {
    "pos": 67,
@@ -5674,21 +5682,21 @@
   },
   {
    "pos": 83,
+   "speler": "Mandy Duijndam",
+   "club": "BC Drop Shot",
+   "w": 1,
+   "gp": 8,
+   "games": "7 – 14",
+   "punten": "326 – 414"
+  },
+  {
+   "pos": 84,
    "speler": "Berend van Brenk",
    "club": "Decorette Amersfoort",
    "w": 1,
    "gp": 8,
    "games": "3 – 14",
    "punten": "256 – 346"
-  },
-  {
-   "pos": 84,
-   "speler": "Mandy Duijndam",
-   "club": "BC Drop Shot",
-   "w": 1,
-   "gp": 9,
-   "games": "8 – 16",
-   "punten": "387 – 477"
   },
   {
    "pos": 85,
@@ -5974,13 +5982,12 @@
   "Chloë Mayer": 3978,
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
-  "Aram Mahmoud": 3952,
   "Dennis Koppen": 4883,
   "Jaymie Laurens": 5755,
-  "Andy Buijk": 5154,
+  "Aram Mahmoud": 3952,
   "Ruben Jille": 4748,
   "Mark Caljouw": 5756,
-  "Inger Pothuizen": 5196,
+  "Andy Buijk": 5154,
   "Timo Stoffelen": 3970,
   "Joep Strooper": 4885,
   "Tammi van Wonterghem": 5157,
@@ -5988,6 +5995,7 @@
   "Iben Bergstein": 5163,
   "Noah Haase": 4884,
   "Ade Resky Dwicahyo": 5335,
+  "Inger Pothuizen": 5196,
   "Robin Tabeling": 5202,
   "Imke van der Aar": 5159,
   "Kelly van Buiten": 4751,
@@ -6046,8 +6054,8 @@
   "Alexander Roovers": 5360,
   "Nagasharan Podala Vengatesh": 5763,
   "Maureen Zewald": 5199,
-  "Berend van Brenk": 4750,
   "Mandy Duijndam": 5156,
+  "Berend van Brenk": 4750,
   "Dion Rovers": 5076,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
@@ -6246,6 +6254,14 @@
     },
     {
      "pos": 12,
+     "speler": "Florine Wille",
+     "e": "1 – 0",
+     "d": "–",
+     "m": "–",
+     "tot": "1/1"
+    },
+    {
+     "pos": 13,
      "speler": "Teun Yntema",
      "e": "0 – 1",
      "d": "1 – 0",
@@ -6408,19 +6424,19 @@
     },
     {
      "pos": 8,
+     "speler": "Vihaan Shah",
+     "e": "4 – 4",
+     "d": "–",
+     "m": "–",
+     "tot": "4/8"
+    },
+    {
+     "pos": 9,
      "speler": "Marcello Kausemann",
      "e": "–",
      "d": "2 – 0",
      "m": "1 – 1",
      "tot": "3/4"
-    },
-    {
-     "pos": 9,
-     "speler": "Vihaan Shah",
-     "e": "3 – 4",
-     "d": "–",
-     "m": "–",
-     "tot": "3/7"
     },
     {
      "pos": 10,
@@ -6707,10 +6723,10 @@
     {
      "pos": 11,
      "speler": "Aditi Prabhudesai",
-     "e": "0 – 1",
+     "e": "0 – 2",
      "d": "–",
      "m": "–",
-     "tot": "0/1"
+     "tot": "0/2"
     },
     {
      "pos": 12,
@@ -6962,10 +6978,10 @@
     {
      "pos": 4,
      "speler": "Angus Meldrum",
-     "e": "1 – 7",
+     "e": "1 – 8",
      "d": "–",
      "m": "1 – 3",
-     "tot": "2/12"
+     "tot": "2/13"
     },
     {
      "pos": 5,
@@ -7674,6 +7690,28 @@
      "code": "DE",
      "label": "Damesenkel",
      "top": [
+      {
+       "names": [
+        "Florine Wille"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-37",
+       "saldo": 5,
+       "res": [
+        {
+         "code": "VE2",
+         "tegen": [
+          "Aditi Prabhudesai"
+         ],
+         "tclub": "Dunlop DKC",
+         "w": 1,
+         "score": "21-19 21-18"
+        }
+       ]
+      },
       {
        "names": [
         "Inger Pothuizen"
@@ -14109,7 +14147,17 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Aram Mahmoud",
+   "Andy Buijk",
+   "Inger Pothuizen",
+   "Vihaan Shah",
+   "Thomas Sibbald",
+   "Casper Spaans",
+   "Angus Meldrum",
+   "Mandy Duijndam",
+   "Aditi Prabhudesai"
+  ]
  },
- "updated": "19-12-2026 20:20"
+ "updated": "19-12-2026 20:25"
 }
