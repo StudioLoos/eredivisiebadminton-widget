@@ -208,7 +208,7 @@
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
    "hs": 1,
-   "as": 5,
+   "as": 6,
    "rows": [
     {
      "code": "MD",
@@ -289,7 +289,9 @@
      "away": [
       "Aram Mahmoud",
       "Novi Wieland"
-     ]
+     ],
+     "score": "15-21 14-21",
+     "winner": "away"
     },
     {
      "code": "GD2",
@@ -882,7 +884,7 @@
      "home": "Dunlop DKC",
      "away": "BC Duinwijck",
      "hs": 1,
-     "as": 5,
+     "as": 6,
      "rows": [
       {
        "code": "MD",
@@ -963,7 +965,9 @@
        "away": [
         "Aram Mahmoud",
         "Novi Wieland"
-       ]
+       ],
+       "score": "15-21 14-21",
+       "winner": "away"
       },
       {
        "code": "GD2",
@@ -4999,6 +5003,15 @@
   },
   {
    "pos": 4,
+   "speler": "Aram Mahmoud",
+   "club": "BC Duinwijck",
+   "w": 12,
+   "gp": 14,
+   "games": "24 – 6",
+   "punten": "607 – 481"
+  },
+  {
+   "pos": 5,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 12,
@@ -5007,7 +5020,7 @@
    "punten": "813 – 710"
   },
   {
-   "pos": 5,
+   "pos": 6,
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 12,
@@ -5016,7 +5029,7 @@
    "punten": "828 – 712"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 12,
@@ -5025,7 +5038,7 @@
    "punten": "808 – 744"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "speler": "Diede Odijk",
    "club": "FIT Almere",
    "w": 12,
@@ -5034,7 +5047,7 @@
    "punten": "929 – 890"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5043,7 +5056,7 @@
    "punten": "479 – 309"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "speler": "Meerte Loos",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5052,22 +5065,13 @@
    "punten": "501 – 322"
   },
   {
-   "pos": 10,
+   "pos": 11,
    "speler": "Alyssa Tirtosentono",
    "club": "BC Duinwijck",
    "w": 11,
    "gp": 12,
    "games": "22 – 3",
    "punten": "522 – 366"
-  },
-  {
-   "pos": 11,
-   "speler": "Aram Mahmoud",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 13,
-   "games": "22 – 6",
-   "punten": "565 – 452"
   },
   {
    "pos": 12,
@@ -5083,9 +5087,9 @@
    "speler": "Jaymie Laurens",
    "club": "Dunlop DKC",
    "w": 11,
-   "gp": 21,
-   "games": "27 – 21",
-   "punten": "826 – 872"
+   "gp": 22,
+   "games": "27 – 23",
+   "punten": "855 – 914"
   },
   {
    "pos": 14,
@@ -5119,9 +5123,9 @@
    "speler": "Mark Caljouw",
    "club": "Dunlop DKC",
    "w": 10,
-   "gp": 17,
-   "games": "23 – 15",
-   "punten": "671 – 654"
+   "gp": 18,
+   "games": "23 – 17",
+   "punten": "700 – 696"
   },
   {
    "pos": 18,
@@ -5314,6 +5318,15 @@
   },
   {
    "pos": 39,
+   "speler": "Novi Wieland",
+   "club": "BC Duinwijck",
+   "w": 6,
+   "gp": 11,
+   "games": "15 – 11",
+   "punten": "474 – 426"
+  },
+  {
+   "pos": 40,
    "speler": "Lieke van Parys",
    "club": "Dunlop DKC",
    "w": 6,
@@ -5322,22 +5335,13 @@
    "punten": "727 – 760"
   },
   {
-   "pos": 40,
+   "pos": 41,
    "speler": "Mette Kool",
    "club": "BC Duinwijck",
    "w": 5,
    "gp": 7,
    "games": "11 – 5",
    "punten": "317 – 267"
-  },
-  {
-   "pos": 41,
-   "speler": "Novi Wieland",
-   "club": "BC Duinwijck",
-   "w": 5,
-   "gp": 10,
-   "games": "13 – 11",
-   "punten": "432 – 397"
   },
   {
    "pos": 42,
@@ -5946,6 +5950,15 @@
   },
   {
    "pos": 4,
+   "speler": "Aram Mahmoud",
+   "club": "BC Duinwijck",
+   "w": 12,
+   "gp": 14,
+   "games": "24 – 6",
+   "punten": "607 – 481"
+  },
+  {
+   "pos": 5,
    "speler": "Kirsten de Wit",
    "club": "FIT Almere",
    "w": 12,
@@ -5954,7 +5967,7 @@
    "punten": "813 – 710"
   },
   {
-   "pos": 5,
+   "pos": 6,
    "speler": "Flora Wang",
    "club": "Dunlop DKC",
    "w": 12,
@@ -5963,7 +5976,7 @@
    "punten": "828 – 712"
   },
   {
-   "pos": 6,
+   "pos": 7,
    "speler": "Dyon van Wijlick",
    "club": "FIT Almere",
    "w": 12,
@@ -5972,7 +5985,7 @@
    "punten": "808 – 744"
   },
   {
-   "pos": 7,
+   "pos": 8,
    "speler": "Diede Odijk",
    "club": "FIT Almere",
    "w": 12,
@@ -5981,7 +5994,7 @@
    "punten": "929 – 890"
   },
   {
-   "pos": 8,
+   "pos": 9,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
@@ -5990,28 +6003,20 @@
    "punten": "479 – 309"
   },
   {
-   "pos": 9,
+   "pos": 10,
    "speler": "Meerte Loos",
    "club": "BC Duinwijck",
    "w": 11,
    "gp": 12,
    "games": "22 – 2",
    "punten": "501 – 322"
-  },
-  {
-   "pos": 10,
-   "speler": "Alyssa Tirtosentono",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 12,
-   "games": "22 – 3",
-   "punten": "522 – 366"
   }
  ],
  "ids": {
   "Ties van der Lecq": 3966,
   "Alida Chen": 4878,
   "Chloë Mayer": 3978,
+  "Aram Mahmoud": 3952,
   "Kirsten de Wit": 4888,
   "Flora Wang": 5754,
   "Dyon van Wijlick": 4886,
@@ -6019,7 +6024,6 @@
   "Brian Wassink": 3971,
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
-  "Aram Mahmoud": 3952,
   "Dennis Koppen": 4883,
   "Jaymie Laurens": 5755,
   "Andy Buijk": 5154,
@@ -6047,9 +6051,9 @@
   "Joran Kweekel": 5757,
   "Jasper Koppen": 5336,
   "Freek Golinski": 5201,
+  "Novi Wieland": 3976,
   "Lieke van Parys": 5753,
   "Mette Kool": 3965,
-  "Novi Wieland": 3976,
   "Xenia Koelmel": 5348,
   "Flore Vandenhoucke": 5340,
   "Sterre Bang": 5197,
@@ -6220,6 +6224,14 @@
     },
     {
      "pos": 3,
+     "speler": "Aram Mahmoud",
+     "e": "7 – 2",
+     "d": "–",
+     "m": "5 – 0",
+     "tot": "12/14"
+    },
+    {
+     "pos": 4,
      "speler": "Brian Wassink",
      "e": "–",
      "d": "5 – 0",
@@ -6227,7 +6239,7 @@
      "tot": "11/11"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "speler": "Meerte Loos",
      "e": "–",
      "d": "5 – 1",
@@ -6235,20 +6247,12 @@
      "tot": "11/12"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "speler": "Alyssa Tirtosentono",
      "e": "–",
      "d": "6 – 0",
      "m": "5 – 1",
      "tot": "11/12"
-    },
-    {
-     "pos": 6,
-     "speler": "Aram Mahmoud",
-     "e": "7 – 2",
-     "d": "–",
-     "m": "4 – 0",
-     "tot": "11/13"
     },
     {
      "pos": 7,
@@ -6268,19 +6272,19 @@
     },
     {
      "pos": 9,
+     "speler": "Novi Wieland",
+     "e": "4 – 3",
+     "d": "0 – 1",
+     "m": "2 – 1",
+     "tot": "6/11"
+    },
+    {
+     "pos": 10,
      "speler": "Mette Kool",
      "e": "2 – 1",
      "d": "1 – 1",
      "m": "2 – 0",
      "tot": "5/7"
-    },
-    {
-     "pos": 10,
-     "speler": "Novi Wieland",
-     "e": "4 – 3",
-     "d": "0 – 1",
-     "m": "1 – 1",
-     "tot": "5/10"
     },
     {
      "pos": 11,
@@ -6691,16 +6695,16 @@
      "speler": "Jaymie Laurens",
      "e": "–",
      "d": "6 – 5",
-     "m": "5 – 5",
-     "tot": "11/21"
+     "m": "5 – 6",
+     "tot": "11/22"
     },
     {
      "pos": 3,
      "speler": "Mark Caljouw",
      "e": "5 – 2",
      "d": "1 – 1",
-     "m": "4 – 4",
-     "tot": "10/17"
+     "m": "4 – 5",
+     "tot": "10/18"
     },
     {
      "pos": 4,
@@ -7574,6 +7578,38 @@
    "speler": [
     {
      "names": [
+      "Aram Mahmoud"
+     ],
+     "club": "BC Duinwijck",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-58",
+     "saldo": 26,
+     "res": [
+      {
+       "code": "ME1",
+       "tegen": [
+        "Thomas Sibbald"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-15 21-14"
+      },
+      {
+       "code": "GD1",
+       "tegen": [
+        "Mark Caljouw",
+        "Jaymie Laurens"
+       ],
+       "tclub": "Dunlop DKC",
+       "w": 1,
+       "score": "21-15 21-14"
+      }
+     ]
+    },
+    {
+     "names": [
       "Tammi van Wonterghem"
      ],
      "club": "BC Drop Shot",
@@ -7633,38 +7669,6 @@
        "tclub": "2dA Smashing",
        "w": 1,
        "score": "21-11 21-16"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Lars Kros"
-     ],
-     "club": "BC Drop Shot",
-     "w": 2,
-     "p": 2,
-     "games": "4-0",
-     "punten": "84-66",
-     "saldo": 18,
-     "res": [
-      {
-       "code": "ME1",
-       "tegen": [
-        "Jonah Quintens"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-15 21-15"
-      },
-      {
-       "code": "GD1",
-       "tegen": [
-        "Robin Tabeling",
-        "Sterre Bang"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-19 21-17"
       }
      ]
     }
@@ -7974,6 +7978,30 @@
      "code": "GD",
      "label": "Gemengd dubbel",
      "top": [
+      {
+       "names": [
+        "Aram Mahmoud",
+        "Novi Wieland"
+       ],
+       "club": "BC Duinwijck",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-29",
+       "saldo": 13,
+       "res": [
+        {
+         "code": "GD1",
+         "tegen": [
+          "Mark Caljouw",
+          "Jaymie Laurens"
+         ],
+         "tclub": "Dunlop DKC",
+         "w": 1,
+         "score": "21-15 21-14"
+        }
+       ]
+      },
       {
        "names": [
         "Lars Kros",
@@ -14276,5 +14304,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 21:10"
+ "updated": "19-12-2026 21:20"
 }
