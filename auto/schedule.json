@@ -206,7 +206,7 @@
 "start": "2026-11-15T14:00:00",
 "home": "FIT Almere",
 "away": "BC Duinwijck",
-"lineup": true,
+"lineup": false,
 "done_at": "2026-11-15T15:55:34"
 },
 {
@@ -284,7 +284,7 @@
 "home": "Dunlop DKC",
 "away": "BC Duinwijck",
 "lineup": true,
-"done_at": null
+"done_at": "2026-12-19T20:35:44"
 },
 {
 "start": "2026-12-20T14:00:00",
@@ -337,6 +337,13 @@
 },
 {
 "start": "2027-01-23T19:00:00",
+"home": "BC Duinwijck",
+"away": "FIT Almere",
+"lineup": false,
+"done_at": null
+},
+{
+"start": "2027-01-23T19:00:00",
 "home": "Dunlop DKC",
 "away": "BC Drop Shot",
 "lineup": false,
@@ -346,13 +353,6 @@
 "start": "2027-01-23T19:00:00",
 "home": "Velo Badminton",
 "away": "Decorette Amersfoort",
-"lineup": false,
-"done_at": null
-},
-{
-"start": "2027-01-23T19:00:00",
-"home": "BC Duinwijck",
-"away": "FIT Almere",
 "lineup": false,
 "done_at": null
 },

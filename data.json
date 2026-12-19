@@ -109,7 +109,7 @@
   {
    "home": "PK Keukens Roosterse",
    "away": "Velo Badminton",
-   "hs": 3,
+   "hs": 4,
    "as": 3,
    "rows": [
     {
@@ -191,7 +191,9 @@
      "away": [
       "Dion Rovers",
       "Myke Halkema"
-     ]
+     ],
+     "score": "21-14 21-12",
+     "winner": "home"
     },
     {
      "code": "GD2",
@@ -210,7 +212,7 @@
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
    "hs": 1,
-   "as": 6,
+   "as": 7,
    "rows": [
     {
      "code": "MD",
@@ -304,7 +306,9 @@
      "away": [
       "Ties van der Lecq",
       "Florine Wille"
-     ]
+     ],
+     "score": "18-21 23-25",
+     "winner": "away"
     }
    ]
   },
@@ -787,7 +791,7 @@
     {
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
-     "hs": 3,
+     "hs": 4,
      "as": 3,
      "rows": [
       {
@@ -869,7 +873,9 @@
        "away": [
         "Dion Rovers",
         "Myke Halkema"
-       ]
+       ],
+       "score": "21-14 21-12",
+       "winner": "home"
       },
       {
        "code": "GD2",
@@ -888,7 +894,7 @@
      "home": "Dunlop DKC",
      "away": "BC Duinwijck",
      "hs": 1,
-     "as": 6,
+     "as": 7,
      "rows": [
       {
        "code": "MD",
@@ -982,7 +988,9 @@
        "away": [
         "Ties van der Lecq",
         "Florine Wille"
-       ]
+       ],
+       "score": "18-21 23-25",
+       "winner": "away"
       }
      ]
     },
@@ -4803,6 +4811,14 @@
    "date": "23 januari 2027",
    "matches": [
     {
+     "home": "BC Duinwijck",
+     "away": "FIT Almere",
+     "when": "za 23 jan · 19:00",
+     "start": "2027-01-23T19:00:00",
+     "loc": "DEGIRO-hal",
+     "rows": []
+    },
+    {
      "home": "Dunlop DKC",
      "away": "BC Drop Shot",
      "when": "za 23 jan · 19:00",
@@ -4816,14 +4832,6 @@
      "when": "za 23 jan · 19:00",
      "start": "2027-01-23T19:00:00",
      "loc": "VELO hal",
-     "rows": []
-    },
-    {
-     "home": "BC Duinwijck",
-     "away": "FIT Almere",
-     "when": "za 23 jan · 19:00",
-     "start": "2027-01-23T19:00:00",
-     "loc": "DEGIRO-hal",
      "rows": []
     },
     {
@@ -4891,13 +4899,13 @@
   {
    "pos": 1,
    "team": "BC Duinwijck",
-   "pts": 64,
-   "gp": 10,
-   "w": 9,
+   "pts": 71,
+   "gp": 11,
+   "w": 10,
    "g": 0,
    "v": 1,
-   "wed": "64 – 16",
-   "games": "132 – 41"
+   "wed": "71 – 17",
+   "games": "147 – 44"
   },
   {
    "pos": 2,
@@ -4935,13 +4943,13 @@
   {
    "pos": 5,
    "team": "Dunlop DKC",
-   "pts": 37,
-   "gp": 10,
+   "pts": 38,
+   "gp": 11,
    "w": 4,
    "g": 2,
-   "v": 4,
-   "wed": "37 – 43",
-   "games": "93 – 90"
+   "v": 5,
+   "wed": "38 – 50",
+   "games": "96 – 105"
   },
   {
    "pos": 6,
@@ -4982,10 +4990,10 @@
    "pos": 1,
    "speler": "Ties van der Lecq",
    "club": "BC Duinwijck",
-   "w": 15,
-   "gp": 18,
-   "games": "31 – 9",
-   "punten": "801 – 609"
+   "w": 16,
+   "gp": 19,
+   "games": "33 – 9",
+   "punten": "847 – 650"
   },
   {
    "pos": 2,
@@ -5142,6 +5150,15 @@
   },
   {
    "pos": 19,
+   "speler": "Iris van Leijsen",
+   "club": "PK Keukens Roosterse",
+   "w": 10,
+   "gp": 22,
+   "games": "25 – 30",
+   "punten": "1000 – 1016"
+  },
+  {
+   "pos": 20,
    "speler": "Inger Pothuizen",
    "club": "2dA Smashing",
    "w": 9,
@@ -5150,7 +5167,7 @@
    "punten": "671 – 625"
   },
   {
-   "pos": 20,
+   "pos": 21,
    "speler": "Imke van der Aar",
    "club": "BC Drop Shot",
    "w": 9,
@@ -5159,22 +5176,13 @@
    "punten": "636 – 606"
   },
   {
-   "pos": 21,
+   "pos": 22,
    "speler": "Joep Strooper",
    "club": "FIT Almere",
    "w": 9,
    "gp": 18,
    "games": "23 – 20",
    "punten": "795 – 776"
-  },
-  {
-   "pos": 22,
-   "speler": "Iris van Leijsen",
-   "club": "PK Keukens Roosterse",
-   "w": 9,
-   "gp": 21,
-   "games": "23 – 30",
-   "punten": "958 – 990"
   },
   {
    "pos": 23,
@@ -5358,6 +5366,15 @@
   },
   {
    "pos": 43,
+   "speler": "Lieke Maes",
+   "club": "2dA Smashing",
+   "w": 5,
+   "gp": 10,
+   "games": "12 – 13",
+   "punten": "420 – 449"
+  },
+  {
+   "pos": 44,
    "speler": "Flore Vandenhoucke",
    "club": "PK Keukens Roosterse",
    "w": 5,
@@ -5366,7 +5383,7 @@
    "punten": "459 – 486"
   },
   {
-   "pos": 44,
+   "pos": 45,
    "speler": "Sterre Bang",
    "club": "2dA Smashing",
    "w": 5,
@@ -5375,16 +5392,16 @@
    "punten": "510 – 489"
   },
   {
-   "pos": 45,
+   "pos": 46,
    "speler": "Gijs Duijs",
    "club": "Dunlop DKC",
    "w": 5,
-   "gp": 17,
-   "games": "15 – 24",
-   "punten": "686 – 748"
+   "gp": 18,
+   "games": "15 – 26",
+   "punten": "727 – 794"
   },
   {
-   "pos": 46,
+   "pos": 47,
    "speler": "Adith Karthikeyan Priya",
    "club": "BC Duinwijck",
    "w": 4,
@@ -5393,7 +5410,7 @@
    "punten": "168 – 101"
   },
   {
-   "pos": 47,
+   "pos": 48,
    "speler": "Hristomira Popovska",
    "club": "FIT Almere",
    "w": 4,
@@ -5402,7 +5419,7 @@
    "punten": "220 – 172"
   },
   {
-   "pos": 48,
+   "pos": 49,
    "speler": "Florentine Schoffski",
    "club": "PK Keukens Roosterse",
    "w": 4,
@@ -5411,7 +5428,16 @@
    "punten": "245 – 199"
   },
   {
-   "pos": 49,
+   "pos": 50,
+   "speler": "Marcello Kausemann",
+   "club": "PK Keukens Roosterse",
+   "w": 4,
+   "gp": 5,
+   "games": "8 – 3",
+   "punten": "219 – 162"
+  },
+  {
+   "pos": 51,
    "speler": "Clara Lassaux",
    "club": "BC Drop Shot",
    "w": 4,
@@ -5420,7 +5446,7 @@
    "punten": "266 – 227"
   },
   {
-   "pos": 50,
+   "pos": 52,
    "speler": "Esmeralda van Drunen",
    "club": "Decorette Amersfoort",
    "w": 4,
@@ -5429,7 +5455,7 @@
    "punten": "322 – 322"
   },
   {
-   "pos": 51,
+   "pos": 53,
    "speler": "Vihaan Shah",
    "club": "PK Keukens Roosterse",
    "w": 4,
@@ -5438,34 +5464,25 @@
    "punten": "395 – 367"
   },
   {
-   "pos": 52,
-   "speler": "Lieke Maes",
+   "pos": 54,
+   "speler": "Jonah Quintens",
    "club": "2dA Smashing",
    "w": 4,
    "gp": 9,
-   "games": "10 – 13",
-   "punten": "378 – 421"
-  },
-  {
-   "pos": 53,
-   "speler": "Brandon Bessem",
-   "club": "BC Drop Shot",
-   "w": 4,
-   "gp": 12,
-   "games": "10 – 17",
-   "punten": "445 – 513"
-  },
-  {
-   "pos": 54,
-   "speler": "Marcello Kausemann",
-   "club": "PK Keukens Roosterse",
-   "w": 3,
-   "gp": 4,
-   "games": "6 – 3",
-   "punten": "177 – 136"
+   "games": "9 – 10",
+   "punten": "338 – 347"
   },
   {
    "pos": 55,
+   "speler": "Brandon Bessem",
+   "club": "BC Drop Shot",
+   "w": 4,
+   "gp": 13,
+   "games": "10 – 19",
+   "punten": "473 – 555"
+  },
+  {
+   "pos": 56,
    "speler": "Renske Kwakkenbos",
    "club": "Decorette Amersfoort",
    "w": 3,
@@ -5474,22 +5491,13 @@
    "punten": "249 – 245"
   },
   {
-   "pos": 56,
+   "pos": 57,
    "speler": "Shreya Hochscheid",
    "club": "Decorette Amersfoort",
    "w": 3,
    "gp": 7,
    "games": "8 – 10",
    "punten": "343 – 359"
-  },
-  {
-   "pos": 57,
-   "speler": "Jonah Quintens",
-   "club": "2dA Smashing",
-   "w": 3,
-   "gp": 8,
-   "games": "7 – 10",
-   "punten": "296 – 319"
   },
   {
    "pos": 58,
@@ -5511,6 +5519,15 @@
   },
   {
    "pos": 60,
+   "speler": "Florine Wille",
+   "club": "BC Duinwijck",
+   "w": 2,
+   "gp": 2,
+   "games": "4 – 0",
+   "punten": "88 – 78"
+  },
+  {
+   "pos": 61,
    "speler": "Imka Putrama Arlin",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -5519,7 +5536,7 @@
    "punten": "196 – 207"
   },
   {
-   "pos": 61,
+   "pos": 62,
    "speler": "Thijs van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5528,7 +5545,7 @@
    "punten": "184 – 217"
   },
   {
-   "pos": 62,
+   "pos": 63,
    "speler": "Rik Hermans",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5537,7 +5554,7 @@
    "punten": "225 – 253"
   },
   {
-   "pos": 63,
+   "pos": 64,
    "speler": "Dion Hoegen",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -5546,7 +5563,7 @@
    "punten": "322 – 377"
   },
   {
-   "pos": 64,
+   "pos": 65,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
@@ -5555,7 +5572,7 @@
    "punten": "245 – 323"
   },
   {
-   "pos": 65,
+   "pos": 66,
    "speler": "Stefanie Nijsse",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5564,7 +5581,7 @@
    "punten": "271 – 338"
   },
   {
-   "pos": 66,
+   "pos": 67,
    "speler": "Casper Spaans",
    "club": "2dA Smashing",
    "w": 2,
@@ -5573,7 +5590,7 @@
    "punten": "332 – 393"
   },
   {
-   "pos": 67,
+   "pos": 68,
    "speler": "Leonie Rovers",
    "club": "2dA Smashing",
    "w": 2,
@@ -5582,7 +5599,7 @@
    "punten": "411 – 498"
   },
   {
-   "pos": 68,
+   "pos": 69,
    "speler": "Angus Meldrum",
    "club": "Velo Badminton",
    "w": 2,
@@ -5591,7 +5608,7 @@
    "punten": "479 – 590"
   },
   {
-   "pos": 69,
+   "pos": 70,
    "speler": "Rens Lagrouw",
    "club": "Velo Badminton",
    "w": 2,
@@ -5600,22 +5617,13 @@
    "punten": "596 – 815"
   },
   {
-   "pos": 70,
+   "pos": 71,
    "speler": "Myke Halkema",
    "club": "Velo Badminton",
    "w": 2,
-   "gp": 21,
-   "games": "9 – 40",
-   "punten": "794 – 998"
-  },
-  {
-   "pos": 71,
-   "speler": "Florine Wille",
-   "club": "BC Duinwijck",
-   "w": 1,
-   "gp": 1,
-   "games": "2 – 0",
-   "punten": "42 – 37"
+   "gp": 22,
+   "games": "9 – 42",
+   "punten": "820 – 1040"
   },
   {
    "pos": 72,
@@ -5673,15 +5681,6 @@
   },
   {
    "pos": 78,
-   "speler": "Liselotte van Balen",
-   "club": "Dunlop DKC",
-   "w": 1,
-   "gp": 3,
-   "games": "3 – 5",
-   "punten": "145 – 167"
-  },
-  {
-   "pos": 79,
    "speler": "Sander Prenen",
    "club": "PK Keukens Roosterse",
    "w": 1,
@@ -5690,13 +5689,22 @@
    "punten": "128 – 136"
   },
   {
-   "pos": 80,
+   "pos": 79,
    "speler": "Daphne van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 1,
    "gp": 3,
    "games": "2 – 5",
    "punten": "116 – 126"
+  },
+  {
+   "pos": 80,
+   "speler": "Liselotte van Balen",
+   "club": "Dunlop DKC",
+   "w": 1,
+   "gp": 4,
+   "games": "3 – 7",
+   "punten": "186 – 213"
   },
   {
    "pos": 81,
@@ -5748,9 +5756,9 @@
    "speler": "Dion Rovers",
    "club": "Velo Badminton",
    "w": 1,
-   "gp": 10,
-   "games": "5 – 19",
-   "punten": "380 – 493"
+   "gp": 11,
+   "games": "5 – 21",
+   "punten": "406 – 535"
   },
   {
    "pos": 87,
@@ -5781,6 +5789,15 @@
   },
   {
    "pos": 90,
+   "speler": "Laura de Haan",
+   "club": "BC Drop Shot",
+   "w": 0,
+   "gp": 1,
+   "games": "0 – 2",
+   "punten": "28 – 42"
+  },
+  {
+   "pos": 91,
    "speler": "Dennis Eversdijk",
    "club": "Velo Badminton",
    "w": 0,
@@ -5789,7 +5806,7 @@
    "punten": "31 – 47"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Manon Middendorp",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5798,7 +5815,7 @@
    "punten": "26 – 42"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Beau Ritzen",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5807,7 +5824,7 @@
    "punten": "25 – 42"
   },
   {
-   "pos": 93,
+   "pos": 94,
    "speler": "Senna van den Beukel",
    "club": "Velo Badminton",
    "w": 0,
@@ -5816,7 +5833,7 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 94,
+   "pos": 95,
    "speler": "Aditi Prabhudesai",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5825,7 +5842,7 @@
    "punten": "65 – 84"
   },
   {
-   "pos": 95,
+   "pos": 96,
    "speler": "Nienke van der Werf",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5834,7 +5851,7 @@
    "punten": "54 – 84"
   },
   {
-   "pos": 96,
+   "pos": 97,
    "speler": "Ruben Hoksbergen",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5843,7 +5860,7 @@
    "punten": "53 – 84"
   },
   {
-   "pos": 97,
+   "pos": 98,
    "speler": "Xandra Stelling",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5852,7 +5869,7 @@
    "punten": "51 – 84"
   },
   {
-   "pos": 98,
+   "pos": 99,
    "speler": "Chloë Li",
    "club": "Velo Badminton",
    "w": 0,
@@ -5861,7 +5878,7 @@
    "punten": "48 – 84"
   },
   {
-   "pos": 99,
+   "pos": 100,
    "speler": "Djayden Annema",
    "club": "FIT Almere",
    "w": 0,
@@ -5870,7 +5887,7 @@
    "punten": "46 – 84"
   },
   {
-   "pos": 100,
+   "pos": 101,
    "speler": "Lennart Bijkerk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5879,7 +5896,7 @@
    "punten": "44 – 84"
   },
   {
-   "pos": 101,
+   "pos": 102,
    "speler": "Tess Schwartz",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5888,7 +5905,7 @@
    "punten": "37 – 84"
   },
   {
-   "pos": 102,
+   "pos": 103,
    "speler": "Jop de Keijzer",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5897,7 +5914,7 @@
    "punten": "104 – 143"
   },
   {
-   "pos": 103,
+   "pos": 104,
    "speler": "Lien Lammertyn",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5906,7 +5923,7 @@
    "punten": "85 – 126"
   },
   {
-   "pos": 104,
+   "pos": 105,
    "speler": "Chloe Tsai",
    "club": "BC Drop Shot",
    "w": 0,
@@ -5915,7 +5932,7 @@
    "punten": "160 – 243"
   },
   {
-   "pos": 105,
+   "pos": 106,
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
@@ -5929,10 +5946,10 @@
    "pos": 1,
    "speler": "Ties van der Lecq",
    "club": "BC Duinwijck",
-   "w": 15,
-   "gp": 18,
-   "games": "31 – 9",
-   "punten": "801 – 609"
+   "w": 16,
+   "gp": 19,
+   "games": "33 – 9",
+   "punten": "847 – 650"
   },
   {
    "pos": 2,
@@ -6035,10 +6052,10 @@
   "Timo Stoffelen": 3970,
   "Mark Caljouw": 5756,
   "Tammi van Wonterghem": 5157,
+  "Iris van Leijsen": 5341,
   "Inger Pothuizen": 5196,
   "Imke van der Aar": 5159,
   "Joep Strooper": 4885,
-  "Iris van Leijsen": 5341,
   "Iben Bergstein": 5163,
   "Noah Haase": 4884,
   "Ade Resky Dwicahyo": 5335,
@@ -6059,23 +6076,24 @@
   "Lieke van Parys": 5753,
   "Mette Kool": 3965,
   "Xenia Koelmel": 5348,
+  "Lieke Maes": 5198,
   "Flore Vandenhoucke": 5340,
   "Sterre Bang": 5197,
   "Gijs Duijs": 5758,
   "Adith Karthikeyan Priya": 3972,
   "Hristomira Popovska": 4866,
   "Florentine Schoffski": 5339,
+  "Marcello Kausemann": 5337,
   "Clara Lassaux": 5158,
   "Esmeralda van Drunen": 4757,
   "Vihaan Shah": 5345,
-  "Lieke Maes": 5198,
+  "Jonah Quintens": 5203,
   "Brandon Bessem": 5155,
-  "Marcello Kausemann": 5337,
   "Renske Kwakkenbos": 4777,
   "Shreya Hochscheid": 4759,
-  "Jonah Quintens": 5203,
   "Nick Fransman": 5152,
   "Thomas Sibbald": 5759,
+  "Florine Wille": 3964,
   "Imka Putrama Arlin": 4762,
   "Thijs van den Berg": 5343,
   "Rik Hermans": 5342,
@@ -6087,16 +6105,15 @@
   "Angus Meldrum": 5079,
   "Rens Lagrouw": 5078,
   "Myke Halkema": 5074,
-  "Florine Wille": 3964,
   "William Villeger": 5162,
   "Nikki Pobezin": 5353,
   "Yuanyuan Jiang": 5084,
   "Ilse Stoffelen": 4880,
   "Teun Yntema": 3968,
   "Sean Fanseda": 5114,
-  "Liselotte van Balen": 5761,
   "Sander Prenen": 5346,
   "Daphne van den Berg": 5352,
+  "Liselotte van Balen": 5761,
   "Alexander Roovers": 5360,
   "Nagasharan Podala Vengatesh": 5763,
   "Berend van Brenk": 4750,
@@ -6106,6 +6123,7 @@
   "Mees Janssen": 5077,
   "Quinn Jens": 4872,
   "Vincent de Vries": 5206,
+  "Laura de Haan": 5102,
   "Dennis Eversdijk": 5070,
   "Manon Middendorp": 5350,
   "Beau Ritzen": 5351,
@@ -6215,8 +6233,8 @@
      "speler": "Ties van der Lecq",
      "e": "–",
      "d": "8 – 2",
-     "m": "7 – 1",
-     "tot": "15/18"
+     "m": "8 – 1",
+     "tot": "16/19"
     },
     {
      "pos": 2,
@@ -6303,8 +6321,8 @@
      "speler": "Florine Wille",
      "e": "1 – 0",
      "d": "–",
-     "m": "–",
-     "tot": "1/1"
+     "m": "1 – 0",
+     "tot": "2/2"
     },
     {
      "pos": 13,
@@ -6542,8 +6560,8 @@
      "speler": "Iris van Leijsen",
      "e": "0 – 1",
      "d": "5 – 6",
-     "m": "4 – 5",
-     "tot": "9/21"
+     "m": "5 – 5",
+     "tot": "10/22"
     },
     {
      "pos": 2,
@@ -6595,19 +6613,19 @@
     },
     {
      "pos": 8,
+     "speler": "Marcello Kausemann",
+     "e": "–",
+     "d": "2 – 0",
+     "m": "2 – 1",
+     "tot": "4/5"
+    },
+    {
+     "pos": 9,
      "speler": "Vihaan Shah",
      "e": "4 – 4",
      "d": "–",
      "m": "–",
      "tot": "4/8"
-    },
-    {
-     "pos": 9,
-     "speler": "Marcello Kausemann",
-     "e": "–",
-     "d": "2 – 0",
-     "m": "1 – 1",
-     "tot": "3/4"
     },
     {
      "pos": 10,
@@ -6739,8 +6757,8 @@
      "speler": "Gijs Duijs",
      "e": "–",
      "d": "2 – 7",
-     "m": "3 – 5",
-     "tot": "5/17"
+     "m": "3 – 6",
+     "tot": "5/18"
     },
     {
      "pos": 7,
@@ -6755,8 +6773,8 @@
      "speler": "Liselotte van Balen",
      "e": "0 – 1",
      "d": "1 – 0",
-     "m": "0 – 1",
-     "tot": "1/3"
+     "m": "0 – 2",
+     "tot": "1/4"
     },
     {
      "pos": 9,
@@ -7050,16 +7068,16 @@
      "speler": "Myke Halkema",
      "e": "–",
      "d": "1 – 10",
-     "m": "1 – 9",
-     "tot": "2/21"
+     "m": "1 – 10",
+     "tot": "2/22"
     },
     {
      "pos": 7,
      "speler": "Dion Rovers",
      "e": "1 – 4",
      "d": "–",
-     "m": "0 – 5",
-     "tot": "1/10"
+     "m": "0 – 6",
+     "tot": "1/11"
     },
     {
      "pos": 8,
@@ -7590,6 +7608,39 @@
    "speler": [
     {
      "names": [
+      "Marcello Kausemann"
+     ],
+     "club": "PK Keukens Roosterse",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-49",
+     "saldo": 35,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Luca Wiechmann",
+        "Rens Lagrouw"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-10 21-13"
+      },
+      {
+       "code": "GD1",
+       "tegen": [
+        "Dion Rovers",
+        "Myke Halkema"
+       ],
+       "tclub": "Velo Badminton",
+       "w": 1,
+       "score": "21-14 21-12"
+      }
+     ]
+    },
+    {
+     "names": [
       "Aram Mahmoud"
      ],
      "club": "BC Duinwijck",
@@ -7649,38 +7700,6 @@
        "tclub": "2dA Smashing",
        "w": 1,
        "score": "21-19 21-11"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Andy Buijk"
-     ],
-     "club": "BC Drop Shot",
-     "w": 2,
-     "p": 2,
-     "games": "4-0",
-     "punten": "86-66",
-     "saldo": 20,
-     "res": [
-      {
-       "code": "MD",
-       "tegen": [
-        "Robin Tabeling",
-        "Casper Spaans"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "23-21 21-18"
-      },
-      {
-       "code": "ME2",
-       "tegen": [
-        "Casper Spaans"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-11 21-16"
       }
      ]
     }
@@ -7992,6 +8011,30 @@
      "top": [
       {
        "names": [
+        "Marcello Kausemann",
+        "Iris van Leijsen"
+       ],
+       "club": "PK Keukens Roosterse",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-26",
+       "saldo": 16,
+       "res": [
+        {
+         "code": "GD1",
+         "tegen": [
+          "Dion Rovers",
+          "Myke Halkema"
+         ],
+         "tclub": "Velo Badminton",
+         "w": 1,
+         "score": "21-14 21-12"
+        }
+       ]
+      },
+      {
+       "names": [
         "Jonah Quintens",
         "Lieke Maes"
        ],
@@ -8035,30 +8078,6 @@
          "tclub": "Dunlop DKC",
          "w": 1,
          "score": "21-15 21-14"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Lars Kros",
-        "Imke van der Aar"
-       ],
-       "club": "BC Drop Shot",
-       "w": 1,
-       "p": 1,
-       "games": "2-0",
-       "punten": "42-36",
-       "saldo": 6,
-       "res": [
-        {
-         "code": "GD1",
-         "tegen": [
-          "Robin Tabeling",
-          "Sterre Bang"
-         ],
-         "tclub": "2dA Smashing",
-         "w": 1,
-         "score": "21-19 21-17"
         }
        ]
       }
@@ -12932,6 +12951,13 @@
       "pid": 7896208
      },
      {
+      "r": 170,
+      "n": "Laura de Haan",
+      "pt": 2565,
+      "w": 9,
+      "pid": 1021182
+     },
+     {
       "r": 177,
       "n": "Lieke van Parys",
       "pt": 2520,
@@ -13565,6 +13591,13 @@
       "pt": 2880,
       "w": 5,
       "pid": 1706936
+     },
+     {
+      "r": 216,
+      "n": "Laura de Haan",
+      "pt": 2609,
+      "w": 10,
+      "pid": 1021182
      },
      {
       "r": 249,
@@ -14258,6 +14291,7 @@
    "Kelly van Buiten",
    "Kirsten de Wit",
    "Lars Kros",
+   "Laura de Haan",
    "Lennart Bijkerk",
    "Leonie Rovers",
    "Lieke Maes",
@@ -14314,11 +14348,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Lieke Maes",
-   "Brandon Bessem",
-   "Jonah Quintens"
-  ]
+  "afwijkingen": []
  },
- "updated": "19-12-2026 21:30"
+ "updated": "19-12-2026 21:35"
 }
