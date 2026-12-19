@@ -187,8 +187,8 @@
   {
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
-   "hs": "",
-   "as": "",
+   "hs": 1,
+   "as": 0,
    "rows": [
     {
      "code": "MD",
@@ -210,7 +210,9 @@
      "away": [
       "Chloë Mayer",
       "Novi Wieland"
-     ]
+     ],
+     "score": "21-17 14-21 21-18",
+     "winner": "home"
     },
     {
      "code": "ME1",
@@ -829,8 +831,8 @@
     {
      "home": "Dunlop DKC",
      "away": "BC Duinwijck",
-     "hs": "",
-     "as": "",
+     "hs": 1,
+     "as": 0,
      "rows": [
       {
        "code": "MD",
@@ -852,7 +854,9 @@
        "away": [
         "Chloë Mayer",
         "Novi Wieland"
-       ]
+       ],
+       "score": "21-17 14-21 21-18",
+       "winner": "home"
       },
       {
        "code": "ME1",
@@ -4962,21 +4966,21 @@
   },
   {
    "pos": 7,
-   "speler": "Chloë Mayer",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 11,
-   "games": "22 – 1",
-   "punten": "479 – 282"
-  },
-  {
-   "pos": 8,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
    "gp": 11,
    "games": "22 – 1",
    "punten": "479 – 309"
+  },
+  {
+   "pos": 8,
+   "speler": "Chloë Mayer",
+   "club": "BC Duinwijck",
+   "w": 11,
+   "gp": 12,
+   "games": "23 – 3",
+   "punten": "535 – 338"
   },
   {
    "pos": 9,
@@ -5007,6 +5011,15 @@
   },
   {
    "pos": 12,
+   "speler": "Jaymie Laurens",
+   "club": "Dunlop DKC",
+   "w": 11,
+   "gp": 21,
+   "games": "27 – 21",
+   "punten": "826 – 872"
+  },
+  {
+   "pos": 13,
    "speler": "Aram Mahmoud",
    "club": "BC Duinwijck",
    "w": 10,
@@ -5015,7 +5028,7 @@
    "punten": "523 – 423"
   },
   {
-   "pos": 13,
+   "pos": 14,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 10,
@@ -5024,22 +5037,13 @@
    "punten": "622 – 553"
   },
   {
-   "pos": 14,
+   "pos": 15,
    "speler": "Mark Caljouw",
    "club": "Dunlop DKC",
    "w": 10,
    "gp": 16,
    "games": "22 – 13",
    "punten": "612 – 589"
-  },
-  {
-   "pos": 15,
-   "speler": "Jaymie Laurens",
-   "club": "Dunlop DKC",
-   "w": 10,
-   "gp": 20,
-   "games": "25 – 20",
-   "punten": "770 – 816"
   },
   {
    "pos": 16,
@@ -5271,9 +5275,9 @@
    "speler": "Novi Wieland",
    "club": "BC Duinwijck",
    "w": 5,
-   "gp": 9,
-   "games": "12 – 9",
-   "punten": "376 – 341"
+   "gp": 10,
+   "games": "13 – 11",
+   "punten": "432 – 397"
   },
   {
    "pos": 42,
@@ -5610,6 +5614,15 @@
   },
   {
    "pos": 79,
+   "speler": "Liselotte van Balen",
+   "club": "Dunlop DKC",
+   "w": 1,
+   "gp": 3,
+   "games": "3 – 5",
+   "punten": "145 – 167"
+  },
+  {
+   "pos": 80,
    "speler": "Alexander Roovers",
    "club": "PK Keukens Roosterse",
    "w": 1,
@@ -5618,7 +5631,7 @@
    "punten": "177 – 210"
   },
   {
-   "pos": 80,
+   "pos": 81,
    "speler": "Nagasharan Podala Vengatesh",
    "club": "Dunlop DKC",
    "w": 1,
@@ -5627,7 +5640,7 @@
    "punten": "153 – 195"
   },
   {
-   "pos": 81,
+   "pos": 82,
    "speler": "Maureen Zewald",
    "club": "2dA Smashing",
    "w": 1,
@@ -5636,7 +5649,7 @@
    "punten": "194 – 305"
   },
   {
-   "pos": 82,
+   "pos": 83,
    "speler": "Mandy Duijndam",
    "club": "BC Drop Shot",
    "w": 1,
@@ -5645,7 +5658,7 @@
    "punten": "326 – 414"
   },
   {
-   "pos": 83,
+   "pos": 84,
    "speler": "Berend van Brenk",
    "club": "Decorette Amersfoort",
    "w": 1,
@@ -5654,7 +5667,7 @@
    "punten": "256 – 346"
   },
   {
-   "pos": 84,
+   "pos": 85,
    "speler": "Dion Rovers",
    "club": "Velo Badminton",
    "w": 1,
@@ -5663,7 +5676,7 @@
    "punten": "380 – 493"
   },
   {
-   "pos": 85,
+   "pos": 86,
    "speler": "Quinn Jens",
    "club": "FIT Almere",
    "w": 0,
@@ -5672,7 +5685,7 @@
    "punten": "34 – 42"
   },
   {
-   "pos": 86,
+   "pos": 87,
    "speler": "Vincent de Vries",
    "club": "2dA Smashing",
    "w": 0,
@@ -5681,7 +5694,7 @@
    "punten": "33 – 42"
   },
   {
-   "pos": 87,
+   "pos": 88,
    "speler": "Aditi Prabhudesai",
    "club": "Dunlop DKC",
    "w": 0,
@@ -5690,7 +5703,7 @@
    "punten": "28 – 42"
   },
   {
-   "pos": 88,
+   "pos": 89,
    "speler": "Dennis Eversdijk",
    "club": "Velo Badminton",
    "w": 0,
@@ -5699,7 +5712,7 @@
    "punten": "31 – 47"
   },
   {
-   "pos": 89,
+   "pos": 90,
    "speler": "Manon Middendorp",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5708,7 +5721,7 @@
    "punten": "26 – 42"
   },
   {
-   "pos": 90,
+   "pos": 91,
    "speler": "Beau Ritzen",
    "club": "PK Keukens Roosterse",
    "w": 0,
@@ -5717,7 +5730,7 @@
    "punten": "25 – 42"
   },
   {
-   "pos": 91,
+   "pos": 92,
    "speler": "Senna van den Beukel",
    "club": "Velo Badminton",
    "w": 0,
@@ -5726,22 +5739,13 @@
    "punten": "23 – 42"
   },
   {
-   "pos": 92,
+   "pos": 93,
    "speler": "Tess Schwartz",
    "club": "Dunlop DKC",
    "w": 0,
    "gp": 1,
    "games": "0 – 2",
    "punten": "22 – 42"
-  },
-  {
-   "pos": 93,
-   "speler": "Liselotte van Balen",
-   "club": "Dunlop DKC",
-   "w": 0,
-   "gp": 2,
-   "games": "1 – 4",
-   "punten": "89 – 111"
   },
   {
    "pos": 94,
@@ -5900,21 +5904,21 @@
   },
   {
    "pos": 7,
-   "speler": "Chloë Mayer",
-   "club": "BC Duinwijck",
-   "w": 11,
-   "gp": 11,
-   "games": "22 – 1",
-   "punten": "479 – 282"
-  },
-  {
-   "pos": 8,
    "speler": "Brian Wassink",
    "club": "BC Duinwijck",
    "w": 11,
    "gp": 11,
    "games": "22 – 1",
    "punten": "479 – 309"
+  },
+  {
+   "pos": 8,
+   "speler": "Chloë Mayer",
+   "club": "BC Duinwijck",
+   "w": 11,
+   "gp": 12,
+   "games": "23 – 3",
+   "punten": "535 – 338"
   },
   {
    "pos": 9,
@@ -5942,15 +5946,15 @@
   "Flora Wang": 5754,
   "Dyon van Wijlick": 4886,
   "Diede Odijk": 4879,
-  "Chloë Mayer": 3978,
   "Brian Wassink": 3971,
+  "Chloë Mayer": 3978,
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
   "Dennis Koppen": 4883,
+  "Jaymie Laurens": 5755,
   "Aram Mahmoud": 3952,
   "Ruben Jille": 4748,
   "Mark Caljouw": 5756,
-  "Jaymie Laurens": 5755,
   "Andy Buijk": 5154,
   "Joep Strooper": 4885,
   "Tammi van Wonterghem": 5157,
@@ -6014,6 +6018,7 @@
   "Daphne van den Berg": 5352,
   "Teun Yntema": 3968,
   "Sean Fanseda": 5114,
+  "Liselotte van Balen": 5761,
   "Alexander Roovers": 5360,
   "Nagasharan Podala Vengatesh": 5763,
   "Maureen Zewald": 5199,
@@ -6028,7 +6033,6 @@
   "Beau Ritzen": 5351,
   "Senna van den Beukel": 5072,
   "Tess Schwartz": 5780,
-  "Liselotte van Balen": 5761,
   "Nienke van der Werf": 5784,
   "Ruben Hoksbergen": 4761,
   "Xandra Stelling": 4758,
@@ -6146,18 +6150,18 @@
     },
     {
      "pos": 3,
-     "speler": "Chloë Mayer",
-     "e": "10 – 0",
-     "d": "1 – 0",
-     "m": "–",
-     "tot": "11/11"
-    },
-    {
-     "pos": 4,
      "speler": "Meerte Loos",
      "e": "–",
      "d": "5 – 1",
      "m": "6 – 0",
+     "tot": "11/12"
+    },
+    {
+     "pos": 4,
+     "speler": "Chloë Mayer",
+     "e": "10 – 0",
+     "d": "1 – 1",
+     "m": "–",
      "tot": "11/12"
     },
     {
@@ -6204,9 +6208,9 @@
      "pos": 10,
      "speler": "Novi Wieland",
      "e": "4 – 3",
-     "d": "–",
+     "d": "0 – 1",
      "m": "1 – 1",
-     "tot": "5/9"
+     "tot": "5/10"
     },
     {
      "pos": 11,
@@ -6606,19 +6610,19 @@
     },
     {
      "pos": 2,
+     "speler": "Jaymie Laurens",
+     "e": "–",
+     "d": "6 – 5",
+     "m": "5 – 5",
+     "tot": "11/21"
+    },
+    {
+     "pos": 3,
      "speler": "Mark Caljouw",
      "e": "5 – 2",
      "d": "1 – 0",
      "m": "4 – 4",
      "tot": "10/16"
-    },
-    {
-     "pos": 3,
-     "speler": "Jaymie Laurens",
-     "e": "–",
-     "d": "5 – 5",
-     "m": "5 – 5",
-     "tot": "10/20"
     },
     {
      "pos": 4,
@@ -6654,6 +6658,14 @@
     },
     {
      "pos": 8,
+     "speler": "Liselotte van Balen",
+     "e": "0 – 1",
+     "d": "1 – 0",
+     "m": "0 – 1",
+     "tot": "1/3"
+    },
+    {
+     "pos": 9,
      "speler": "Nagasharan Podala Vengatesh",
      "e": "1 – 2",
      "d": "0 – 2",
@@ -6661,7 +6673,7 @@
      "tot": "1/5"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "speler": "Tess Schwartz",
      "e": "0 – 1",
      "d": "–",
@@ -6669,20 +6681,12 @@
      "tot": "0/1"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "speler": "Aditi Prabhudesai",
      "e": "0 – 1",
      "d": "–",
      "m": "–",
      "tot": "0/1"
-    },
-    {
-     "pos": 11,
-     "speler": "Liselotte van Balen",
-     "e": "0 – 1",
-     "d": "–",
-     "m": "0 – 1",
-     "tot": "0/2"
     },
     {
      "pos": 12,
@@ -7679,25 +7683,49 @@
       },
       {
        "names": [
-        "Inger Pothuizen",
-        "Sterre Bang"
+        "Jaymie Laurens",
+        "Liselotte van Balen"
        ],
-       "club": "2dA Smashing",
-       "w": 0,
+       "club": "Dunlop DKC",
+       "w": 1,
        "p": 1,
-       "games": "0-2",
-       "punten": "33-42",
-       "saldo": -9,
+       "games": "2-1",
+       "punten": "56-56",
+       "saldo": 0,
        "res": [
         {
          "code": "VD",
          "tegen": [
-          "Imke van der Aar",
-          "Tammi van Wonterghem"
+          "Chloë Mayer",
+          "Novi Wieland"
          ],
-         "tclub": "BC Drop Shot",
+         "tclub": "BC Duinwijck",
+         "w": 1,
+         "score": "21-17 14-21 21-18"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Chloë Mayer",
+        "Novi Wieland"
+       ],
+       "club": "BC Duinwijck",
+       "w": 0,
+       "p": 1,
+       "games": "1-2",
+       "punten": "56-56",
+       "saldo": 0,
+       "res": [
+        {
+         "code": "VD",
+         "tegen": [
+          "Jaymie Laurens",
+          "Liselotte van Balen"
+         ],
+         "tclub": "Dunlop DKC",
          "w": 0,
-         "score": "16-21 17-21"
+         "score": "17-21 21-14 18-21"
         }
        ]
       }
@@ -9349,28 +9377,6 @@
      "top": [
       {
        "names": [
-        "Amy Tan"
-       ],
-       "club": "Velo Badminton",
-       "w": 1,
-       "p": 1,
-       "games": "2-0",
-       "punten": "42-21",
-       "saldo": 21,
-       "res": [
-        {
-         "code": "VE1",
-         "tegen": [
-          "Maureen Zewald"
-         ],
-         "tclub": "2dA Smashing",
-         "w": 1,
-         "score": "21-12 21-9"
-        }
-       ]
-      },
-      {
-       "names": [
         "Alida Chen"
        ],
        "club": "FIT Almere",
@@ -9388,6 +9394,28 @@
          "tclub": "Dunlop DKC",
          "w": 1,
          "score": "21-8 21-13"
+        }
+       ]
+      },
+      {
+       "names": [
+        "Amy Tan"
+       ],
+       "club": "Velo Badminton",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-21",
+       "saldo": 21,
+       "res": [
+        {
+         "code": "VE1",
+         "tegen": [
+          "Maureen Zewald"
+         ],
+         "tclub": "2dA Smashing",
+         "w": 1,
+         "score": "21-12 21-9"
         }
        ]
       },
@@ -13938,5 +13966,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 19:35"
+ "updated": "19-12-2026 19:45"
 }
