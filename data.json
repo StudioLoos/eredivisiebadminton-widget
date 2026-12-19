@@ -107,108 +107,6 @@
    ]
   },
   {
-   "home": "PK Keukens Roosterse",
-   "away": "Velo Badminton",
-   "hs": 4,
-   "as": 3,
-   "rows": [
-    {
-     "code": "MD",
-     "home": [
-      "Noah Jongen",
-      "Marcello Kausemann"
-     ],
-     "away": [
-      "Luca Wiechmann",
-      "Rens Lagrouw"
-     ],
-     "score": "21-10 21-13",
-     "winner": "home"
-    },
-    {
-     "code": "VD",
-     "home": [
-      "Iris van Leijsen",
-      "Florentine Schoffski"
-     ],
-     "away": [
-      "Myke Halkema",
-      "Veda Diemel"
-     ],
-     "score": "15-21 21-16 21-9",
-     "winner": "home"
-    },
-    {
-     "code": "ME1",
-     "home": [
-      "Vihaan Shah"
-     ],
-     "away": [
-      "Angus Meldrum"
-     ],
-     "score": "21-11 12-21 21-12",
-     "winner": "home"
-    },
-    {
-     "code": "VE1",
-     "home": [
-      "Stefanie Nijsse"
-     ],
-     "away": [
-      "Amy Tan"
-     ],
-     "score": "15-21 14-21",
-     "winner": "away"
-    },
-    {
-     "code": "ME2",
-     "home": [
-      "Sander Prenen"
-     ],
-     "away": [
-      "Mees Janssen"
-     ],
-     "score": "14-21 18-21",
-     "winner": "away"
-    },
-    {
-     "code": "VE2",
-     "home": [
-      "Daphne van den Berg"
-     ],
-     "away": [
-      "Veda Diemel"
-     ],
-     "score": "19-21 11-21",
-     "winner": "away"
-    },
-    {
-     "code": "GD1",
-     "home": [
-      "Marcello Kausemann",
-      "Iris van Leijsen"
-     ],
-     "away": [
-      "Dion Rovers",
-      "Myke Halkema"
-     ],
-     "score": "21-14 21-12",
-     "winner": "home"
-    },
-    {
-     "code": "GD2",
-     "home": [
-      "Noah Jongen",
-      "Stefanie Nijsse"
-     ],
-     "away": [
-      "Angus Meldrum",
-      "Amy Tan"
-     ]
-    }
-   ]
-  },
-  {
    "home": "Dunlop DKC",
    "away": "BC Duinwijck",
    "hs": 1,
@@ -308,6 +206,110 @@
       "Florine Wille"
      ],
      "score": "18-21 23-25",
+     "winner": "away"
+    }
+   ]
+  },
+  {
+   "home": "PK Keukens Roosterse",
+   "away": "Velo Badminton",
+   "hs": 4,
+   "as": 4,
+   "rows": [
+    {
+     "code": "MD",
+     "home": [
+      "Noah Jongen",
+      "Marcello Kausemann"
+     ],
+     "away": [
+      "Luca Wiechmann",
+      "Rens Lagrouw"
+     ],
+     "score": "21-10 21-13",
+     "winner": "home"
+    },
+    {
+     "code": "VD",
+     "home": [
+      "Iris van Leijsen",
+      "Florentine Schoffski"
+     ],
+     "away": [
+      "Myke Halkema",
+      "Veda Diemel"
+     ],
+     "score": "15-21 21-16 21-9",
+     "winner": "home"
+    },
+    {
+     "code": "ME1",
+     "home": [
+      "Vihaan Shah"
+     ],
+     "away": [
+      "Angus Meldrum"
+     ],
+     "score": "21-11 12-21 21-12",
+     "winner": "home"
+    },
+    {
+     "code": "VE1",
+     "home": [
+      "Stefanie Nijsse"
+     ],
+     "away": [
+      "Amy Tan"
+     ],
+     "score": "15-21 14-21",
+     "winner": "away"
+    },
+    {
+     "code": "ME2",
+     "home": [
+      "Sander Prenen"
+     ],
+     "away": [
+      "Mees Janssen"
+     ],
+     "score": "14-21 18-21",
+     "winner": "away"
+    },
+    {
+     "code": "VE2",
+     "home": [
+      "Daphne van den Berg"
+     ],
+     "away": [
+      "Veda Diemel"
+     ],
+     "score": "19-21 11-21",
+     "winner": "away"
+    },
+    {
+     "code": "GD1",
+     "home": [
+      "Marcello Kausemann",
+      "Iris van Leijsen"
+     ],
+     "away": [
+      "Dion Rovers",
+      "Myke Halkema"
+     ],
+     "score": "21-14 21-12",
+     "winner": "home"
+    },
+    {
+     "code": "GD2",
+     "home": [
+      "Noah Jongen",
+      "Stefanie Nijsse"
+     ],
+     "away": [
+      "Angus Meldrum",
+      "Amy Tan"
+     ],
+     "score": "19-21 15-21",
      "winner": "away"
     }
    ]
@@ -792,7 +794,7 @@
      "home": "PK Keukens Roosterse",
      "away": "Velo Badminton",
      "hs": 4,
-     "as": 3,
+     "as": 4,
      "rows": [
       {
        "code": "MD",
@@ -886,7 +888,9 @@
        "away": [
         "Angus Meldrum",
         "Amy Tan"
-       ]
+       ],
+       "score": "19-21 15-21",
+       "winner": "away"
       }
      ]
     },
@@ -4819,6 +4823,14 @@
      "rows": []
     },
     {
+     "home": "PK Keukens Roosterse",
+     "away": "2dA Smashing",
+     "when": "za 23 jan · 19:00",
+     "start": "2027-01-23T19:00:00",
+     "loc": "Albertzaal",
+     "rows": []
+    },
+    {
      "home": "Dunlop DKC",
      "away": "BC Drop Shot",
      "when": "za 23 jan · 19:00",
@@ -4832,14 +4844,6 @@
      "when": "za 23 jan · 19:00",
      "start": "2027-01-23T19:00:00",
      "loc": "VELO hal",
-     "rows": []
-    },
-    {
-     "home": "PK Keukens Roosterse",
-     "away": "2dA Smashing",
-     "when": "za 23 jan · 19:00",
-     "start": "2027-01-23T19:00:00",
-     "loc": "Albertzaal",
      "rows": []
     }
    ]
@@ -4932,13 +4936,13 @@
   {
    "pos": 4,
    "team": "PK Keukens Roosterse",
-   "pts": 38,
-   "gp": 10,
+   "pts": 42,
+   "gp": 11,
    "w": 4,
-   "g": 1,
+   "g": 2,
    "v": 5,
-   "wed": "38 – 42",
-   "games": "90 – 100"
+   "wed": "42 – 46",
+   "games": "98 – 110"
   },
   {
    "pos": 5,
@@ -4976,13 +4980,13 @@
   {
    "pos": 8,
    "team": "Velo Badminton",
-   "pts": 19,
-   "gp": 10,
+   "pts": 23,
+   "gp": 11,
    "w": 1,
-   "g": 0,
+   "g": 1,
    "v": 9,
-   "wed": "19 – 61",
-   "games": "51 – 132"
+   "wed": "23 – 65",
+   "games": "61 – 140"
   }
  ],
  "spelers": [
@@ -5186,6 +5190,15 @@
   },
   {
    "pos": 23,
+   "speler": "Amy Tan",
+   "club": "Velo Badminton",
+   "w": 9,
+   "gp": 20,
+   "games": "21 – 25",
+   "punten": "811 – 802"
+  },
+  {
+   "pos": 24,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 8,
@@ -5194,7 +5207,7 @@
    "punten": "357 – 262"
   },
   {
-   "pos": 24,
+   "pos": 25,
    "speler": "Noah Haase",
    "club": "FIT Almere",
    "w": 8,
@@ -5203,7 +5216,7 @@
    "punten": "364 – 260"
   },
   {
-   "pos": 25,
+   "pos": 26,
    "speler": "Ade Resky Dwicahyo",
    "club": "PK Keukens Roosterse",
    "w": 8,
@@ -5212,7 +5225,7 @@
    "punten": "390 – 293"
   },
   {
-   "pos": 26,
+   "pos": 27,
    "speler": "Robin Tabeling",
    "club": "2dA Smashing",
    "w": 8,
@@ -5221,7 +5234,7 @@
    "punten": "636 – 546"
   },
   {
-   "pos": 27,
+   "pos": 28,
    "speler": "Kelly van Buiten",
    "club": "Decorette Amersfoort",
    "w": 8,
@@ -5230,22 +5243,13 @@
    "punten": "676 – 721"
   },
   {
-   "pos": 28,
+   "pos": 29,
    "speler": "Lars Kros",
    "club": "BC Drop Shot",
    "w": 8,
    "gp": 17,
    "games": "18 – 21",
    "punten": "710 – 720"
-  },
-  {
-   "pos": 29,
-   "speler": "Amy Tan",
-   "club": "Velo Badminton",
-   "w": 8,
-   "gp": 19,
-   "games": "19 – 25",
-   "punten": "769 – 768"
   },
   {
    "pos": 30,
@@ -5297,9 +5301,9 @@
    "speler": "Noah Jongen",
    "club": "PK Keukens Roosterse",
    "w": 7,
-   "gp": 18,
-   "games": "17 – 24",
-   "punten": "726 – 774"
+   "gp": 19,
+   "games": "17 – 26",
+   "punten": "760 – 816"
   },
   {
    "pos": 36,
@@ -5510,6 +5514,15 @@
   },
   {
    "pos": 59,
+   "speler": "Angus Meldrum",
+   "club": "Velo Badminton",
+   "w": 3,
+   "gp": 14,
+   "games": "8 – 24",
+   "punten": "521 – 624"
+  },
+  {
+   "pos": 60,
    "speler": "Thomas Sibbald",
    "club": "Dunlop DKC",
    "w": 3,
@@ -5518,7 +5531,7 @@
    "punten": "584 – 678"
   },
   {
-   "pos": 60,
+   "pos": 61,
    "speler": "Florine Wille",
    "club": "BC Duinwijck",
    "w": 2,
@@ -5527,7 +5540,7 @@
    "punten": "88 – 78"
   },
   {
-   "pos": 61,
+   "pos": 62,
    "speler": "Imka Putrama Arlin",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -5536,7 +5549,7 @@
    "punten": "196 – 207"
   },
   {
-   "pos": 62,
+   "pos": 63,
    "speler": "Thijs van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5545,7 +5558,7 @@
    "punten": "184 – 217"
   },
   {
-   "pos": 63,
+   "pos": 64,
    "speler": "Rik Hermans",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5554,7 +5567,7 @@
    "punten": "225 – 253"
   },
   {
-   "pos": 64,
+   "pos": 65,
    "speler": "Dion Hoegen",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -5563,7 +5576,7 @@
    "punten": "322 – 377"
   },
   {
-   "pos": 65,
+   "pos": 66,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
@@ -5572,16 +5585,16 @@
    "punten": "245 – 323"
   },
   {
-   "pos": 66,
+   "pos": 67,
    "speler": "Stefanie Nijsse",
    "club": "PK Keukens Roosterse",
    "w": 2,
-   "gp": 8,
-   "games": "4 – 13",
-   "punten": "271 – 338"
+   "gp": 9,
+   "games": "4 – 15",
+   "punten": "305 – 380"
   },
   {
-   "pos": 67,
+   "pos": 68,
    "speler": "Casper Spaans",
    "club": "2dA Smashing",
    "w": 2,
@@ -5590,22 +5603,13 @@
    "punten": "332 – 393"
   },
   {
-   "pos": 68,
+   "pos": 69,
    "speler": "Leonie Rovers",
    "club": "2dA Smashing",
    "w": 2,
    "gp": 10,
    "games": "6 – 18",
    "punten": "411 – 498"
-  },
-  {
-   "pos": 69,
-   "speler": "Angus Meldrum",
-   "club": "Velo Badminton",
-   "w": 2,
-   "gp": 13,
-   "games": "6 – 24",
-   "punten": "479 – 590"
   },
   {
    "pos": 70,
@@ -6056,13 +6060,13 @@
   "Inger Pothuizen": 5196,
   "Imke van der Aar": 5159,
   "Joep Strooper": 4885,
+  "Amy Tan": 5073,
   "Iben Bergstein": 5163,
   "Noah Haase": 4884,
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
   "Kelly van Buiten": 4751,
   "Lars Kros": 5151,
-  "Amy Tan": 5073,
   "Veda Diemel": 5075,
   "Debora Jille": 3975,
   "Ruben Wijnands": 4749,
@@ -6092,6 +6096,7 @@
   "Renske Kwakkenbos": 4777,
   "Shreya Hochscheid": 4759,
   "Nick Fransman": 5152,
+  "Angus Meldrum": 5079,
   "Thomas Sibbald": 5759,
   "Florine Wille": 3964,
   "Imka Putrama Arlin": 4762,
@@ -6102,7 +6107,6 @@
   "Stefanie Nijsse": 5354,
   "Casper Spaans": 5205,
   "Leonie Rovers": 5200,
-  "Angus Meldrum": 5079,
   "Rens Lagrouw": 5078,
   "Myke Halkema": 5074,
   "William Villeger": 5162,
@@ -6576,8 +6580,8 @@
      "speler": "Noah Jongen",
      "e": "–",
      "d": "5 – 5",
-     "m": "2 – 6",
-     "tot": "7/18"
+     "m": "2 – 7",
+     "tot": "7/19"
     },
     {
      "pos": 4,
@@ -6648,8 +6652,8 @@
      "speler": "Stefanie Nijsse",
      "e": "0 – 3",
      "d": "–",
-     "m": "2 – 3",
-     "tot": "2/8"
+     "m": "2 – 4",
+     "tot": "2/9"
     },
     {
      "pos": 13,
@@ -7028,8 +7032,8 @@
      "speler": "Amy Tan",
      "e": "7 – 3",
      "d": "–",
-     "m": "1 – 8",
-     "tot": "8/19"
+     "m": "2 – 8",
+     "tot": "9/20"
     },
     {
      "pos": 2,
@@ -7041,19 +7045,19 @@
     },
     {
      "pos": 3,
+     "speler": "Angus Meldrum",
+     "e": "1 – 8",
+     "d": "–",
+     "m": "2 – 3",
+     "tot": "3/14"
+    },
+    {
+     "pos": 4,
      "speler": "Luca Wiechmann",
      "e": "1 – 0",
      "d": "1 – 4",
      "m": "0 – 2",
      "tot": "2/8"
-    },
-    {
-     "pos": 4,
-     "speler": "Angus Meldrum",
-     "e": "1 – 8",
-     "d": "–",
-     "m": "1 – 3",
-     "tot": "2/13"
     },
     {
      "pos": 5,
@@ -14350,5 +14354,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 21:35"
+ "updated": "19-12-2026 21:45"
 }
