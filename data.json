@@ -6,7 +6,7 @@
    "home": "BC Drop Shot",
    "away": "2dA Smashing",
    "hs": 6,
-   "as": 1,
+   "as": 2,
    "rows": [
     {
      "code": "MD",
@@ -100,7 +100,9 @@
      "away": [
       "Jonah Quintens",
       "Lieke Maes"
-     ]
+     ],
+     "score": "16-21 12-21",
+     "winner": "away"
     }
    ]
   },
@@ -682,7 +684,7 @@
      "home": "BC Drop Shot",
      "away": "2dA Smashing",
      "hs": 6,
-     "as": 1,
+     "as": 2,
      "rows": [
       {
        "code": "MD",
@@ -776,7 +778,9 @@
        "away": [
         "Jonah Quintens",
         "Lieke Maes"
-       ]
+       ],
+       "score": "16-21 12-21",
+       "winner": "away"
       }
      ]
     },
@@ -4799,19 +4803,19 @@
    "date": "23 januari 2027",
    "matches": [
     {
-     "home": "Velo Badminton",
-     "away": "Decorette Amersfoort",
-     "when": "za 23 jan · 19:00",
-     "start": "2027-01-23T19:00:00",
-     "loc": "VELO hal",
-     "rows": []
-    },
-    {
      "home": "Dunlop DKC",
      "away": "BC Drop Shot",
      "when": "za 23 jan · 19:00",
      "start": "2027-01-23T19:00:00",
      "loc": "Sporthal Hogeveld",
+     "rows": []
+    },
+    {
+     "home": "Velo Badminton",
+     "away": "Decorette Amersfoort",
+     "when": "za 23 jan · 19:00",
+     "start": "2027-01-23T19:00:00",
+     "loc": "VELO hal",
      "rows": []
     },
     {
@@ -4908,6 +4912,17 @@
   },
   {
    "pos": 3,
+   "team": "BC Drop Shot",
+   "pts": 44,
+   "gp": 11,
+   "w": 4,
+   "g": 1,
+   "v": 6,
+   "wed": "44 – 44",
+   "games": "103 – 100"
+  },
+  {
+   "pos": 4,
    "team": "PK Keukens Roosterse",
    "pts": 38,
    "gp": 10,
@@ -4916,17 +4931,6 @@
    "v": 5,
    "wed": "38 – 42",
    "games": "90 – 100"
-  },
-  {
-   "pos": 4,
-   "team": "BC Drop Shot",
-   "pts": 38,
-   "gp": 10,
-   "w": 3,
-   "g": 1,
-   "v": 6,
-   "wed": "38 – 42",
-   "games": "90 – 96"
   },
   {
    "pos": 5,
@@ -4942,13 +4946,13 @@
   {
    "pos": 6,
    "team": "2dA Smashing",
-   "pts": 30,
-   "gp": 8,
+   "pts": 32,
+   "gp": 9,
    "w": 3,
    "g": 1,
-   "v": 4,
-   "wed": "30 – 34",
-   "games": "68 – 82"
+   "v": 5,
+   "wed": "32 – 40",
+   "games": "72 – 95"
   },
   {
    "pos": 7,
@@ -6406,6 +6410,131 @@
    ]
   },
   {
+   "team": "BC Drop Shot",
+   "rows": [
+    {
+     "pos": 1,
+     "speler": "Andy Buijk",
+     "e": "1 – 0",
+     "d": "5 – 1",
+     "m": "4 – 2",
+     "tot": "10/13"
+    },
+    {
+     "pos": 2,
+     "speler": "Tammi van Wonterghem",
+     "e": "5 – 3",
+     "d": "3 – 4",
+     "m": "2 – 2",
+     "tot": "10/19"
+    },
+    {
+     "pos": 3,
+     "speler": "Imke van der Aar",
+     "e": "–",
+     "d": "5 – 3",
+     "m": "4 – 4",
+     "tot": "9/16"
+    },
+    {
+     "pos": 4,
+     "speler": "Iben Bergstein",
+     "e": "–",
+     "d": "4 – 0",
+     "m": "4 – 0",
+     "tot": "8/8"
+    },
+    {
+     "pos": 5,
+     "speler": "Lars Kros",
+     "e": "7 – 4",
+     "d": "0 – 5",
+     "m": "1 – 0",
+     "tot": "8/17"
+    },
+    {
+     "pos": 6,
+     "speler": "Wessel van der Aar",
+     "e": "–",
+     "d": "4 – 0",
+     "m": "3 – 3",
+     "tot": "7/10"
+    },
+    {
+     "pos": 7,
+     "speler": "Clara Lassaux",
+     "e": "4 – 0",
+     "d": "0 – 2",
+     "m": "–",
+     "tot": "4/6"
+    },
+    {
+     "pos": 8,
+     "speler": "Brandon Bessem",
+     "e": "–",
+     "d": "1 – 4",
+     "m": "3 – 5",
+     "tot": "4/13"
+    },
+    {
+     "pos": 9,
+     "speler": "Nick Fransman",
+     "e": "2 – 6",
+     "d": "1 – 0",
+     "m": "–",
+     "tot": "3/9"
+    },
+    {
+     "pos": 10,
+     "speler": "William Villeger",
+     "e": "–",
+     "d": "1 – 0",
+     "m": "0 – 1",
+     "tot": "1/2"
+    },
+    {
+     "pos": 11,
+     "speler": "Yuanyuan Jiang",
+     "e": "–",
+     "d": "–",
+     "m": "1 – 1",
+     "tot": "1/2"
+    },
+    {
+     "pos": 12,
+     "speler": "Sean Fanseda",
+     "e": "1 – 1",
+     "d": "–",
+     "m": "–",
+     "tot": "1/2"
+    },
+    {
+     "pos": 13,
+     "speler": "Mandy Duijndam",
+     "e": "1 – 6",
+     "d": "0 – 1",
+     "m": "0 – 1",
+     "tot": "1/9"
+    },
+    {
+     "pos": 14,
+     "speler": "Laura de Haan",
+     "e": "–",
+     "d": "–",
+     "m": "0 – 1",
+     "tot": "0/1"
+    },
+    {
+     "pos": 15,
+     "speler": "Chloe Tsai",
+     "e": "0 – 3",
+     "d": "–",
+     "m": "0 – 2",
+     "tot": "0/5"
+    }
+   ]
+  },
+  {
    "team": "PK Keukens Roosterse",
    "rows": [
     {
@@ -6563,123 +6692,6 @@
    ]
   },
   {
-   "team": "BC Drop Shot",
-   "rows": [
-    {
-     "pos": 1,
-     "speler": "Andy Buijk",
-     "e": "1 – 0",
-     "d": "5 – 1",
-     "m": "4 – 2",
-     "tot": "10/13"
-    },
-    {
-     "pos": 2,
-     "speler": "Tammi van Wonterghem",
-     "e": "5 – 3",
-     "d": "3 – 4",
-     "m": "2 – 2",
-     "tot": "10/19"
-    },
-    {
-     "pos": 3,
-     "speler": "Imke van der Aar",
-     "e": "–",
-     "d": "5 – 3",
-     "m": "4 – 4",
-     "tot": "9/16"
-    },
-    {
-     "pos": 4,
-     "speler": "Iben Bergstein",
-     "e": "–",
-     "d": "4 – 0",
-     "m": "4 – 0",
-     "tot": "8/8"
-    },
-    {
-     "pos": 5,
-     "speler": "Lars Kros",
-     "e": "7 – 4",
-     "d": "0 – 5",
-     "m": "1 – 0",
-     "tot": "8/17"
-    },
-    {
-     "pos": 6,
-     "speler": "Wessel van der Aar",
-     "e": "–",
-     "d": "4 – 0",
-     "m": "3 – 3",
-     "tot": "7/10"
-    },
-    {
-     "pos": 7,
-     "speler": "Clara Lassaux",
-     "e": "4 – 0",
-     "d": "0 – 2",
-     "m": "–",
-     "tot": "4/6"
-    },
-    {
-     "pos": 8,
-     "speler": "Brandon Bessem",
-     "e": "–",
-     "d": "1 – 4",
-     "m": "3 – 4",
-     "tot": "4/12"
-    },
-    {
-     "pos": 9,
-     "speler": "Nick Fransman",
-     "e": "2 – 6",
-     "d": "1 – 0",
-     "m": "–",
-     "tot": "3/9"
-    },
-    {
-     "pos": 10,
-     "speler": "William Villeger",
-     "e": "–",
-     "d": "1 – 0",
-     "m": "0 – 1",
-     "tot": "1/2"
-    },
-    {
-     "pos": 11,
-     "speler": "Yuanyuan Jiang",
-     "e": "–",
-     "d": "–",
-     "m": "1 – 1",
-     "tot": "1/2"
-    },
-    {
-     "pos": 12,
-     "speler": "Sean Fanseda",
-     "e": "1 – 1",
-     "d": "–",
-     "m": "–",
-     "tot": "1/2"
-    },
-    {
-     "pos": 13,
-     "speler": "Mandy Duijndam",
-     "e": "1 – 6",
-     "d": "0 – 1",
-     "m": "0 – 1",
-     "tot": "1/9"
-    },
-    {
-     "pos": 14,
-     "speler": "Chloe Tsai",
-     "e": "0 – 3",
-     "d": "–",
-     "m": "0 – 2",
-     "tot": "0/5"
-    }
-   ]
-  },
-  {
    "team": "Dunlop DKC",
    "rows": [
     {
@@ -6825,6 +6837,14 @@
     },
     {
      "pos": 5,
+     "speler": "Lieke Maes",
+     "e": "1 – 0",
+     "d": "2 – 3",
+     "m": "2 – 2",
+     "tot": "5/10"
+    },
+    {
+     "pos": 6,
      "speler": "Sterre Bang",
      "e": "–",
      "d": "1 – 5",
@@ -6832,20 +6852,12 @@
      "tot": "5/12"
     },
     {
-     "pos": 6,
-     "speler": "Lieke Maes",
-     "e": "1 – 0",
-     "d": "2 – 3",
-     "m": "1 – 2",
-     "tot": "4/9"
-    },
-    {
      "pos": 7,
      "speler": "Jonah Quintens",
      "e": "3 – 4",
      "d": "–",
-     "m": "0 – 1",
-     "tot": "3/8"
+     "m": "1 – 1",
+     "tot": "4/9"
     },
     {
      "pos": 8,
@@ -7980,6 +7992,30 @@
      "top": [
       {
        "names": [
+        "Jonah Quintens",
+        "Lieke Maes"
+       ],
+       "club": "2dA Smashing",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-28",
+       "saldo": 14,
+       "res": [
+        {
+         "code": "GD2",
+         "tegen": [
+          "Brandon Bessem",
+          "Laura de Haan"
+         ],
+         "tclub": "BC Drop Shot",
+         "w": 1,
+         "score": "21-16 21-12"
+        }
+       ]
+      },
+      {
+       "names": [
         "Aram Mahmoud",
         "Novi Wieland"
        ],
@@ -8023,30 +8059,6 @@
          "tclub": "2dA Smashing",
          "w": 1,
          "score": "21-19 21-17"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Robin Tabeling",
-        "Sterre Bang"
-       ],
-       "club": "2dA Smashing",
-       "w": 0,
-       "p": 1,
-       "games": "0-2",
-       "punten": "36-42",
-       "saldo": -6,
-       "res": [
-        {
-         "code": "GD1",
-         "tegen": [
-          "Lars Kros",
-          "Imke van der Aar"
-         ],
-         "tclub": "BC Drop Shot",
-         "w": 0,
-         "score": "19-21 17-21"
         }
        ]
       }
@@ -14302,7 +14314,11 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Lieke Maes",
+   "Brandon Bessem",
+   "Jonah Quintens"
+  ]
  },
- "updated": "19-12-2026 21:20"
+ "updated": "19-12-2026 21:30"
 }

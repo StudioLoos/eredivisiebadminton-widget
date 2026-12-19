@@ -190,17 +190,17 @@
 },
 {
 "start": "2026-11-14T19:00:00",
-"home": "Decorette Amersfoort",
-"away": "Velo Badminton",
-"lineup": true,
-"done_at": "2026-11-14T20:50:31"
-},
-{
-"start": "2026-11-14T19:00:00",
 "home": "2dA Smashing",
 "away": "PK Keukens Roosterse",
 "lineup": false,
 "done_at": "2026-11-14T20:55:25"
+},
+{
+"start": "2026-11-14T19:00:00",
+"home": "Decorette Amersfoort",
+"away": "Velo Badminton",
+"lineup": false,
+"done_at": "2026-11-14T20:50:31"
 },
 {
 "start": "2026-11-15T14:00:00",
@@ -218,10 +218,10 @@
 },
 {
 "start": "2026-11-28T19:00:00",
-"home": "Dunlop DKC",
-"away": "2dA Smashing",
+"home": "BC Duinwijck",
+"away": "Velo Badminton",
 "lineup": true,
-"done_at": "2026-11-28T20:50:33"
+"done_at": "2026-11-28T20:35:25"
 },
 {
 "start": "2026-11-28T19:00:00",
@@ -232,17 +232,10 @@
 },
 {
 "start": "2026-11-28T19:00:00",
-"home": "BC Duinwijck",
-"away": "Velo Badminton",
+"home": "Dunlop DKC",
+"away": "2dA Smashing",
 "lineup": true,
-"done_at": "2026-11-28T20:35:25"
-},
-{
-"start": "2026-12-12T19:00:00",
-"home": "Decorette Amersfoort",
-"away": "Dunlop DKC",
-"lineup": true,
-"done_at": "2026-12-12T21:00:47"
+"done_at": "2026-11-28T20:50:33"
 },
 {
 "start": "2026-12-12T19:00:00",
@@ -260,6 +253,13 @@
 },
 {
 "start": "2026-12-12T19:00:00",
+"home": "Decorette Amersfoort",
+"away": "Dunlop DKC",
+"lineup": true,
+"done_at": "2026-12-12T21:00:47"
+},
+{
+"start": "2026-12-12T19:00:00",
 "home": "Velo Badminton",
 "away": "BC Drop Shot",
 "lineup": true,
@@ -270,7 +270,7 @@
 "home": "BC Drop Shot",
 "away": "2dA Smashing",
 "lineup": true,
-"done_at": null
+"done_at": "2026-12-19T20:30:45"
 },
 {
 "start": "2026-12-19T19:00:00",
@@ -337,15 +337,15 @@
 },
 {
 "start": "2027-01-23T19:00:00",
-"home": "Velo Badminton",
-"away": "Decorette Amersfoort",
+"home": "Dunlop DKC",
+"away": "BC Drop Shot",
 "lineup": false,
 "done_at": null
 },
 {
 "start": "2027-01-23T19:00:00",
-"home": "Dunlop DKC",
-"away": "BC Drop Shot",
+"home": "Velo Badminton",
+"away": "Decorette Amersfoort",
 "lineup": false,
 "done_at": null
 },
