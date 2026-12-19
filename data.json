@@ -4444,7 +4444,88 @@
      "when": "za 19 dec · 18:30",
      "start": "2026-12-19T18:30:00",
      "loc": "Sportcentrum Mariahoeve",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Wessel van der Aar",
+        "Andy Buijk"
+       ],
+       "away": [
+        "Robin Tabeling",
+        "Casper Spaans"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Imke van der Aar",
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Inger Pothuizen",
+        "Sterre Bang"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Lars Kros"
+       ],
+       "away": [
+        "Jonah Quintens"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Mandy Duijndam"
+       ],
+       "away": [
+        "Inger Pothuizen"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Andy Buijk"
+       ],
+       "away": [
+        "Casper Spaans"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Maureen Zewald"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Wessel van der Aar",
+        "Imke van der Aar"
+       ],
+       "away": [
+        "Robin Tabeling",
+        "Sterre Bang"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Brandon Bessem",
+        "Tammi van Wonterghem"
+       ],
+       "away": [
+        "Jonah Quintens",
+        "Lieke Maes"
+       ]
+      }
+     ]
     },
     {
      "home": "PK Keukens Roosterse",
@@ -4623,7 +4704,88 @@
     "home": "BC Drop Shot",
     "away": "2dA Smashing",
     "when": "za 19 dec · 18:30",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Wessel van der Aar",
+       "Andy Buijk"
+      ],
+      "away": [
+       "Robin Tabeling",
+       "Casper Spaans"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Imke van der Aar",
+       "Tammi van Wonterghem"
+      ],
+      "away": [
+       "Inger Pothuizen",
+       "Sterre Bang"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Lars Kros"
+      ],
+      "away": [
+       "Jonah Quintens"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Mandy Duijndam"
+      ],
+      "away": [
+       "Inger Pothuizen"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Andy Buijk"
+      ],
+      "away": [
+       "Casper Spaans"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Tammi van Wonterghem"
+      ],
+      "away": [
+       "Maureen Zewald"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Wessel van der Aar",
+       "Imke van der Aar"
+      ],
+      "away": [
+       "Robin Tabeling",
+       "Sterre Bang"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Brandon Bessem",
+       "Tammi van Wonterghem"
+      ],
+      "away": [
+       "Jonah Quintens",
+       "Lieke Maes"
+      ]
+     }
+    ]
    },
    {
     "home": "PK Keukens Roosterse",
@@ -13543,5 +13705,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "12-12-2026 22:00"
+ "updated": "19-12-2026 18:05"
 }
