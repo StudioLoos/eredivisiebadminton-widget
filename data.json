@@ -4541,7 +4541,88 @@
      "when": "za 19 dec · 19:00",
      "start": "2026-12-19T19:00:00",
      "loc": "Sporthal Hogeveld",
-     "rows": []
+     "rows": [
+      {
+       "code": "MD",
+       "home": [
+        "Mark Caljouw",
+        "Gijs Duijs"
+       ],
+       "away": [
+        "Ties van der Lecq",
+        "Timo Stoffelen"
+       ]
+      },
+      {
+       "code": "VD",
+       "home": [
+        "Jaymie Laurens",
+        "Liselotte van Balen"
+       ],
+       "away": [
+        "Chloë Mayer",
+        "Novi Wieland"
+       ]
+      },
+      {
+       "code": "ME1",
+       "home": [
+        "Thomas Sibbald"
+       ],
+       "away": [
+        "Aram Mahmoud"
+       ]
+      },
+      {
+       "code": "VE1",
+       "home": [
+        "Tess Schwartz"
+       ],
+       "away": [
+        "Chloë Mayer"
+       ]
+      },
+      {
+       "code": "ME2",
+       "home": [
+        "Nagasharan Podala Vengatesh"
+       ],
+       "away": [
+        "Timo Stoffelen"
+       ]
+      },
+      {
+       "code": "VE2",
+       "home": [
+        "Aditi Prabhudesai"
+       ],
+       "away": [
+        "Florine Wille"
+       ]
+      },
+      {
+       "code": "GD1",
+       "home": [
+        "Mark Caljouw",
+        "Jaymie Laurens"
+       ],
+       "away": [
+        "Aram Mahmoud",
+        "Novi Wieland"
+       ]
+      },
+      {
+       "code": "GD2",
+       "home": [
+        "Gijs Duijs",
+        "Liselotte van Balen"
+       ],
+       "away": [
+        "Aram Mahmoud",
+        "Florine Wille"
+       ]
+      }
+     ]
     },
     {
      "home": "FIT Almere",
@@ -4797,7 +4878,88 @@
     "home": "Dunlop DKC",
     "away": "BC Duinwijck",
     "when": "za 19 dec · 19:00",
-    "rows": []
+    "rows": [
+     {
+      "code": "MD",
+      "home": [
+       "Mark Caljouw",
+       "Gijs Duijs"
+      ],
+      "away": [
+       "Ties van der Lecq",
+       "Timo Stoffelen"
+      ]
+     },
+     {
+      "code": "VD",
+      "home": [
+       "Jaymie Laurens",
+       "Liselotte van Balen"
+      ],
+      "away": [
+       "Chloë Mayer",
+       "Novi Wieland"
+      ]
+     },
+     {
+      "code": "ME1",
+      "home": [
+       "Thomas Sibbald"
+      ],
+      "away": [
+       "Aram Mahmoud"
+      ]
+     },
+     {
+      "code": "VE1",
+      "home": [
+       "Tess Schwartz"
+      ],
+      "away": [
+       "Chloë Mayer"
+      ]
+     },
+     {
+      "code": "ME2",
+      "home": [
+       "Nagasharan Podala Vengatesh"
+      ],
+      "away": [
+       "Timo Stoffelen"
+      ]
+     },
+     {
+      "code": "VE2",
+      "home": [
+       "Aditi Prabhudesai"
+      ],
+      "away": [
+       "Florine Wille"
+      ]
+     },
+     {
+      "code": "GD1",
+      "home": [
+       "Mark Caljouw",
+       "Jaymie Laurens"
+      ],
+      "away": [
+       "Aram Mahmoud",
+       "Novi Wieland"
+      ]
+     },
+     {
+      "code": "GD2",
+      "home": [
+       "Gijs Duijs",
+       "Liselotte van Balen"
+      ],
+      "away": [
+       "Aram Mahmoud",
+       "Florine Wille"
+      ]
+     }
+    ]
    },
    {
     "home": "FIT Almere",
@@ -13705,5 +13867,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 18:30"
+ "updated": "19-12-2026 18:35"
 }

@@ -283,7 +283,7 @@
 "start": "2026-12-19T19:00:00",
 "home": "Dunlop DKC",
 "away": "BC Duinwijck",
-"lineup": false,
+"lineup": true,
 "done_at": null
 },
 {
