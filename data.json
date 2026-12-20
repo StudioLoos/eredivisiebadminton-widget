@@ -317,7 +317,7 @@
   {
    "home": "FIT Almere",
    "away": "Decorette Amersfoort",
-   "hs": 2,
+   "hs": 3,
    "as": 2,
    "rows": [
     {
@@ -353,7 +353,9 @@
      ],
      "away": [
       "Dion Hoegen"
-     ]
+     ],
+     "score": "21-12 21-19",
+     "winner": "home"
     },
     {
      "code": "VE1",
@@ -1049,7 +1051,7 @@
     {
      "home": "FIT Almere",
      "away": "Decorette Amersfoort",
-     "hs": 2,
+     "hs": 3,
      "as": 2,
      "rows": [
       {
@@ -1085,7 +1087,9 @@
        ],
        "away": [
         "Dion Hoegen"
-       ]
+       ],
+       "score": "21-12 21-19",
+       "winner": "home"
       },
       {
        "code": "VE1",
@@ -6489,19 +6493,19 @@
     },
     {
      "pos": 6,
+     "speler": "Noah Haase",
+     "e": "7 – 0",
+     "d": "2 – 0",
+     "m": "1 – 0",
+     "tot": "10/10"
+    },
+    {
+     "pos": 7,
      "speler": "Joep Strooper",
      "e": "–",
      "d": "5 – 5",
      "m": "5 – 4",
      "tot": "10/19"
-    },
-    {
-     "pos": 7,
-     "speler": "Noah Haase",
-     "e": "6 – 0",
-     "d": "2 – 0",
-     "m": "1 – 0",
-     "tot": "9/9"
     },
     {
      "pos": 8,
@@ -7091,10 +7095,10 @@
     {
      "pos": 8,
      "speler": "Dion Hoegen",
-     "e": "2 – 4",
+     "e": "2 – 5",
      "d": "–",
      "m": "0 – 2",
-     "tot": "2/8"
+     "tot": "2/9"
     },
     {
      "pos": 9,
@@ -7759,6 +7763,38 @@
     },
     {
      "names": [
+      "Noah Haase"
+     ],
+     "club": "FIT Almere",
+     "w": 2,
+     "p": 2,
+     "games": "4-0",
+     "punten": "84-56",
+     "saldo": 28,
+     "res": [
+      {
+       "code": "MD",
+       "tegen": [
+        "Ruben Jille",
+        "Ruben Wijnands"
+       ],
+       "tclub": "Decorette Amersfoort",
+       "w": 1,
+       "score": "21-12 21-13"
+      },
+      {
+       "code": "ME1",
+       "tegen": [
+        "Dion Hoegen"
+       ],
+       "tclub": "Decorette Amersfoort",
+       "w": 1,
+       "score": "21-12 21-19"
+      }
+     ]
+    },
+    {
+     "names": [
       "Aram Mahmoud"
      ],
      "club": "BC Duinwijck",
@@ -7786,38 +7822,6 @@
        "tclub": "Dunlop DKC",
        "w": 1,
        "score": "21-15 21-14"
-      }
-     ]
-    },
-    {
-     "names": [
-      "Tammi van Wonterghem"
-     ],
-     "club": "BC Drop Shot",
-     "w": 2,
-     "p": 2,
-     "games": "4-0",
-     "punten": "84-63",
-     "saldo": 21,
-     "res": [
-      {
-       "code": "VD",
-       "tegen": [
-        "Inger Pothuizen",
-        "Sterre Bang"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-16 21-17"
-      },
-      {
-       "code": "VE2",
-       "tegen": [
-        "Maureen Zewald"
-       ],
-       "tclub": "2dA Smashing",
-       "w": 1,
-       "score": "21-19 21-11"
       }
      ]
     }
@@ -14488,7 +14492,10 @@
   ]
  },
  "check": {
-  "afwijkingen": []
+  "afwijkingen": [
+   "Noah Haase",
+   "Dion Hoegen"
+  ]
  },
- "updated": "20-12-2026 15:10"
+ "updated": "20-12-2026 15:35"
 }
