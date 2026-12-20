@@ -5654,6 +5654,15 @@
   },
   {
    "pos": 63,
+   "speler": "Ilse Stoffelen",
+   "club": "FIT Almere",
+   "w": 2,
+   "gp": 4,
+   "games": "5 – 6",
+   "punten": "193 – 219"
+  },
+  {
+   "pos": 64,
    "speler": "Thijs van den Berg",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5662,7 +5671,7 @@
    "punten": "184 – 217"
   },
   {
-   "pos": 64,
+   "pos": 65,
    "speler": "Rik Hermans",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5671,7 +5680,7 @@
    "punten": "225 – 253"
   },
   {
-   "pos": 65,
+   "pos": 66,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
@@ -5680,7 +5689,7 @@
    "punten": "245 – 323"
   },
   {
-   "pos": 66,
+   "pos": 67,
    "speler": "Dion Hoegen",
    "club": "Decorette Amersfoort",
    "w": 2,
@@ -5689,7 +5698,7 @@
    "punten": "353 – 419"
   },
   {
-   "pos": 67,
+   "pos": 68,
    "speler": "Stefanie Nijsse",
    "club": "PK Keukens Roosterse",
    "w": 2,
@@ -5698,7 +5707,7 @@
    "punten": "305 – 380"
   },
   {
-   "pos": 68,
+   "pos": 69,
    "speler": "Casper Spaans",
    "club": "2dA Smashing",
    "w": 2,
@@ -5707,7 +5716,7 @@
    "punten": "332 – 393"
   },
   {
-   "pos": 69,
+   "pos": 70,
    "speler": "Leonie Rovers",
    "club": "2dA Smashing",
    "w": 2,
@@ -5716,7 +5725,7 @@
    "punten": "411 – 498"
   },
   {
-   "pos": 70,
+   "pos": 71,
    "speler": "Rens Lagrouw",
    "club": "Velo Badminton",
    "w": 2,
@@ -5725,7 +5734,7 @@
    "punten": "596 – 815"
   },
   {
-   "pos": 71,
+   "pos": 72,
    "speler": "Myke Halkema",
    "club": "Velo Badminton",
    "w": 2,
@@ -5734,7 +5743,7 @@
    "punten": "820 – 1040"
   },
   {
-   "pos": 72,
+   "pos": 73,
    "speler": "William Villeger",
    "club": "BC Drop Shot",
    "w": 1,
@@ -5743,7 +5752,7 @@
    "punten": "104 – 85"
   },
   {
-   "pos": 73,
+   "pos": 74,
    "speler": "Nikki Pobezin",
    "club": "PK Keukens Roosterse",
    "w": 1,
@@ -5752,7 +5761,7 @@
    "punten": "78 – 67"
   },
   {
-   "pos": 74,
+   "pos": 75,
    "speler": "Yuanyuan Jiang",
    "club": "BC Drop Shot",
    "w": 1,
@@ -5761,7 +5770,7 @@
    "punten": "77 – 77"
   },
   {
-   "pos": 75,
+   "pos": 76,
    "speler": "Teun Yntema",
    "club": "BC Duinwijck",
    "w": 1,
@@ -5770,22 +5779,13 @@
    "punten": "88 – 95"
   },
   {
-   "pos": 76,
+   "pos": 77,
    "speler": "Sean Fanseda",
    "club": "BC Drop Shot",
    "w": 1,
    "gp": 2,
    "games": "2 – 3",
    "punten": "88 – 95"
-  },
-  {
-   "pos": 77,
-   "speler": "Ilse Stoffelen",
-   "club": "FIT Almere",
-   "w": 1,
-   "gp": 3,
-   "games": "3 – 5",
-   "punten": "135 – 158"
   },
   {
    "pos": 78,
@@ -6053,9 +6053,9 @@
    "speler": "Anouk van Wijk",
    "club": "Decorette Amersfoort",
    "w": 0,
-   "gp": 11,
-   "games": "0 – 22",
-   "punten": "295 – 464"
+   "gp": 12,
+   "games": "1 – 24",
+   "punten": "356 – 522"
   }
  ],
  "top10": [
@@ -6213,6 +6213,7 @@
   "Thomas Sibbald": 5759,
   "Florine Wille": 3964,
   "Imka Putrama Arlin": 4762,
+  "Ilse Stoffelen": 4880,
   "Thijs van den Berg": 5343,
   "Rik Hermans": 5342,
   "Luca Wiechmann": 5080,
@@ -6227,7 +6228,6 @@
   "Yuanyuan Jiang": 5084,
   "Teun Yntema": 3968,
   "Sean Fanseda": 5114,
-  "Ilse Stoffelen": 4880,
   "Sander Prenen": 5346,
   "Daphne van den Berg": 5352,
   "Liselotte van Balen": 5761,
@@ -14496,10 +14496,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Ilse Stoffelen",
-   "Anouk van Wijk"
-  ]
+  "afwijkingen": []
  },
- "updated": "20-12-2026 16:10"
+ "updated": "20-12-2026 16:15"
 }
