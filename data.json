@@ -5209,6 +5209,15 @@
   },
   {
    "pos": 14,
+   "speler": "Noah Haase",
+   "club": "FIT Almere",
+   "w": 10,
+   "gp": 10,
+   "games": "20 – 2",
+   "punten": "448 – 316"
+  },
+  {
+   "pos": 15,
    "speler": "Andy Buijk",
    "club": "BC Drop Shot",
    "w": 10,
@@ -5217,7 +5226,7 @@
    "punten": "552 – 457"
   },
   {
-   "pos": 15,
+   "pos": 16,
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 10,
@@ -5226,7 +5235,7 @@
    "punten": "647 – 595"
   },
   {
-   "pos": 16,
+   "pos": 17,
    "speler": "Timo Stoffelen",
    "club": "BC Duinwijck",
    "w": 10,
@@ -5235,7 +5244,7 @@
    "punten": "681 – 638"
   },
   {
-   "pos": 17,
+   "pos": 18,
    "speler": "Mark Caljouw",
    "club": "Dunlop DKC",
    "w": 10,
@@ -5244,7 +5253,7 @@
    "punten": "700 – 696"
   },
   {
-   "pos": 18,
+   "pos": 19,
    "speler": "Joep Strooper",
    "club": "FIT Almere",
    "w": 10,
@@ -5253,7 +5262,7 @@
    "punten": "837 – 801"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 10,
@@ -5262,22 +5271,13 @@
    "punten": "817 – 793"
   },
   {
-   "pos": 20,
+   "pos": 21,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 10,
    "gp": 22,
    "games": "25 – 30",
    "punten": "1000 – 1016"
-  },
-  {
-   "pos": 21,
-   "speler": "Noah Haase",
-   "club": "FIT Almere",
-   "w": 9,
-   "gp": 9,
-   "games": "18 – 2",
-   "punten": "406 – 285"
   },
   {
    "pos": 22,
@@ -5668,21 +5668,21 @@
   },
   {
    "pos": 65,
-   "speler": "Dion Hoegen",
-   "club": "Decorette Amersfoort",
-   "w": 2,
-   "gp": 8,
-   "games": "6 – 13",
-   "punten": "322 – 377"
-  },
-  {
-   "pos": 66,
    "speler": "Luca Wiechmann",
    "club": "Velo Badminton",
    "w": 2,
    "gp": 8,
    "games": "4 – 12",
    "punten": "245 – 323"
+  },
+  {
+   "pos": 66,
+   "speler": "Dion Hoegen",
+   "club": "Decorette Amersfoort",
+   "w": 2,
+   "gp": 9,
+   "games": "6 – 15",
+   "punten": "353 – 419"
   },
   {
    "pos": 67,
@@ -6160,6 +6160,7 @@
   "Meerte Loos": 3974,
   "Alyssa Tirtosentono": 3977,
   "Jaymie Laurens": 5755,
+  "Noah Haase": 4884,
   "Andy Buijk": 5154,
   "Ruben Jille": 4748,
   "Timo Stoffelen": 3970,
@@ -6167,7 +6168,6 @@
   "Joep Strooper": 4885,
   "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
-  "Noah Haase": 4884,
   "Inger Pothuizen": 5196,
   "Imke van der Aar": 5159,
   "Kelly van Buiten": 4751,
@@ -6211,8 +6211,8 @@
   "Imka Putrama Arlin": 4762,
   "Thijs van den Berg": 5343,
   "Rik Hermans": 5342,
-  "Dion Hoegen": 4747,
   "Luca Wiechmann": 5080,
+  "Dion Hoegen": 4747,
   "Stefanie Nijsse": 5354,
   "Casper Spaans": 5205,
   "Leonie Rovers": 5200,
@@ -14492,10 +14492,7 @@
   ]
  },
  "check": {
-  "afwijkingen": [
-   "Noah Haase",
-   "Dion Hoegen"
-  ]
+  "afwijkingen": []
  },
- "updated": "20-12-2026 15:35"
+ "updated": "20-12-2026 15:40"
 }
