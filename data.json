@@ -317,8 +317,8 @@
   {
    "home": "FIT Almere",
    "away": "Decorette Amersfoort",
-   "hs": "",
-   "as": "",
+   "hs": 1,
+   "as": 0,
    "rows": [
     {
      "code": "MD",
@@ -329,7 +329,9 @@
      "away": [
       "Ruben Jille",
       "Ruben Wijnands"
-     ]
+     ],
+     "score": "21-12 21-13",
+     "winner": "home"
     },
     {
      "code": "VD",
@@ -1041,8 +1043,8 @@
     {
      "home": "FIT Almere",
      "away": "Decorette Amersfoort",
-     "hs": "",
-     "as": "",
+     "hs": 1,
+     "as": 0,
      "rows": [
       {
        "code": "MD",
@@ -1053,7 +1055,9 @@
        "away": [
         "Ruben Jille",
         "Ruben Wijnands"
-       ]
+       ],
+       "score": "21-12 21-13",
+       "winner": "home"
       },
       {
        "code": "VD",
@@ -5201,9 +5205,9 @@
    "speler": "Ruben Jille",
    "club": "Decorette Amersfoort",
    "w": 10,
-   "gp": 14,
-   "games": "22 – 9",
-   "punten": "622 – 553"
+   "gp": 15,
+   "games": "22 – 11",
+   "punten": "647 – 595"
   },
   {
    "pos": 16,
@@ -5225,6 +5229,15 @@
   },
   {
    "pos": 18,
+   "speler": "Joep Strooper",
+   "club": "FIT Almere",
+   "w": 10,
+   "gp": 19,
+   "games": "25 – 20",
+   "punten": "837 – 801"
+  },
+  {
+   "pos": 19,
    "speler": "Tammi van Wonterghem",
    "club": "BC Drop Shot",
    "w": 10,
@@ -5233,7 +5246,7 @@
    "punten": "817 – 793"
   },
   {
-   "pos": 19,
+   "pos": 20,
    "speler": "Iris van Leijsen",
    "club": "PK Keukens Roosterse",
    "w": 10,
@@ -5242,7 +5255,16 @@
    "punten": "1000 – 1016"
   },
   {
-   "pos": 20,
+   "pos": 21,
+   "speler": "Noah Haase",
+   "club": "FIT Almere",
+   "w": 9,
+   "gp": 9,
+   "games": "18 – 2",
+   "punten": "406 – 285"
+  },
+  {
+   "pos": 22,
    "speler": "Inger Pothuizen",
    "club": "2dA Smashing",
    "w": 9,
@@ -5251,7 +5273,7 @@
    "punten": "671 – 625"
   },
   {
-   "pos": 21,
+   "pos": 23,
    "speler": "Imke van der Aar",
    "club": "BC Drop Shot",
    "w": 9,
@@ -5260,16 +5282,7 @@
    "punten": "636 – 606"
   },
   {
-   "pos": 22,
-   "speler": "Joep Strooper",
-   "club": "FIT Almere",
-   "w": 9,
-   "gp": 18,
-   "games": "23 – 20",
-   "punten": "795 – 776"
-  },
-  {
-   "pos": 23,
+   "pos": 24,
    "speler": "Amy Tan",
    "club": "Velo Badminton",
    "w": 9,
@@ -5278,22 +5291,13 @@
    "punten": "811 – 802"
   },
   {
-   "pos": 24,
+   "pos": 25,
    "speler": "Iben Bergstein",
    "club": "BC Drop Shot",
    "w": 8,
    "gp": 8,
    "games": "16 – 1",
    "punten": "357 – 262"
-  },
-  {
-   "pos": 25,
-   "speler": "Noah Haase",
-   "club": "FIT Almere",
-   "w": 8,
-   "gp": 8,
-   "games": "16 – 2",
-   "punten": "364 – 260"
   },
   {
    "pos": 26,
@@ -5351,21 +5355,21 @@
   },
   {
    "pos": 32,
-   "speler": "Ruben Wijnands",
-   "club": "Decorette Amersfoort",
-   "w": 7,
-   "gp": 10,
-   "games": "15 – 7",
-   "punten": "425 – 395"
-  },
-  {
-   "pos": 33,
    "speler": "Wessel van der Aar",
    "club": "BC Drop Shot",
    "w": 7,
    "gp": 10,
    "games": "14 – 8",
    "punten": "411 – 388"
+  },
+  {
+   "pos": 33,
+   "speler": "Ruben Wijnands",
+   "club": "Decorette Amersfoort",
+   "w": 7,
+   "gp": 11,
+   "games": "15 – 9",
+   "punten": "450 – 437"
   },
   {
    "pos": 34,
@@ -6135,22 +6139,22 @@
   "Ruben Jille": 4748,
   "Timo Stoffelen": 3970,
   "Mark Caljouw": 5756,
+  "Joep Strooper": 4885,
   "Tammi van Wonterghem": 5157,
   "Iris van Leijsen": 5341,
+  "Noah Haase": 4884,
   "Inger Pothuizen": 5196,
   "Imke van der Aar": 5159,
-  "Joep Strooper": 4885,
   "Amy Tan": 5073,
   "Iben Bergstein": 5163,
-  "Noah Haase": 4884,
   "Ade Resky Dwicahyo": 5335,
   "Robin Tabeling": 5202,
   "Kelly van Buiten": 4751,
   "Lars Kros": 5151,
   "Veda Diemel": 5075,
   "Debora Jille": 3975,
-  "Ruben Wijnands": 4749,
   "Wessel van der Aar": 5153,
+  "Ruben Wijnands": 4749,
   "Marijn Put": 5204,
   "Noah Jongen": 5344,
   "Joran Kweekel": 5757,
@@ -6465,17 +6469,17 @@
      "pos": 6,
      "speler": "Joep Strooper",
      "e": "–",
-     "d": "4 – 5",
+     "d": "5 – 5",
      "m": "5 – 4",
-     "tot": "9/18"
+     "tot": "10/19"
     },
     {
      "pos": 7,
      "speler": "Noah Haase",
      "e": "6 – 0",
-     "d": "1 – 0",
+     "d": "2 – 0",
      "m": "1 – 0",
-     "tot": "8/8"
+     "tot": "9/9"
     },
     {
      "pos": 8,
@@ -7002,9 +7006,9 @@
      "pos": 1,
      "speler": "Ruben Jille",
      "e": "–",
-     "d": "6 – 1",
+     "d": "6 – 2",
      "m": "4 – 3",
-     "tot": "10/14"
+     "tot": "10/15"
     },
     {
      "pos": 2,
@@ -7018,9 +7022,9 @@
      "pos": 3,
      "speler": "Ruben Wijnands",
      "e": "–",
-     "d": "6 – 0",
+     "d": "6 – 1",
      "m": "1 – 3",
-     "tot": "7/10"
+     "tot": "7/11"
     },
     {
      "pos": 4,
@@ -7963,6 +7967,30 @@
       },
       {
        "names": [
+        "Noah Haase",
+        "Joep Strooper"
+       ],
+       "club": "FIT Almere",
+       "w": 1,
+       "p": 1,
+       "games": "2-0",
+       "punten": "42-25",
+       "saldo": 17,
+       "res": [
+        {
+         "code": "MD",
+         "tegen": [
+          "Ruben Jille",
+          "Ruben Wijnands"
+         ],
+         "tclub": "Decorette Amersfoort",
+         "w": 1,
+         "score": "21-12 21-13"
+        }
+       ]
+      },
+      {
+       "names": [
         "Wessel van der Aar",
         "Andy Buijk"
        ],
@@ -7982,30 +8010,6 @@
          "tclub": "2dA Smashing",
          "w": 1,
          "score": "23-21 21-18"
-        }
-       ]
-      },
-      {
-       "names": [
-        "Ties van der Lecq",
-        "Timo Stoffelen"
-       ],
-       "club": "BC Duinwijck",
-       "w": 1,
-       "p": 1,
-       "games": "2-1",
-       "punten": "65-59",
-       "saldo": 6,
-       "res": [
-        {
-         "code": "MD",
-         "tegen": [
-          "Mark Caljouw",
-          "Gijs Duijs"
-         ],
-         "tclub": "Dunlop DKC",
-         "w": 1,
-         "score": "16-21 28-26 21-12"
         }
        ]
       }
@@ -14434,5 +14438,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "20-12-2026 13:50"
+ "updated": "20-12-2026 14:35"
 }
