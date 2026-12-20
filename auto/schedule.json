@@ -234,7 +234,7 @@
 "start": "2026-11-28T19:00:00",
 "home": "Dunlop DKC",
 "away": "2dA Smashing",
-"lineup": true,
+"lineup": false,
 "done_at": "2026-11-28T20:50:33"
 },
 {
@@ -246,17 +246,17 @@
 },
 {
 "start": "2026-12-12T19:00:00",
-"home": "Decorette Amersfoort",
-"away": "Dunlop DKC",
-"lineup": true,
-"done_at": "2026-12-12T21:00:47"
-},
-{
-"start": "2026-12-12T19:00:00",
 "home": "Velo Badminton",
 "away": "BC Drop Shot",
 "lineup": true,
 "done_at": "2026-12-12T20:40:28"
+},
+{
+"start": "2026-12-12T19:00:00",
+"home": "Decorette Amersfoort",
+"away": "Dunlop DKC",
+"lineup": true,
+"done_at": "2026-12-12T21:00:47"
 },
 {
 "start": "2026-12-12T19:00:00",
@@ -291,7 +291,7 @@
 "home": "FIT Almere",
 "away": "Decorette Amersfoort",
 "lineup": true,
-"done_at": null
+"done_at": "2026-12-20T15:35:31"
 },
 {
 "start": "2027-01-03T14:00:00",
@@ -337,6 +337,13 @@
 },
 {
 "start": "2027-01-23T19:00:00",
+"home": "Velo Badminton",
+"away": "Decorette Amersfoort",
+"lineup": false,
+"done_at": null
+},
+{
+"start": "2027-01-23T19:00:00",
 "home": "BC Duinwijck",
 "away": "FIT Almere",
 "lineup": false,
@@ -353,13 +360,6 @@
 "start": "2027-01-23T19:00:00",
 "home": "Dunlop DKC",
 "away": "BC Drop Shot",
-"lineup": false,
-"done_at": null
-},
-{
-"start": "2027-01-23T19:00:00",
-"home": "Velo Badminton",
-"away": "Decorette Amersfoort",
 "lineup": false,
 "done_at": null
 },
