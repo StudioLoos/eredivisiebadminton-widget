@@ -322,43 +322,83 @@
    "rows": [
     {
      "code": "MD",
-     "home": [],
-     "away": []
+     "home": [
+      "Noah Haase",
+      "Joep Strooper"
+     ],
+     "away": [
+      "Ruben Jille",
+      "Ruben Wijnands"
+     ]
     },
     {
      "code": "VD",
-     "home": [],
-     "away": []
+     "home": [
+      "Alida Chen",
+      "Ilse Stoffelen"
+     ],
+     "away": [
+      "Kelly van Buiten",
+      "Renske Kwakkenbos"
+     ]
     },
     {
      "code": "ME1",
-     "home": [],
-     "away": []
+     "home": [
+      "Noah Haase"
+     ],
+     "away": [
+      "Dion Hoegen"
+     ]
     },
     {
      "code": "VE1",
-     "home": [],
-     "away": []
+     "home": [
+      "Ilse Stoffelen"
+     ],
+     "away": [
+      "Anouk van Wijk"
+     ]
     },
     {
      "code": "ME2",
-     "home": [],
-     "away": []
+     "home": [
+      "Dennis Koppen"
+     ],
+     "away": [
+      "Berend van Brenk"
+     ]
     },
     {
      "code": "VE2",
-     "home": [],
-     "away": []
+     "home": [
+      "Edith Epema"
+     ],
+     "away": [
+      "Esmeralda van Drunen"
+     ]
     },
     {
      "code": "GD1",
-     "home": [],
-     "away": []
+     "home": [
+      "Dennis Koppen",
+      "Alida Chen"
+     ],
+     "away": [
+      "Ruben Jille",
+      "Kelly van Buiten"
+     ]
     },
     {
      "code": "GD2",
-     "home": [],
-     "away": []
+     "home": [
+      "Joep Strooper",
+      "Edith Epema"
+     ],
+     "away": [
+      "Ruben Wijnands",
+      "Renske Kwakkenbos"
+     ]
     }
    ]
   }
@@ -1006,43 +1046,83 @@
      "rows": [
       {
        "code": "MD",
-       "home": [],
-       "away": []
+       "home": [
+        "Noah Haase",
+        "Joep Strooper"
+       ],
+       "away": [
+        "Ruben Jille",
+        "Ruben Wijnands"
+       ]
       },
       {
        "code": "VD",
-       "home": [],
-       "away": []
+       "home": [
+        "Alida Chen",
+        "Ilse Stoffelen"
+       ],
+       "away": [
+        "Kelly van Buiten",
+        "Renske Kwakkenbos"
+       ]
       },
       {
        "code": "ME1",
-       "home": [],
-       "away": []
+       "home": [
+        "Noah Haase"
+       ],
+       "away": [
+        "Dion Hoegen"
+       ]
       },
       {
        "code": "VE1",
-       "home": [],
-       "away": []
+       "home": [
+        "Ilse Stoffelen"
+       ],
+       "away": [
+        "Anouk van Wijk"
+       ]
       },
       {
        "code": "ME2",
-       "home": [],
-       "away": []
+       "home": [
+        "Dennis Koppen"
+       ],
+       "away": [
+        "Berend van Brenk"
+       ]
       },
       {
        "code": "VE2",
-       "home": [],
-       "away": []
+       "home": [
+        "Edith Epema"
+       ],
+       "away": [
+        "Esmeralda van Drunen"
+       ]
       },
       {
        "code": "GD1",
-       "home": [],
-       "away": []
+       "home": [
+        "Dennis Koppen",
+        "Alida Chen"
+       ],
+       "away": [
+        "Ruben Jille",
+        "Kelly van Buiten"
+       ]
       },
       {
        "code": "GD2",
-       "home": [],
-       "away": []
+       "home": [
+        "Joep Strooper",
+        "Edith Epema"
+       ],
+       "away": [
+        "Ruben Wijnands",
+        "Renske Kwakkenbos"
+       ]
       }
      ]
     }
@@ -14354,5 +14434,5 @@
  "check": {
   "afwijkingen": []
  },
- "updated": "19-12-2026 21:45"
+ "updated": "20-12-2026 13:50"
 }
